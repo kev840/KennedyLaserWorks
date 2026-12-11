@@ -1,6 +1,7 @@
-import { access, readFile, readdir } from "node:fs/promises";
+import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { runInNewContext } from "node:vm";
 import { productPath } from "./product-url.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -14,6 +15,8 @@ const home = await readFile(path.join(root, "index.html"), "utf8");
 const errors = [];
 const escape = (value) => String(value).replace(/[&<>'"]/g, (character) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "'": "&#39;", '"': "&quot;" })[character]);
 const assert = (condition, message) => { if (!condition) errors.push(message); };
+const browser = { window: {} };
+runInNewContext(await readFile(path.join(root, "js/product-urls.js"), "utf8"), browser);
 assert(files.length === active.length, `Expected ${active.length} pages, found ${files.length}`);
 assert(new Set(expectedPaths).size === active.length, "Duplicate slugs");
 const titles = new Set();
@@ -27,6 +30,14 @@ for (const item of active) {
   let html;
   try { html = await readFile(file, "utf8"); } catch { errors.push(`Missing ${urlPath}`); continue; }
   const canonical = `https://kennedylaserworks.com${urlPath}`;
+  assert(browser.window.KLWProductUrl(item) === urlPath, `${urlPath}: browser product URL differs from generated URL`);
+  assert(!/<base\b/i.test(html), `${urlPath}: links must resolve from the product page without a base tag`);
+  const internalHrefs = [...html.matchAll(/\shref="([^"]+)"/g)].map(([, href]) => href)
+    .filter((href) => !/^(?:[a-z][a-z\d+.-]*:|\/\/)/i.test(href));
+  assert(internalHrefs.every((href) => href.startsWith("/") || href.startsWith("#")), `${urlPath}: internal links must be root-relative or same-page anchors`);
+  for (const filename of ["index", "reviews", "custom-projects"]) {
+    assert(internalHrefs.includes(`/${filename}.html`), `${urlPath}: missing root-relative ${filename}.html link`);
+  }
   const title = html.match(/<title>([^<]+)<\/title>/)?.[1];
   assert(title?.includes(escape(item.seoTitle || item.displayTitle)), `${urlPath}: wrong title`);
   assert(!titles.has(title), `${urlPath}: duplicate title`);
@@ -53,9 +64,8 @@ for (const item of active) {
   assert(item.imageMetadata?.every((image) => image.alt?.trim().length > 24 && !/\bview\s+\d+\b/i.test(image.alt)), `${urlPath}: generic image alt text remains`);
   assert(!/\$\d/.test(html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, "")), `${urlPath}: visible product price remains`);
   assert(sitemap.includes(`<loc>${canonical}</loc>`), `${urlPath}: sitemap entry missing`);
-  assert(collections.includes(`href="${urlPath.slice(1)}"`), `${urlPath}: static collections-directory link missing`);
-  for (const match of html.matchAll(/href="(products\/[^"#?]+\.html)"/g)) {
-    const relatedPath = `/${match[1]}`;
+  assert(collections.includes(`href="${urlPath}"`), `${urlPath}: static collections-directory link missing`);
+  for (const relatedPath of internalHrefs.filter((href) => href.startsWith("/products/"))) {
     if (incomingProductLinks.has(relatedPath)) incomingProductLinks.set(relatedPath, incomingProductLinks.get(relatedPath) + 1);
   }
   const schemaMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
@@ -76,28 +86,13 @@ for (const item of active) {
       assert(!graph.some((entry) => entry["@type"] === "Product"), `${urlPath}: unsupported Product JSON-LD remains`);
     }
   } catch { errors.push(`${urlPath}: invalid structured data`); }
-  for (const match of html.matchAll(/(?:href|src|srcset)="([^"#]+)"/g)) {
-    const reference = match[1].split(/[?#]/)[0];
-    if (/^(?:https?:|mailto:|data:)/.test(reference)) continue;
-    try { await access(path.join(root, reference)); } catch { errors.push(`${urlPath}: missing ${reference}`); }
-  }
-  for (const match of html.matchAll(/href="#([^"]+)"/g)) {
-    assert(html.includes(`id="${match[1]}"`), `${urlPath}: missing #${match[1]} anchor`);
-  }
-  for (const match of html.matchAll(/href="([^"#]+)#([^"]+)"/g)) {
-    if (/^(?:https?:|mailto:)/.test(match[1])) continue;
-    try {
-      const target = await readFile(path.join(root, match[1].split("?")[0]), "utf8");
-      assert(target.includes(`id="${decodeURIComponent(match[2])}"`), `${urlPath}: broken ${match[1]}#${match[2]} anchor`);
-    } catch { errors.push(`${urlPath}: missing anchor target ${match[1]}`); }
-  }
 }
 for (const file of files) assert(expectedPaths.includes(`/products/${file}`), `Orphaned product page: ${file}`);
 for (const [urlPath, count] of incomingProductLinks) assert(count >= 2, `${urlPath}: only ${count} incoming links from product pages`);
 const featuredHtml = home.match(/<!-- HOME_PRODUCT_LINKS_START -->([\s\S]*?)<!-- HOME_PRODUCT_LINKS_END -->/)?.[1] || "";
-const featuredPaths = [...featuredHtml.matchAll(/href="(products\/[^"#?]+\.html)"/g)].map((match) => match[1]);
+const featuredPaths = [...featuredHtml.matchAll(/href="(\/products\/[^"#?]+\.html)"/g)].map((match) => match[1]);
 assert(new Set(featuredPaths).size === 6, "Homepage must expose six distinct featured product links in initial HTML");
-assert((collections.match(/href="products\/[^"#?]+\.html"/g) || []).length >= active.length, "Collections directory links missing");
+assert((collections.match(/href="\/products\/[^"#?]+\.html"/g) || []).length >= active.length, "Collections directory links missing");
 assert(!/<loc>[^<]*product\.html\?/.test(sitemap), "Dynamic product URL in sitemap");
 if (errors.length) { console.error(errors.join("\n")); process.exitCode = 1; }
-else console.log(`Validated ${active.length} generated product pages, unique content and metadata, image descriptions, price-free page display, at least two product-page incoming links each, structured data, assets, Etsy URLs, and sitemap entries.`);
+else console.log(`Validated ${active.length} generated product pages, root-relative links, browser URL parity, unique content and metadata, image descriptions, price-free page display, at least two product-page incoming links each, structured data, Etsy URLs, and sitemap entries.`);

@@ -3,9 +3,12 @@ import { fileURLToPath } from "node:url";
 import path from "node:path";
 
 const rootDirectory = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const pages = (await readdir(rootDirectory)).filter((file) => file.endsWith(".html"));
+const rootPages = (await readdir(rootDirectory)).filter((file) => file.endsWith(".html"));
+const verificationPages = rootPages.filter((file) => /^openai-business-profile-[a-f0-9]+\.html$/.test(file));
+const pages = rootPages.filter((file) => !verificationPages.includes(file));
+const productPages = (await readdir(path.join(rootDirectory, "products")))
+  .filter((file) => file.endsWith(".html")).map((file) => `products/${file}`);
 const failures = [];
-const localReferencePattern = /(?:href|src)="([^"#]+)"/g;
 const externalLinks = new Set();
 const productionOrigin = "https://kennedylaserworks.com";
 const canonicalUrls = new Set();
@@ -21,22 +24,82 @@ const requiredBrandAssets = [
   "site.webmanifest"
 ];
 
+const publicMarkup = new Map(await Promise.all([...rootPages, ...productPages].map(async (page) =>
+  [page, await readFile(path.join(rootDirectory, page), "utf8")]
+)));
+const directoryEntries = new Map();
+const checkedFiles = new Map();
+let checkedLinks = 0;
+const checkReference = async (page, reference, baseUrl, checkFragment = false) => {
+  if (!reference) return;
+  let target;
+  try {
+    target = new URL(reference.replace(/&amp;/gi, "&"), baseUrl);
+    if (target.origin !== productionOrigin) return;
+    const file = decodeURIComponent(target.pathname).slice(1) || "index.html";
+    if (!checkedFiles.has(file)) {
+      // Check the exact spelling on Windows as well as on case-sensitive hosts.
+      const parts = file.split("/");
+      let directory = rootDirectory;
+      let exists = true;
+      for (const [index, part] of parts.entries()) {
+        if (!directoryEntries.has(directory)) {
+          const entries = await readdir(directory, { withFileTypes: true });
+          directoryEntries.set(directory, new Map(entries.map((entry) => [entry.name, entry])));
+        }
+        const entry = directoryEntries.get(directory).get(part);
+        exists = Boolean(index === parts.length - 1 ? entry?.isFile() : entry?.isDirectory());
+        if (!exists) break;
+        directory = path.join(directory, part);
+      }
+      checkedFiles.set(file, exists);
+    }
+    checkedLinks += 1;
+    if (!checkedFiles.get(file)) failures.push(`${page}: broken path ${reference} → ${target.pathname}`);
+    else if (checkFragment && target.hash && publicMarkup.has(file)) {
+      const fragment = decodeURIComponent(target.hash.slice(1));
+      const ids = [...publicMarkup.get(file).matchAll(/\s(?:id|name)=["']([^"']+)["']/gi)].map((match) => match[1]);
+      if (!ids.includes(fragment)) failures.push(`${page}: broken anchor ${reference}`);
+    }
+  } catch {
+    failures.push(`${page}: invalid URL ${reference}`);
+  }
+};
+
+for (const [page, markup] of publicMarkup) {
+  const documentUrl = new URL(`/${page}`, productionOrigin);
+  // Strip comments and raw script/style text without dropping their opening tags.
+  const html = markup.replace(/<!--[\s\S]*?-->/g, "").replace(/(<(?:script|style)\b[^>]*>)[\s\S]*?<\/(?:script|style)\s*>/gi, "$1");
+  const baseHref = html.match(/<base\b[^>]*\shref=["']([^"']+)["']/i)?.[1];
+  const baseUrl = new URL(baseHref || documentUrl, documentUrl);
+  for (const [, tagName, attributes] of html.matchAll(/<([a-z][\w-]*)\b((?:"[^"]*"|'[^']*'|[^'">])*)>/gi)) {
+    if (tagName.toLowerCase() === "base") continue;
+    for (const [, attribute, quote, quoted, unquoted] of attributes.matchAll(/\s(href|src|srcset|action)\s*=\s*(?:(["'])(.*?)\2|([^\s"'<>]+))/gi)) {
+      const value = quote ? quoted : unquoted;
+      const references = attribute.toLowerCase() === "srcset"
+        ? (value.startsWith("data:") ? [] : value.split(",").map((candidate) => candidate.trim().split(/\s+/)[0]))
+        : [value];
+      for (const reference of references) {
+        if (page === "404.html" && /^[\w.]/.test(reference) && !/^[a-z][a-z0-9+.-]*:/i.test(reference)) {
+          failures.push(`${page}: local URL must be root-relative (${reference})`);
+        }
+        await checkReference(page, reference, baseUrl, attribute.toLowerCase() === "href");
+      }
+    }
+  }
+}
+
+const projectData = JSON.parse(await readFile(path.join(rootDirectory, "data/custom-projects.json"), "utf8"));
+for (const { productUrl } of projectData.projects) {
+  await checkReference("data/custom-projects.json", productUrl, `${productionOrigin}/custom-projects.html`);
+}
+
 for (const page of pages) {
-  const markup = await readFile(path.join(rootDirectory, page), "utf8");
+  const markup = publicMarkup.get(page);
   const isNonIndexablePage = /<meta name="robots" content="noindex,follow">/.test(markup);
   const ids = [...markup.matchAll(/\sid="([^"]+)"/g)].map((match) => match[1]);
   const duplicateIds = [...new Set(ids.filter((id, index) => ids.indexOf(id) !== index))];
   if (duplicateIds.length) failures.push(`${page}: duplicate IDs (${duplicateIds.join(", ")})`);
-  for (const match of markup.matchAll(/href="([^\"]*#[^\"]*)"/g)) {
-    const [targetPath, fragment] = match[1].split("#");
-    if (!fragment) { failures.push(`${page}: empty link fragment`); continue; }
-    if (/^(?:https?:|mailto:)/.test(targetPath)) continue;
-    const targetFile = targetPath.split("?")[0] || page;
-    try {
-      const targetMarkup = targetFile === page ? markup : await readFile(path.join(rootDirectory, targetFile), "utf8");
-      if (!targetMarkup.includes(`id="${decodeURIComponent(fragment)}"`)) failures.push(`${page}: broken anchor ${match[1]}`);
-    } catch { failures.push(`${page}: missing anchor target ${targetFile}`); }
-  }
 
   const requiredPatterns = [
     [/<title>[^<]+<\/title>/, "title"],
@@ -85,15 +148,6 @@ for (const page of pages) {
     try { JSON.parse(match[1]); } catch (error) { failures.push(`${page}: invalid JSON-LD (${error.message})`); }
   }
 
-  for (const match of markup.matchAll(localReferencePattern)) {
-    const reference = match[1];
-    if (/^(?:https?:|mailto:|data:)/.test(reference)) continue;
-    const cleanReference = reference.split("?")[0];
-    if (!cleanReference) continue;
-    if (page === "404.html" && !cleanReference.startsWith("/")) failures.push(`${page}: local URL must be root-relative (${cleanReference})`);
-    const localPath = cleanReference.startsWith("/") ? `.${cleanReference}` : cleanReference;
-    try { await access(path.resolve(rootDirectory, localPath)); } catch { failures.push(`${page}: missing local reference ${cleanReference}`); }
-  }
   if (page === "404.html" && !/href="\/">Return Home<\/a>/.test(markup)) failures.push("404.html: Return Home must link to /");
 }
 
@@ -102,6 +156,8 @@ for (const asset of requiredBrandAssets) {
 }
 
 const manifest = JSON.parse(await readFile(path.join(rootDirectory, "site.webmanifest"), "utf8"));
+await checkReference("site.webmanifest", manifest.start_url, `${productionOrigin}/site.webmanifest`);
+for (const icon of manifest.icons || []) await checkReference("site.webmanifest", icon.src, `${productionOrigin}/site.webmanifest`);
 for (const size of ["192x192", "512x512"]) {
   if (!manifest.icons?.some((icon) => icon.sizes === size && icon.type === "image/png")) failures.push(`site.webmanifest: missing ${size} PNG icon`);
 }
@@ -110,6 +166,7 @@ const robots = await readFile(path.join(rootDirectory, "robots.txt"), "utf8");
 const sitemap = await readFile(path.join(rootDirectory, "sitemap.xml"), "utf8");
 if (!/Sitemap:\s+https:\/\//.test(robots)) failures.push("robots.txt: missing absolute sitemap URL");
 if (!/<urlset[^>]+sitemaps\.org/.test(sitemap)) failures.push("sitemap.xml: invalid urlset declaration");
+for (const [, url] of sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)) await checkReference("sitemap.xml", url, productionOrigin);
 if (/<loc>[^<]*\?/.test(sitemap)) failures.push("sitemap.xml: filtered query URLs should not compete with the canonical collection page");
 for (const canonical of canonicalUrls) {
   if (!sitemap.includes(`<loc>${canonical}</loc>`)) failures.push(`sitemap.xml: missing canonical URL ${canonical}`);
@@ -128,5 +185,5 @@ if (failures.length) {
   console.error(failures.join("\n"));
   process.exitCode = 1;
 } else {
-  console.log(`Validated metadata, structured data, headings, images, links, IDs, and local references across ${pages.length} HTML pages (${externalLinks.size} external origins).`);
+  console.log(`Validated ${checkedLinks} internal references across ${publicMarkup.size} HTML files, the manifest, sitemap, and link data. Checked page metadata on ${pages.length} top-level site pages (${externalLinks.size} external origins).`);
 }

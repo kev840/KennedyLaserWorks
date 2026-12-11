@@ -130,7 +130,7 @@
       "@type": "WebPage",
       name: product.displayTitle,
       description: productSummary(product),
-      image: gallery.map((image) => new URL(image.webp || image.fallback, window.location.href).href),
+      image: gallery.map((image) => new URL(image.webp || image.fallback, window.location.origin).href),
       url: window.location.href
     });
     document.head.append(schema);
@@ -207,15 +207,19 @@
   });
 
   Promise.all([
-    fetch("data/products.json").then((response) => { if (!response.ok) throw new Error("Catalog unavailable"); return response.json(); }),
-    fetch("data/categories.json").then((response) => { if (!response.ok) throw new Error("Categories unavailable"); return response.json(); })
+    fetch("/data/products.json").then((response) => { if (!response.ok) throw new Error("Catalog unavailable"); return response.json(); }),
+    fetch("/data/categories.json").then((response) => { if (!response.ok) throw new Error("Categories unavailable"); return response.json(); })
   ]).then(([catalog, categoryData]) => {
     const id = new URLSearchParams(window.location.search).get("id");
     const staticId = root.dataset.staticProductId;
     product = catalog.products.find((item) => item.active && (item.id === (staticId || id) || item.etsyListingId === id));
     if (!product) throw new Error("Product not found");
     if (staticId) {
-      gallery = tools.images(product);
+      gallery = tools.images(product).map((image) => ({
+        ...image,
+        webp: new URL(image.webp, window.location.origin).href,
+        fallback: new URL(image.fallback, window.location.origin).href
+      }));
       window.KLW?.enhanceImages(root);
       tools.preloadNext(gallery, 0);
     } else render(catalog.products, new Map(categoryData.categories.map((category) => [category.slug, category.label])));
