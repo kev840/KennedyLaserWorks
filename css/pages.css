@@ -180,6 +180,7 @@
 .example-card:hover img { transform: scale(1.035); }
 .example-card span { display: block; padding: 1.1rem 1.25rem; color: var(--color-forest); font: 600 1.45rem/1.05 var(--font-display); }
 .form-shell { display: grid; grid-template-columns: .7fr 1.3fr; gap: 4rem; }
+#inquiry.quote-form { scroll-margin-top: calc(var(--header-height) + 1rem); }
 .quote-form { padding: clamp(1.5rem,4vw,3rem); border-radius: var(--radius-md); background: var(--color-cream); }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 1rem; }
 .field--full { grid-column: 1/-1; }

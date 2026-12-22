@@ -18,6 +18,7 @@
     const defaultButtonContent = submitButton.innerHTML;
     const success = document.getElementById(form.dataset.basinSuccessId);
     const error = document.getElementById(form.dataset.basinErrorId);
+    let awaitingBasinResult = false;
 
     const validateEmail = () => {
       const value = email.value.trim();
@@ -76,12 +77,15 @@
     const forThisForm = (event) => event.detail && event.detail.form === form;
     document.addEventListener("basinjsFormSubmitted", (event) => {
       if (!forThisForm(event)) return;
+      awaitingBasinResult = true;
       submitButton.disabled = true;
       submitButton.textContent = "SENDING...";
       status.textContent = "Sending your project request...";
     });
     document.addEventListener("basinjsFormSuccess", (event) => {
       if (!forThisForm(event)) return;
+      const trackSuccessfulSubmission = awaitingBasinResult;
+      awaitingBasinResult = false;
       form.reset();
       validateEmail();
       validateFiles();
@@ -90,14 +94,13 @@
       submitButton.innerHTML = defaultButtonContent;
       error.hidden = true;
       success.hidden = false;
-      
-if (typeof window.gtag === "function") {
-  window.gtag("event", "lead_form_submit", {
-    form_name: form.dataset.basinSuccessId === "contact-form-success"
-      ? "contact_form"
-      : "custom_project_form"
-  });
-}
+      if (trackSuccessfulSubmission && typeof window.gtag === "function") {
+        window.gtag("event", "lead_form_submit", {
+          form_name: form.dataset.basinSuccessId === "contact-form-success"
+            ? "contact_form"
+            : "custom_project_form"
+        });
+      }
 
       // Let Basin's success render and the form reflow before moving the viewport.
       requestAnimationFrame(() => {
@@ -115,6 +118,7 @@ if (typeof window.gtag === "function") {
     });
     document.addEventListener("basinjsFormError", (event) => {
       if (!forThisForm(event)) return;
+      awaitingBasinResult = false;
       status.textContent = "";
       submitButton.disabled = false;
       submitButton.innerHTML = defaultButtonContent;
