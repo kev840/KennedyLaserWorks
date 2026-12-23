@@ -1060,12 +1060,14 @@
       "seoDescription": "Wooden Easter bunny welcome sign with layered ears and floral accents.",
       "directPricing": {
         "mode": "fixed",
-        "amount": 25,
-        "sizeLabel": "7-inch",
-        "note": "Price reflects the smallest 7-inch option. This design has 11-inch and 13-inch options instead of a 12-inch option.",
-        "verifiedEtsyPrice": 24.75,
-        "verifiedOn": "2026-12-23"
-      }
+        "amount": 44,
+        "sizeLabel": "11.5 × 12.6 in",
+        "note": "Price is for the standard size, approximately 11.5 × 12.6 inches.",
+        "verifiedEtsyPrice": 43.99,
+        "verifiedOn": "2026-12-23",
+        "verifiedEtsySize": "13-inch option (approximately 13.5 × 11 inches)"
+      },
+      "dimensions": "Approximately 11.5 × 12.6 inches"
     },
     {
       "id": "etsy-1883039621",
