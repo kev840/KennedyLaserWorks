@@ -158,6 +158,7 @@
         <p class="product-detail__description">${tools.escapeHtml(productSummary(product))}</p>
         ${product.longDescription && product.longDescription !== productSummary(product) ? `<p>${tools.escapeHtml(product.longDescription)}</p>` : ""}
         <p class="product-detail__price">${tools.escapeHtml(window.KLWPriceLabel(product))}</p>
+        ${product.directPricing?.note ? `<p class="product-price-note">${tools.escapeHtml(product.directPricing.note)}</p>` : ""}
         <dl class="quick-view__facts">${factsMarkup(product)}</dl>
         <div class="product-detail__actions"><a class="button button--forest" href="${tools.escapeHtml(window.KLWOrderUrl(product))}">${tools.escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
       </article>

@@ -34,7 +34,8 @@ for (const product of products) {
   const direct = product.directPricing;
   assert(["fixed", "starting", "quote"].includes(direct?.mode), `${label}: direct pricing mode missing or invalid.`);
   assert(direct?.mode === "quote" ? direct.amount === undefined : Number.isInteger(direct?.amount) && direct.amount > 0, `${label}: direct pricing must be a whole-dollar amount or quote-only.`);
-  assert(product.suppressWebsitePricing ? direct?.mode === "quote" : !product.personalized && !product.customAvailable || direct?.mode !== "fixed", `${label}: personalized products require a starting price or quote.`);
+  assert(!product.suppressWebsitePricing || direct?.mode === "quote", `${label}: pricing-suppressed products must remain quote-only.`);
+  assert(direct?.mode !== "starting" || Boolean(direct.note?.trim()), `${label}: starting pricing requires an explanation of what affects the price.`);
   assert(product.etsyUrl.includes(`/listing/${product.etsyListingId}/`), `${label}: listing URL does not match its ID.`);
   if (product.suppressWebsitePricing) {
     assert(product.priceDisplay === undefined && product.priceSnapshotDate === undefined, `${label}: website pricing must remain omitted.`);

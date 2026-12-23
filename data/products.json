@@ -2200,7 +2200,7 @@
       "longDescription": "Flowers are lovely, but a rose with their name on it feels especially personal. This laser-cut wooden rose makes a sweet gift for Valentine’s Day, a birthday, or just because. Ask us about the name and color choices currently offered.",
       "seoDescription": "Flowers are lovely, but a wooden rose with someone’s name incorporated into the stem makes it truly personal. A handcrafted keepsake that will never wilt.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 20
       }
     },
@@ -2307,7 +2307,7 @@
       "longDescription": "Put a heartfelt message where someone can see it every day. This personalized rose-and-heart stand makes a small, meaningful gift for Valentine’s Day, an anniversary, or anyone you want to remind that they are loved.",
       "seoDescription": "Personalized wooden rose and heart stand with layered flower and name lettering.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 15
       }
     },
@@ -2536,7 +2536,7 @@
       "longDescription": "Give roses with a message that can stay on display. This wooden bouquet and vase pairs roses with hearts that can carry personalized wording, making it a thoughtful Valentine’s Day or anniversary gift. Confirm the wording choices currently available.",
       "seoDescription": "Wooden rose bouquet and vase with personalized heart accents, shown from multiple angles.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 15
       }
     },
@@ -2742,7 +2742,7 @@
       "longDescription": "Brighten someone’s day with flowers made to stay on display beyond the occasion. This personalized wooden bouquet is a cheerful birthday, Mother’s Day, or just-because gift. Ask us about the design and personalization choices currently offered.",
       "seoDescription": "Give flowers that can stay on display beyond the occasion. This handcrafted wooden flower bouquet in a decorative vase is a thoughtful, personalized keepsake.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 20
       }
     },
@@ -2975,7 +2975,7 @@
       "longDescription": "Tell Mom she is your sunshine in a way she can put on display. This personalized sunflower sign turns a familiar sentiment into a Mother’s Day keepsake with wording chosen for her.",
       "seoDescription": "Personalized Mom sunflower sign with layered yellow petals and center lettering.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 25
       }
     },
@@ -3183,7 +3183,7 @@
       "longDescription": "Make a gift card feel more personal this Valentine’s Day. This wooden holder gives your card a place beside an engraved message, so the presentation becomes part of the gift. Ask us about current wording choices.",
       "seoDescription": "Personalized wooden Valentine gift card holder with engraved message and card slot.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 15
       }
     },
@@ -3273,7 +3273,7 @@
       "seoDescription": "Custom wooden rose vase with layered red flowers and message lettering.",
       "seoTitle": "Custom Wooden Rose Vase with Message",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 10
       }
     },
@@ -3427,7 +3427,7 @@
       "longDescription": "For the grandma, mom, or aunt who brightens your days, a personalized sunshine sign says it with a smile. Give it for Mother’s Day, a birthday, or simply to remind her how much she means to you.",
       "seoDescription": "Personalized sunshine sign with smiling sun and family message lettering.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 11
       }
     },
@@ -3521,7 +3521,7 @@
       "longDescription": "An anniversary is more than a number. This engraved cedar plaque gives a shared milestone a place in the home and makes a personal gift for the person who has lived every day of it with you.",
       "seoDescription": "Custom engraved cedar anniversary plaque with elapsed-time milestone layout.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 10
       }
     },
@@ -3638,7 +3638,7 @@
       "personalizationGuidance": "Custom engraved family name; ask us about current choices.",
       "longDescription": "A family name can turn a useful kitchen piece into a gift with a story. This custom-engraved acacia cutting board is well suited to weddings, housewarmings, and anniversaries. Confirm the name and date choices currently available.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 60
       }
     },
@@ -3810,7 +3810,8 @@
       "seoDescription": "Cherry wood scripture plaque with engraved Psalm 91 example and decorative border.",
       "directPricing": {
         "mode": "starting",
-        "amount": 75
+        "amount": 75,
+        "note": "Final pricing is confirmed after reviewing the passage length and layout."
       }
     },
     {
@@ -3984,7 +3985,7 @@
       "longDescription": "Mark a baby’s first Christmas with a keepsake for the family tree. This ornament can carry a name and year, giving parents or grandparents a small reminder of a very big holiday.",
       "seoDescription": "Personalized Baby’s First Christmas ornament with baby feet, name, and year.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 18
       }
     },
@@ -4202,7 +4203,7 @@
       "longDescription": "A first Christmas deserves its own place among the family keepsakes. This standing plaque brings a baby’s name and birth details together in a display that can come out again each holiday season. Confirm which details can be personalized before ordering.",
       "seoDescription": "Baby birth stats Christmas plaque with name and birth details, displayed on a stand.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 25
       }
     },
@@ -5538,7 +5539,7 @@
       "longDescription": "Make their Christmas tree a little more special with a personalized wooden snowflake ornament! Featuring the name of someone you love, this handcrafted keepsake adds a personal touch to your holiday decorations. It’s perfect for children, grandchildren, family members, or friends—a thoughtful gift they’ll look forward to hanging on the tree year after year.",
       "seoDescription": "Personalized wooden snowflake Christmas ornament with name and hanging ribbon.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 15
       }
     },
@@ -5647,7 +5648,7 @@
       "longDescription": "Make Santa part of your family’s Christmas traditions! This hand-painted wooden Santa ornament adds a personal touch to your holiday tree with a name and year to remember. Whether you’re celebrating a child’s first Christmas, adding to your family’s ornament collection, or giving someone a special holiday gift, it’s a keepsake you’ll enjoy bringing out year after year.",
       "seoDescription": "Personalized hand-painted wooden Santa ornament featuring a name and year of your choice. A festive Christmas tree keepsake and thoughtful holiday gift for family and friends.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 18
       }
     },
@@ -6520,7 +6521,7 @@
       "longDescription": "Some people may no longer be with us, but they’ll always have a special place in our hearts. This handcrafted angel wings memorial ornament is a beautiful way to honor someone you love during the holiday season. Personalized with their name and birth and passing dates, it creates a lasting tribute you can hang on your Christmas tree year after year, keeping their memory close during a time when they’re especially missed.",
       "seoDescription": "Personalized heart and angel-wings memorial ornament with In Loving Memory wording.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 25
       }
     },
@@ -6728,7 +6729,7 @@
       "longDescription": "Make Christmas a little more magical with a personalized wooden reindeer! This cheerful, hand-painted decoration features the name of your choice, making it a special addition to your holiday decor. Perfect for displaying on a mantel, shelf, or tabletop, it also makes a thoughtful Christmas gift for children, grandchildren, or anyone who loves the holiday season.",
       "seoDescription": "Personalized reindeer ornament with red nose, antlers, name lettering, and stand.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 12
       }
     },
@@ -9754,7 +9755,7 @@
       "longDescription": "Honor an officer’s service with a plaque made personal by their name. This Thin Blue Line design makes a meaningful gift for a retirement, milestone, or thank-you.",
       "seoDescription": "Personalized Thin Blue Line flag plaque with stars, blue stripe, and engraved name.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 75
       }
     },
@@ -9980,7 +9981,7 @@
       "longDescription": "Give a sports fan or athlete a place for their phone that is unmistakably theirs. This wooden holder pairs a sport silhouette with an engraved name, making a practical gift for a birthday, team milestone, or graduation. Ask us about current sport choices.",
       "seoDescription": "Personalized wooden sports phone holder with athlete silhouette and engraved name.",
       "directPricing": {
-        "mode": "starting",
+        "mode": "fixed",
         "amount": 15
       }
     },
@@ -10209,7 +10210,8 @@
       "seoDescription": "Custom engraved pencils with name or message lettering. Ask us about current pencil and case options.",
       "directPricing": {
         "mode": "starting",
-        "amount": 2
+        "amount": 2,
+        "note": "Final pricing is confirmed based on the pencil and case options selected."
       }
     }
   ],

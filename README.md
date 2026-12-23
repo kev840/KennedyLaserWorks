@@ -6,7 +6,7 @@ Production-oriented static website for Kennedy Laser Works, a made-to-order lase
 
 The catalog contains all 65 active Etsy listings captured on 2026-07-22. Every product record includes the verified Etsy listing title, a concise display title, displayed price snapshot, exact listing URL, an ordered image gallery, taxonomy, and only those personalization/custom flags supported by the listing title.
 
-Product photography is stored locally as ordered optimized WebP galleries with aligned JPEG fallbacks and intrinsic dimensions. The first image remains the catalog-card image. Direct pricing is managed in each product’s `directPricing` field (mode: fixed, starting, or quote; amount: whole US dollars). Customers request orders through Basin; final options, tax, shipping and payment are confirmed manually. Etsy is retained as catalog provenance and for reviews.
+Product photography is stored locally as ordered optimized WebP galleries with aligned JPEG fallbacks and intrinsic dimensions. The first image remains the catalog-card image. Direct pricing is managed in each product’s `directPricing` field (mode: fixed, starting, or quote; amount: whole US dollars). Standard personalization is included in fixed prices; reserve starting prices for genuinely variable options and explain them in the pricing note. Customers request orders through Basin; final options, tax, shipping and payment are confirmed manually. Etsy is retained as catalog provenance and for reviews.
 
 ## Architecture
 

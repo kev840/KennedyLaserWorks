@@ -310,6 +310,7 @@
         <h2 id="quick-view-title">${escapeHtml(product.displayTitle)}</h2>
         <p class="quick-view__description">${escapeHtml(productSummary(product))}</p>
         <p class="quick-view__price">${escapeHtml(window.KLWPriceLabel(product))}</p>
+        ${product.directPricing?.note ? `<p class="product-price-note">${escapeHtml(product.directPricing.note)}</p>` : ""}
         <dl class="quick-view__facts">${quickViewFacts(product)}</dl>
         <div class="quick-view__actions"><a class="button button--forest" href="${escapeHtml(window.KLWOrderUrl(product))}">${escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a><a class="arrow-link" href="${escapeHtml(window.KLWProductUrl(product))}">Full details <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
       </div>
