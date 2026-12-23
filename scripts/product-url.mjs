@@ -8,8 +8,8 @@ export const productPath = (product) => `/products/${productSlug(product)}.html`
 
 export const orderPath = (product) => `/order.html?product=${encodeURIComponent(product.id)}`;
 export const priceLabel = (product) => {
-  const { mode, amount } = product.directPricing || {};
+  const { mode, amount, sizeLabel } = product.directPricing || {};
   if (!["fixed", "starting"].includes(mode) || !Number.isInteger(amount) || amount <= 0) return "Request a Quote";
-  return `${mode === "starting" ? "Starting at " : ""}$${amount.toFixed(2)}`;
+  return `${mode === "starting" ? "Starting at " : ""}$${amount.toFixed(2)}${sizeLabel ? ` (${sizeLabel})` : ""}`;
 };
 export const orderLabel = (product) => priceLabel(product) === "Request a Quote" ? "Request a Quote" : "Request an Order";
