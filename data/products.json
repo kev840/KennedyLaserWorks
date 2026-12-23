@@ -13,8 +13,8 @@
       "longDescription": "Celebrate the places that helped make your family yours. This cherry wood plaque brings a family name together with two to four hand-painted country flags and an optional established year, making it a meaningful wedding, anniversary, or housewarming gift.",
       "seoDescription": "Personalized family name plaque crafted from solid cherry wood with 2–4 hand-painted country flags, an optional year, and laser-engraved details.",
       "suppressWebsitePricing": true,
-      "priceSummary": "Current pricing and available options are maintained on Etsy.",
-      "purchaseLabel": "View Current Pricing & Purchase on Etsy",
+      "priceSummary": "Request a quote for your chosen design and options.",
+      "purchaseLabel": "Request a Quote",
       "etsyUrl": "https://www.etsy.com/listing/4592833137/personalized-heritage-family-name-plaque",
       "primaryImage": "assets/images/products/4592833137-personalized-heritage-family-name-plaque.webp",
       "imageFallback": "assets/images/products/4592833137-personalized-heritage-family-name-plaque.jpg",
@@ -111,7 +111,7 @@
         "Laser-engraved details",
         "Hand-painted country flags"
       ],
-      "productionInformation": "Made to order in 7–10 days; shipping is calculated through Etsy.",
+      "productionInformation": "Made to order in 7–10 days; shipping is confirmed with your order.",
       "displayUse": "Indoor display only",
       "imageWidth": 1200,
       "imageHeight": 736,
@@ -176,7 +176,10 @@
           "alt": "Kennedy Laser Works maker mark on the reverse of the heritage plaque",
           "rank": 7
         }
-      ]
+      ],
+      "directPricing": {
+        "mode": "quote"
+      }
     },
     {
       "id": "etsy-1862372498",
@@ -298,7 +301,11 @@
       "seoDescription": "Round Happy St. Paddy’s Day wooden sign with raised lettering and shamrocks for seasonal door or wall decor.",
       "bestFor": "St. Patrick's Day decorating",
       "longDescription": "Add a little Irish charm to your home this St. Patrick’s Day! This handcrafted shamrock door hanger features a cheerful “Happy St. Paddy’s Day” greeting and makes a festive addition to your front door, entryway, or seasonal decorations.",
-      "seoTitle": "Happy St. Paddy’s Day Shamrock Door Hanger"
+      "seoTitle": "Happy St. Paddy’s Day Shamrock Door Hanger",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1862376778",
@@ -422,7 +429,11 @@
         }
       ],
       "longDescription": "Bring a little Irish cheer into your home with this handcrafted Sláinte shamrock wall hanging! “Sláinte” is a traditional Irish toast meaning “health,” making this a festive decoration for St. Patrick’s Day or a fun gift for anyone proud of their Irish heritage.",
-      "seoDescription": "Green Sláinte shamrock wall hanging with layered lettering for St. Patrick’s Day decorating."
+      "seoDescription": "Green Sláinte shamrock wall hanging with layered lettering for St. Patrick’s Day decorating.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1877180521",
@@ -542,7 +553,11 @@
         }
       ],
       "longDescription": "Let your St. Patrick’s Day decorations show their sense of humor. The “Kiss Me I’m Irish” sign is a playful way to celebrate the holiday and share a laugh with guests.",
-      "seoDescription": "Kiss Me I’m Irish wooden leprechaun sign with green hat and shamrock details."
+      "seoDescription": "Kiss Me I’m Irish wooden leprechaun sign with green hat and shamrock details.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1866684180",
@@ -644,7 +659,11 @@
       ],
       "longDescription": "Set the mood for St. Patrick’s Day before guests even step inside. This clover-themed hanger adds a festive greeting to an entryway or holiday display.",
       "seoDescription": "Round Happy St. Patrick’s Day clover door hanger with green shamrock accents.",
-      "seoTitle": "Happy St. Patrick’s Day Clover Door Hanger"
+      "seoTitle": "Happy St. Patrick’s Day Clover Door Hanger",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1866686448",
@@ -745,7 +764,11 @@
       ],
       "longDescription": "Start the St. Patrick’s Day shenanigans before the party does. This playful shamrock sign feels right at home in a festive gathering or beside the rest of your Irish holiday decorations.",
       "seoDescription": "Let the Shenanigans Begin shamrock sign for playful St. Patrick’s Day decorating.",
-      "seoTitle": "Let the Shenanigans Begin Shamrock Sign"
+      "seoTitle": "Let the Shenanigans Begin Shamrock Sign",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1876924045",
@@ -866,7 +889,11 @@
         }
       ],
       "longDescription": "Frame an indoor doorway with a little Irish luck. These two shamrock corner accents give St. Patrick’s Day decorating a fresh spot beyond the usual wall sign.",
-      "seoDescription": "Pair of green shamrock door corner decorations for St. Patrick’s Day."
+      "seoDescription": "Pair of green shamrock door corner decorations for St. Patrick’s Day.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 30
+      }
     },
     {
       "id": "etsy-1882522569",
@@ -1008,7 +1035,11 @@
         }
       ],
       "longDescription": "Give family and friends a sweet spring welcome. This Easter bunny sign adds a friendly greeting to an entryway or seasonal display without needing a special occasion beyond the holiday itself.",
-      "seoDescription": "Wooden Easter bunny welcome sign with layered ears and floral accents."
+      "seoDescription": "Wooden Easter bunny welcome sign with layered ears and floral accents.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 25
+      }
     },
     {
       "id": "etsy-1883039621",
@@ -1129,7 +1160,11 @@
         }
       ],
       "longDescription": "Hop into spring with a little Easter cheer! Welcome family and friends with this handcrafted Easter Bunny Door Hanger, a festive way to brighten your entryway and celebrate the season. It also makes a sweet Easter gift for someone special.",
-      "seoDescription": "Round Easter bunny door hanger with pastel lettering and spring flowers."
+      "seoDescription": "Round Easter bunny door hanger with pastel lettering and spring flowers.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1870389588",
@@ -1271,7 +1306,11 @@
         }
       ],
       "longDescription": "Every bunny is welcome! Bring some Easter cheer to your home with this playful, handcrafted welcome sign. Featuring an adorable bunny-and-carrot theme, it’s a fun way to greet family and friends and brighten up your spring decorations.",
-      "seoDescription": "Every Bunny Welcome Easter sign with carrot and bunny-ear details."
+      "seoDescription": "Every Bunny Welcome Easter sign with carrot and bunny-ear details.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1868853834",
@@ -1395,7 +1434,11 @@
         }
       ],
       "longDescription": "Celebrate the true meaning of Easter with this handcrafted “He Is Risen” sign. It’s a beautiful reminder of the hope and joy of Christ’s resurrection, a meaningful addition to your Easter decorations, or a thoughtful gift for someone who shares your faith.",
-      "seoDescription": "He Is Risen wooden Easter sign with white doves and leafy branches."
+      "seoDescription": "He Is Risen wooden Easter sign with white doves and leafy branches.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1870390726",
@@ -1538,7 +1581,11 @@
       ],
       "longDescription": "Welcome spring with a little bunny charm! This handcrafted Spring Bunny Door Hanger brings a cheerful touch to your front door or entryway. Perfect for celebrating the arrival of warmer weather, it’s a decoration you can enjoy throughout the spring season, not just Easter.",
       "seoDescription": "Spring bunny welcome door hanger with ears, paw prints, and layered lettering.",
-      "seoTitle": "Bunny Ear Spring Welcome Door Hanger"
+      "seoTitle": "Bunny Ear Spring Welcome Door Hanger",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1884571887",
@@ -1679,7 +1726,11 @@
         }
       ],
       "longDescription": "Hop into Easter with a little fun! This playful “Hip Hop” Easter sign brings a cheerful touch to your spring decorating. It’s perfect for adding some personality to your home or giving as a fun Easter gift to someone who loves the holiday.",
-      "seoDescription": "Colorful Hip Hop Easter sign with carrot accents and layered lettering."
+      "seoDescription": "Colorful Hip Hop Easter sign with carrot accents and layered lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1870393112",
@@ -1819,7 +1870,11 @@
         }
       ],
       "longDescription": "A little chick with a big hello! Welcome spring with this adorable handcrafted Easter Chick Sign. Its cheerful personality makes it a sweet addition to your seasonal decorations and a fun way to brighten your home for Easter and beyond.",
-      "seoDescription": "Easter chick sign with flowers and a small hi greeting for spring decor."
+      "seoDescription": "Easter chick sign with flowers and a small hi greeting for spring decor.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1861595697",
@@ -2142,8 +2197,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/bf71e4/7340794216/il_fullxfull.7340794216_tu5x.jpg"
         }
       ],
-      "longDescription": "Flowers are lovely, but a rose with their name on it feels especially personal. This laser-cut wooden rose makes a sweet gift for Valentine’s Day, a birthday, or just because. Check Etsy for the name and color choices currently offered.",
-      "seoDescription": "Flowers are lovely, but a wooden rose with someone’s name incorporated into the stem makes it truly personal. A handcrafted keepsake that will never wilt."
+      "longDescription": "Flowers are lovely, but a rose with their name on it feels especially personal. This laser-cut wooden rose makes a sweet gift for Valentine’s Day, a birthday, or just because. Ask us about the name and color choices currently offered.",
+      "seoDescription": "Flowers are lovely, but a wooden rose with someone’s name incorporated into the stem makes it truly personal. A handcrafted keepsake that will never wilt.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 20
+      }
     },
     {
       "id": "etsy-1848995784",
@@ -2246,7 +2305,11 @@
         }
       ],
       "longDescription": "Put a heartfelt message where someone can see it every day. This personalized rose-and-heart stand makes a small, meaningful gift for Valentine’s Day, an anniversary, or anyone you want to remind that they are loved.",
-      "seoDescription": "Personalized wooden rose and heart stand with layered flower and name lettering."
+      "seoDescription": "Personalized wooden rose and heart stand with layered flower and name lettering.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1850465654",
@@ -2470,8 +2533,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/101570/6597115616/il_fullxfull.6597115616_25yd.jpg"
         }
       ],
-      "longDescription": "Give roses with a message that can stay on display. This wooden bouquet and vase pairs roses with hearts that can carry personalized wording, making it a thoughtful Valentine’s Day or anniversary gift. Confirm the wording choices currently offered on Etsy.",
-      "seoDescription": "Wooden rose bouquet and vase with personalized heart accents, shown from multiple angles."
+      "longDescription": "Give roses with a message that can stay on display. This wooden bouquet and vase pairs roses with hearts that can carry personalized wording, making it a thoughtful Valentine’s Day or anniversary gift. Confirm the wording choices currently available.",
+      "seoDescription": "Wooden rose bouquet and vase with personalized heart accents, shown from multiple angles.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1850475366",
@@ -2672,8 +2739,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/706f0e/6597176740/il_fullxfull.6597176740_jeqy.jpg"
         }
       ],
-      "longDescription": "Brighten someone’s day with flowers made to stay on display beyond the occasion. This personalized wooden bouquet is a cheerful birthday, Mother’s Day, or just-because gift. See Etsy for the design and personalization choices currently offered.",
-      "seoDescription": "Give flowers that can stay on display beyond the occasion. This handcrafted wooden flower bouquet in a decorative vase is a thoughtful, personalized keepsake."
+      "longDescription": "Brighten someone’s day with flowers made to stay on display beyond the occasion. This personalized wooden bouquet is a cheerful birthday, Mother’s Day, or just-because gift. Ask us about the design and personalization choices currently offered.",
+      "seoDescription": "Give flowers that can stay on display beyond the occasion. This handcrafted wooden flower bouquet in a decorative vase is a thoughtful, personalized keepsake.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 20
+      }
     },
     {
       "id": "etsy-1885903579",
@@ -2902,7 +2973,11 @@
         }
       ],
       "longDescription": "Tell Mom she is your sunshine in a way she can put on display. This personalized sunflower sign turns a familiar sentiment into a Mother’s Day keepsake with wording chosen for her.",
-      "seoDescription": "Personalized Mom sunflower sign with layered yellow petals and center lettering."
+      "seoDescription": "Personalized Mom sunflower sign with layered yellow petals and center lettering.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 25
+      }
     },
     {
       "id": "etsy-1870692117",
@@ -3105,8 +3180,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/2cbe72/6626561338/il_fullxfull.6626561338_67g3.jpg"
         }
       ],
-      "longDescription": "Make a gift card feel more personal this Valentine’s Day. This wooden holder gives your card a place beside an engraved message, so the presentation becomes part of the gift. Check Etsy for current wording choices.",
-      "seoDescription": "Personalized wooden Valentine gift card holder with engraved message and card slot."
+      "longDescription": "Make a gift card feel more personal this Valentine’s Day. This wooden holder gives your card a place beside an engraved message, so the presentation becomes part of the gift. Ask us about current wording choices.",
+      "seoDescription": "Personalized wooden Valentine gift card holder with engraved message and card slot.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1849696848",
@@ -3189,10 +3268,14 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/55b766/6593430810/il_fullxfull.6593430810_gmys.jpg"
         }
       ],
-      "variantOverview": "'Love Conquers All' or personalized text; confirm current choices on Etsy.",
+      "variantOverview": "'Love Conquers All' or personalized text; confirm current choices with us.",
       "longDescription": "Give someone special roses that will never wilt! This handcrafted wooden rose vase is a beautiful way to celebrate love, whether it’s Valentine’s Day, an anniversary, or simply a reminder of how much someone means to you. Add a personal message to make it a keepsake they’ll treasure for years to come.",
       "seoDescription": "Custom wooden rose vase with layered red flowers and message lettering.",
-      "seoTitle": "Custom Wooden Rose Vase with Message"
+      "seoTitle": "Custom Wooden Rose Vase with Message",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 10
+      }
     },
     {
       "id": "etsy-1884780928",
@@ -3342,7 +3425,11 @@
         }
       ],
       "longDescription": "For the grandma, mom, or aunt who brightens your days, a personalized sunshine sign says it with a smile. Give it for Mother’s Day, a birthday, or simply to remind her how much she means to you.",
-      "seoDescription": "Personalized sunshine sign with smiling sun and family message lettering."
+      "seoDescription": "Personalized sunshine sign with smiling sun and family message lettering.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1532033461",
@@ -3432,7 +3519,11 @@
       ],
       "bestFor": "Anniversary milestones",
       "longDescription": "An anniversary is more than a number. This engraved cedar plaque gives a shared milestone a place in the home and makes a personal gift for the person who has lived every day of it with you.",
-      "seoDescription": "Custom engraved cedar anniversary plaque with elapsed-time milestone layout."
+      "seoDescription": "Custom engraved cedar anniversary plaque with elapsed-time milestone layout.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 10
+      }
     },
     {
       "id": "etsy-1788982364",
@@ -3544,8 +3635,12 @@
       "materials": [
         "Acacia wood"
       ],
-      "personalizationGuidance": "Custom engraved family name; see Etsy for current choices.",
-      "longDescription": "A family name can turn a useful kitchen piece into a gift with a story. This custom-engraved acacia cutting board is well suited to weddings, housewarmings, and anniversaries. Confirm the name and date choices currently offered on Etsy."
+      "personalizationGuidance": "Custom engraved family name; ask us about current choices.",
+      "longDescription": "A family name can turn a useful kitchen piece into a gift with a story. This custom-engraved acacia cutting board is well suited to weddings, housewarmings, and anniversaries. Confirm the name and date choices currently available.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 60
+      }
     },
     {
       "id": "etsy-1883936482",
@@ -3712,7 +3807,11 @@
         "Cherry wood"
       ],
       "longDescription": "Choose a scripture or Bible passage that speaks to the person receiving this cherry wood plaque. You can supply the passage you would like engraved; Psalm 91 is simply the example shown. Confirm text length and layout details before ordering.",
-      "seoDescription": "Cherry wood scripture plaque with engraved Psalm 91 example and decorative border."
+      "seoDescription": "Cherry wood scripture plaque with engraved Psalm 91 example and decorative border.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 75
+      }
     },
     {
       "id": "etsy-4419416776",
@@ -3883,7 +3982,11 @@
         }
       ],
       "longDescription": "Mark a baby’s first Christmas with a keepsake for the family tree. This ornament can carry a name and year, giving parents or grandparents a small reminder of a very big holiday.",
-      "seoDescription": "Personalized Baby’s First Christmas ornament with baby feet, name, and year."
+      "seoDescription": "Personalized Baby’s First Christmas ornament with baby feet, name, and year.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 18
+      }
     },
     {
       "id": "etsy-4419409067",
@@ -4097,7 +4200,11 @@
         }
       ],
       "longDescription": "A first Christmas deserves its own place among the family keepsakes. This standing plaque brings a baby’s name and birth details together in a display that can come out again each holiday season. Confirm which details can be personalized before ordering.",
-      "seoDescription": "Baby birth stats Christmas plaque with name and birth details, displayed on a stand."
+      "seoDescription": "Baby birth stats Christmas plaque with name and birth details, displayed on a stand.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 25
+      }
     },
     {
       "id": "etsy-4416978452",
@@ -4219,7 +4326,11 @@
         }
       ],
       "longDescription": "Bring a little old-fashioned Christmas charm into your home! Featuring a classic red pickup truck hauling home the Christmas tree, this handcrafted wooden sign captures the warmth and nostalgia of the holiday season. It’s a festive addition to your Christmas decorations and a wonderful way to welcome the most wonderful time of the year.",
-      "seoDescription": "Round Merry Christmas sign with a red tree truck, snowflakes, and layered lettering."
+      "seoDescription": "Round Merry Christmas sign with a red tree truck, snowflakes, and layered lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4416978641",
@@ -4380,7 +4491,11 @@
         }
       ],
       "longDescription": "Bring the magic of Christmas into your home! This handcrafted Santa & Tree Christmas Sign captures the joy and excitement of the holiday season. It’s perfect for adding a festive touch to your Christmas decorations, welcoming family and friends, or giving as a thoughtful gift to someone who loves Christmas.",
-      "seoDescription": "Round Santa and Christmas tree sign with snowflakes and Merry Christmas lettering."
+      "seoDescription": "Round Santa and Christmas tree sign with snowflakes and Merry Christmas lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4416967967",
@@ -4501,7 +4616,11 @@
         }
       ],
       "longDescription": "Make Santa feel expected. The “Santa Stop Here” sign is a playful addition to Christmas decorating, especially for a home with little ones watching for his arrival.",
-      "seoDescription": "Santa Stop Here Christmas sign with Santa-suit belt and red layered design."
+      "seoDescription": "Santa Stop Here Christmas sign with Santa-suit belt and red layered design.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4416948895",
@@ -4623,7 +4742,11 @@
         }
       ],
       "longDescription": "For anyone who loves a quiet winter scene, this cabin sign brings that feeling into Christmas decorating. It makes a welcoming addition to a cozy room or a gift for someone who looks forward to the season all year.",
-      "seoDescription": "Winter cabin Christmas sign with sleigh silhouette, evergreens, and layered lettering."
+      "seoDescription": "Winter cabin Christmas sign with sleigh silhouette, evergreens, and layered lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4416934607",
@@ -4765,7 +4888,11 @@
         }
       ],
       "longDescription": "Spread a little Christmas joy! This handcrafted wooden wreath sign brings together classic holiday greenery, a festive red bow, and a cheerful message that captures the spirit of the season. It’s a beautiful way to welcome family and friends, brighten your Christmas decorations, or give someone a little extra joy this holiday season.",
-      "seoDescription": "Round JOY Christmas wreath sign with green leaves, berries, and red bow."
+      "seoDescription": "Round JOY Christmas wreath sign with green leaves, berries, and red bow.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4387533985",
@@ -4907,7 +5034,11 @@
         }
       ],
       "longDescription": "Welcome guests with all the charm of a gingerbread house, minus the baking. This Christmas sign brings a playful holiday greeting to a family room or entryway.",
-      "seoDescription": "Gingerbread house welcome sign with candy canes and layered holiday lettering."
+      "seoDescription": "Gingerbread house welcome sign with candy canes and layered holiday lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4388098488",
@@ -5067,7 +5198,11 @@
         }
       ],
       "longDescription": "Give the tree a little gingerbread cheer. This wooden mug ornament makes a sweet addition to a family’s Christmas collection or a small gift for someone who loves holiday treats.",
-      "seoDescription": "Gingerbread mug Christmas ornament with red cup, festive lettering, and hanging ribbon."
+      "seoDescription": "Gingerbread mug Christmas ornament with red cup, festive lettering, and hanging ribbon.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-4411996661",
@@ -5293,7 +5428,11 @@
         }
       ],
       "longDescription": "Celebrate the true meaning of Christmas with these handcrafted wooden cross ornaments. Featuring scripture and faith-inspired messages, they bring a meaningful reminder of the season to your Christmas tree. They make a thoughtful gift for family, friends, or anyone who wants to keep faith at the heart of their holiday celebrations.",
-      "seoDescription": "Celebrate the true meaning of Christmas with handcrafted wooden cross ornaments featuring scripture and faith-inspired messages. Meaningful holiday gifts and keepsakes."
+      "seoDescription": "Celebrate the true meaning of Christmas with handcrafted wooden cross ornaments featuring scripture and faith-inspired messages. Meaningful holiday gifts and keepsakes.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1803229743",
@@ -5397,7 +5536,11 @@
         }
       ],
       "longDescription": "Make their Christmas tree a little more special with a personalized wooden snowflake ornament! Featuring the name of someone you love, this handcrafted keepsake adds a personal touch to your holiday decorations. It’s perfect for children, grandchildren, family members, or friends—a thoughtful gift they’ll look forward to hanging on the tree year after year.",
-      "seoDescription": "Personalized wooden snowflake Christmas ornament with name and hanging ribbon."
+      "seoDescription": "Personalized wooden snowflake Christmas ornament with name and hanging ribbon.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1812525171",
@@ -5502,7 +5645,11 @@
         }
       ],
       "longDescription": "Make Santa part of your family’s Christmas traditions! This hand-painted wooden Santa ornament adds a personal touch to your holiday tree with a name and year to remember. Whether you’re celebrating a child’s first Christmas, adding to your family’s ornament collection, or giving someone a special holiday gift, it’s a keepsake you’ll enjoy bringing out year after year.",
-      "seoDescription": "Personalized hand-painted wooden Santa ornament featuring a name and year of your choice. A festive Christmas tree keepsake and thoughtful holiday gift for family and friends."
+      "seoDescription": "Personalized hand-painted wooden Santa ornament featuring a name and year of your choice. A festive Christmas tree keepsake and thoughtful holiday gift for family and friends.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 18
+      }
     },
     {
       "id": "etsy-1789669600",
@@ -5582,7 +5729,11 @@
       ],
       "longDescription": "Some years deserve to be remembered! Celebrate a special year with this handcrafted wooden Christmas ornament featuring a charming winter cabin scene. Whether it marks a memorable Christmas, a family milestone, or another special occasion, it’s a keepsake that brings back treasured memories each time you decorate the tree.",
       "seoDescription": "Multi-layer wooden year ornament with winter cabin, trees, and raised year lettering.",
-      "seoTitle": "Layered Wooden Year Ornament with Winter Cabin"
+      "seoTitle": "Layered Wooden Year Ornament with Winter Cabin",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1822156267",
@@ -5706,8 +5857,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0240de/6459266687/il_fullxfull.6459266687_6x0p.jpg"
         }
       ],
-      "longDescription": "For someone who enjoys political keepsakes with a sense of humor, this “Daddy’s Home” ornament makes a conversation piece on the tree. Check the Etsy listing for the exact year and design currently offered.",
-      "seoDescription": "Engraved Daddy’s Home ornament with house illustration and year detail."
+      "longDescription": "For someone who enjoys political keepsakes with a sense of humor, this “Daddy’s Home” ornament makes a conversation piece on the tree. Ask us about the exact year and design currently offered.",
+      "seoDescription": "Engraved Daddy’s Home ornament with house illustration and year detail.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 20
+      }
     },
     {
       "id": "etsy-1822162411",
@@ -5829,7 +5984,11 @@
         }
       ],
       "longDescription": "For a Trump supporter who collects election memorabilia, this engraved wooden ornament offers a way to mark the 2024 campaign at Christmas. It makes a distinctive gift for someone whose holiday collection reflects that moment.",
-      "seoDescription": "Trump 2024 wooden ornament with raised lettering, stars, and red stripes."
+      "seoDescription": "Trump 2024 wooden ornament with raised lettering, stars, and red stripes.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 20
+      }
     },
     {
       "id": "etsy-1807980228",
@@ -5986,7 +6145,11 @@
         }
       ],
       "seoDescription": "Laser-cut wooden decorative box with candle, deer, and snowflake cutouts. An open-top organizer for pens, pencils, and small accessories.",
-      "longDescription": "Rustic charm meets practical storage! This handcrafted, laser-cut wooden box features decorative candles, a deer, and snowflake details. Perfect for keeping pens, pencils, small accessories, or keepsakes organized while adding a touch of handmade character to your desk."
+      "longDescription": "Rustic charm meets practical storage! This handcrafted, laser-cut wooden box features decorative candles, a deer, and snowflake details. Perfect for keeping pens, pencils, small accessories, or keepsakes organized while adding a touch of handmade character to your desk.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 20
+      }
     },
     {
       "id": "etsy-1788571932",
@@ -6355,7 +6518,11 @@
         }
       ],
       "longDescription": "Some people may no longer be with us, but they’ll always have a special place in our hearts. This handcrafted angel wings memorial ornament is a beautiful way to honor someone you love during the holiday season. Personalized with their name and birth and passing dates, it creates a lasting tribute you can hang on your Christmas tree year after year, keeping their memory close during a time when they’re especially missed.",
-      "seoDescription": "Personalized heart and angel-wings memorial ornament with In Loving Memory wording."
+      "seoDescription": "Personalized heart and angel-wings memorial ornament with In Loving Memory wording.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 25
+      }
     },
     {
       "id": "etsy-1802696847",
@@ -6559,7 +6726,11 @@
         }
       ],
       "longDescription": "Make Christmas a little more magical with a personalized wooden reindeer! This cheerful, hand-painted decoration features the name of your choice, making it a special addition to your holiday decor. Perfect for displaying on a mantel, shelf, or tabletop, it also makes a thoughtful Christmas gift for children, grandchildren, or anyone who loves the holiday season.",
-      "seoDescription": "Personalized reindeer ornament with red nose, antlers, name lettering, and stand."
+      "seoDescription": "Personalized reindeer ornament with red nose, antlers, name lettering, and stand.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 12
+      }
     },
     {
       "id": "etsy-4358215881",
@@ -6757,7 +6928,11 @@
         }
       ],
       "longDescription": "Turn a fan room into a little tribute to a favorite space saga. This layered wood sign adds a bold focal point for someone who likes their sci-fi collectibles out where they can be enjoyed.",
-      "seoDescription": "Layered black and yellow star-inspired sci-fi wordmark sign for wall decor."
+      "seoDescription": "Layered black and yellow star-inspired sci-fi wordmark sign for wall decor.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4358161160",
@@ -6895,7 +7070,11 @@
         }
       ],
       "longDescription": "For the fan who keeps one foot on the dark side, this helmet wall art brings a familiar sci-fi mood to a media room or game space. It gives a favorite villain a place beyond the screen.",
-      "seoDescription": "Dark galactic helmet wall art with layered black and light facial details."
+      "seoDescription": "Dark galactic helmet wall art with layered black and light facial details.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4358199201",
@@ -7053,7 +7232,11 @@
         }
       ],
       "longDescription": "Give your favorite little droid a place in the room. This layered astromech wall art adds character to a game space, themed bedroom, or display of sci-fi favorites.",
-      "seoDescription": "Blue and white astromech droid wall art with layered panels and domed head."
+      "seoDescription": "Blue and white astromech droid wall art with layered panels and domed head.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4358191831",
@@ -7191,7 +7374,11 @@
         }
       ],
       "longDescription": "A sci-fi collection could use an unmistakable helmet at its center. This layered galactic soldier sign brings a bold fan favorite to a wall without needing a whole galaxy of space.",
-      "seoDescription": "Black and white galactic soldier helmet sign with graphic visor details."
+      "seoDescription": "Black and white galactic soldier helmet sign with graphic visor details.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4358139752",
@@ -7330,7 +7517,11 @@
         }
       ],
       "longDescription": "A playful nod to the galaxy’s most determined bounty hunters, this helmet wall art makes a striking piece for a fan’s room or collection. Pair it with other sci-fi favorites or let it have the wall to itself.",
-      "seoDescription": "Blue bounty hunter helmet wall art with red visor and yellow accents."
+      "seoDescription": "Blue bounty hunter helmet wall art with red visor and yellow accents.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4369100262",
@@ -7470,7 +7661,11 @@
         }
       ],
       "longDescription": "If fall mornings mean hot coffee and crisp air to you, this “Hello Fall” sign fits right in. Bring it into a kitchen or seasonal display to welcome the coziest part of the year.",
-      "seoDescription": "Round Hello Fall coffee sign with pumpkin, autumn leaves, and steaming mug."
+      "seoDescription": "Round Hello Fall coffee sign with pumpkin, autumn leaves, and steaming mug.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4369106717",
@@ -7610,7 +7805,11 @@
         }
       ],
       "longDescription": "Welcome pumpkin season with a sign that feels cheerful rather than spooky. This “Hello Fall” piece makes an easy starting point for decorating an entryway or family room for autumn.",
-      "seoDescription": "Round Hello Fall pumpkin sign with layered orange pumpkin and fall leaves."
+      "seoDescription": "Round Hello Fall pumpkin sign with layered orange pumpkin and fall leaves.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4367356545",
@@ -7750,7 +7949,11 @@
         }
       ],
       "longDescription": "For the person who waits all year for cider, sweaters, and falling leaves, this plaid pumpkin sign says fall has arrived. Give it a place with your autumn decor or gift it to a fellow fall enthusiast.",
-      "seoDescription": "Round buffalo plaid pumpkin fall sign with seasonal words around the border."
+      "seoDescription": "Round buffalo plaid pumpkin fall sign with seasonal words around the border.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4358228565",
@@ -7891,7 +8094,11 @@
         }
       ],
       "longDescription": "Make autumn decorating feel like a trip to the pumpkin patch. The “Welcome Fall” truck sign brings a warm seasonal greeting to a room or entryway.",
-      "seoDescription": "Welcome Fall truck sign with pumpkin-filled truck and layered autumn lettering."
+      "seoDescription": "Welcome Fall truck sign with pumpkin-filled truck and layered autumn lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4365036709",
@@ -8038,7 +8245,11 @@
         }
       ],
       "longDescription": "Your Halloween decorating can have a little haunted-house humor without losing its homey feel. This “Home Sweet Haunted Home” sign is ready to join a playful spooky-season display.",
-      "seoDescription": "Home Sweet Haunted Home Halloween sign with white house, bats, and moon."
+      "seoDescription": "Home Sweet Haunted Home Halloween sign with white house, bats, and moon.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4365034883",
@@ -8179,7 +8390,11 @@
         }
       ],
       "longDescription": "Set a playful mood for Halloween before the trick-or-treaters arrive. This ghost sign brings a familiar holiday greeting to an indoor entryway or party display.",
-      "seoDescription": "Trick or Treat ghost sign with white ghost, bats, and layered lettering."
+      "seoDescription": "Trick or Treat ghost sign with white ghost, bats, and layered lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4365032439",
@@ -8322,7 +8537,11 @@
         }
       ],
       "longDescription": "Give the entryway a theatrical Halloween warning. “Enter If You Dare” makes this spider-and-bat sign a fun choice for a spooky party or seasonal display.",
-      "seoDescription": "Halloween welcome sign with spider web, bats, and Enter If You Dare wording."
+      "seoDescription": "Halloween welcome sign with spider web, bats, and Enter If You Dare wording.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4365030081",
@@ -8470,7 +8689,11 @@
         }
       ],
       "longDescription": "Guests have been warned—and welcomed. This haunted-house sign adds a mischievous “Enter at Your Own Risk” message to Halloween decorating.",
-      "seoDescription": "Haunted house welcome sign with bats and Enter at Your Own Risk message."
+      "seoDescription": "Haunted house welcome sign with bats and Enter at Your Own Risk message.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4363030172",
@@ -8610,7 +8833,11 @@
         }
       ],
       "longDescription": "Imagine a little broom shop in Salem that only opens in October. This “Salem Broom Co.” sign brings that playful witchy story to a Halloween display or a gift for someone who loves the season.",
-      "seoDescription": "Salem Broom Co. Halloween sign with broom, witch hat, and shop-style lettering."
+      "seoDescription": "Salem Broom Co. Halloween sign with broom, witch hat, and shop-style lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4363024932",
@@ -8753,7 +8980,11 @@
         }
       ],
       "longDescription": "For Halloween decorating that leans spooky rather than silly, this spider-web welcome sign sets the tone. It makes a dramatic greeting for an indoor entryway or themed gathering.",
-      "seoDescription": "Gothic spider web welcome sign with pale web lines and large lettering."
+      "seoDescription": "Gothic spider web welcome sign with pale web lines and large lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-4363044963",
@@ -8889,7 +9120,11 @@
         }
       ],
       "longDescription": "Bring that “sit and unwind” feeling into a room you use every day. This Adirondack chair sign suits a coastal-inspired space or a gift for someone who is happiest near the water.",
-      "seoDescription": "Coastal Relax sign with four colorful Adirondack chairs and Sit & Unwind lettering."
+      "seoDescription": "Coastal Relax sign with four colorful Adirondack chairs and Sit & Unwind lettering.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1894832635",
@@ -9094,7 +9329,11 @@
         }
       ],
       "longDescription": "Give your patients something to smile about before they even sit in the dental chair! This cheerful, handcrafted wooden sign features a friendly smiling tooth that adds a welcoming touch to any dental office. Customize it with your practice’s name for a personal touch that makes your reception area feel warm and inviting. It’s perfect for pediatric and family dental practices and also makes a thoughtful gift for your favorite dentist!",
-      "seoDescription": "Dental office welcome sign with smiling tooth, toothbrushes, and blue banner."
+      "seoDescription": "Dental office welcome sign with smiling tooth, toothbrushes, and blue banner.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 45
+      }
     },
     {
       "id": "etsy-1879838368",
@@ -9232,7 +9471,11 @@
         }
       ],
       "longDescription": "Create a quiet focal point in a yoga or meditation space. This lavender Om lotus wall art offers a gentle visual reminder to pause and make room for calm.",
-      "seoDescription": "Lavender lotus wall art with raised Om symbol and layered petals."
+      "seoDescription": "Lavender lotus wall art with raised Om symbol and layered petals.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 11
+      }
     },
     {
       "id": "etsy-1877081874",
@@ -9309,7 +9552,11 @@
         }
       ],
       "longDescription": "For the coworker who has said everything except the word, this wooden F-Bomb is a cheeky desk gift. It brings a bit of humor to a work space without needing an instruction manual.",
-      "seoDescription": "F-Bomb novelty desk accessory with a cutout letter F design, shown on a tabletop and in close view."
+      "seoDescription": "F-Bomb novelty desk accessory with a cutout letter F design, shown on a tabletop and in close view.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 7
+      }
     },
     {
       "id": "etsy-1876931456",
@@ -9392,7 +9639,11 @@
       ],
       "dimensions": "8.5 × 11.75 inches",
       "longDescription": "If your business prefers cash payments, this sign gives customers a clear explanation at checkout. Its message is direct and easy to spot beside a register or payment terminal.",
-      "seoDescription": "Cash Is King business sign with Shoppers Notice message and payment wording."
+      "seoDescription": "Cash Is King business sign with Shoppers Notice message and payment wording.",
+      "directPricing": {
+        "mode": "fixed",
+        "amount": 30
+      }
     },
     {
       "id": "etsy-1788479534",
@@ -9501,7 +9752,11 @@
         }
       ],
       "longDescription": "Honor an officer’s service with a plaque made personal by their name. This Thin Blue Line design makes a meaningful gift for a retirement, milestone, or thank-you.",
-      "seoDescription": "Personalized Thin Blue Line flag plaque with stars, blue stripe, and engraved name."
+      "seoDescription": "Personalized Thin Blue Line flag plaque with stars, blue stripe, and engraved name.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 75
+      }
     },
     {
       "id": "etsy-1800371919",
@@ -9722,8 +9977,12 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/32d20c/6301213544/il_fullxfull.6301213544_dl5u.jpg"
         }
       ],
-      "longDescription": "Give a sports fan or athlete a place for their phone that is unmistakably theirs. This wooden holder pairs a sport silhouette with an engraved name, making a practical gift for a birthday, team milestone, or graduation. Confirm current sport choices on Etsy.",
-      "seoDescription": "Personalized wooden sports phone holder with athlete silhouette and engraved name."
+      "longDescription": "Give a sports fan or athlete a place for their phone that is unmistakably theirs. This wooden holder pairs a sport silhouette with an engraved name, making a practical gift for a birthday, team milestone, or graduation. Ask us about current sport choices.",
+      "seoDescription": "Personalized wooden sports phone holder with athlete silhouette and engraved name.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 15
+      }
     },
     {
       "id": "etsy-1535491922",
@@ -9946,12 +10205,17 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0b201b/6690625313/il_fullxfull.6690625313_392c.jpg"
         }
       ],
-      "longDescription": "A name or short message can make an everyday pencil feel surprisingly personal. These custom engraved pencils suit teacher gifts, team events, or a desk shared by many people. Check Etsy for current pencil and case choices.",
-      "seoDescription": "Custom engraved pencils with name or message lettering. See Etsy for current pencil and case options."
+      "longDescription": "A name or short message can make an everyday pencil feel surprisingly personal. These custom engraved pencils suit teacher gifts, team events, or a desk shared by many people. Ask us about current pencil and case choices.",
+      "seoDescription": "Custom engraved pencils with name or message lettering. Ask us about current pencil and case options.",
+      "directPricing": {
+        "mode": "starting",
+        "amount": 2
+      }
     }
   ],
   "imagePolicy": {
     "format": "Ordered local WebP and JPEG galleries, maximum 1200px edge",
     "source": "All listing photographs returned by Etsy Open API v3 in Etsy rank order"
-  }
+  },
+  "directPriceNotice": "Displayed prices are in US dollars before applicable tax and shipping. Starting prices may vary with options. All orders require confirmation."
 }

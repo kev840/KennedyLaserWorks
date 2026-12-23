@@ -133,6 +133,7 @@
       <p class="catalog-card__category">${highlightText(categoryLabels.get(product.categories[0]) || titleCase(product.categories[0]), term)}</p>
       <h2><a href="${escapeHtml(window.KLWProductUrl(product))}">${highlightText(product.displayTitle, term)}</a></h2>
       <p>${highlightText(productSummary(product), term)}</p>
+      <p class="catalog-card__price">${escapeHtml(window.KLWPriceLabel(product))}</p>
       ${product.personalized ? '<div class="catalog-card__meta"><span class="badge">Personalizable</span></div>' : ""}
       <div class="catalog-card__actions">
         <button class="button button--outline" type="button" data-open-quick-view="${escapeHtml(product.id)}">Quick view</button>
@@ -261,7 +262,7 @@
   const quickViewFacts = (product) => {
     const facts = [
       ...(product.bestFor ? [{ label: "Best for", value: product.bestFor }] : []),
-      ...(product.personalizationGuidance ? [{ label: "Personalization", value: product.personalizationGuidance }] : product.personalized === true ? [{ label: "Personalization", value: "Available; see Etsy for current choices." }] : []),
+      ...(product.personalizationGuidance ? [{ label: "Personalization", value: product.personalizationGuidance }] : product.personalized === true ? [{ label: "Personalization", value: "Available; ask us about current choices." }] : []),
       ...(product.variantOverview ? [{ label: "Options", value: product.variantOverview }] : []),
       ...(product.dimensions ? [{ label: "Dimensions", value: Array.isArray(product.dimensions) ? product.dimensions.join(", ") : product.dimensions }] : []),
       ...(product.materials ? [{ label: "Materials", value: Array.isArray(product.materials) ? product.materials.join(", ") : product.materials }] : []),
@@ -308,9 +309,9 @@
         <p class="section-kicker">${escapeHtml(categoryLabels.get(product.categories[0]) || titleCase(product.categories[0]))}</p>
         <h2 id="quick-view-title">${escapeHtml(product.displayTitle)}</h2>
         <p class="quick-view__description">${escapeHtml(productSummary(product))}</p>
-        <p class="quick-view__price">${escapeHtml(product.priceSummary || "See Etsy for current pricing, options, and availability.")}</p>
+        <p class="quick-view__price">${escapeHtml(window.KLWPriceLabel(product))}</p>
         <dl class="quick-view__facts">${quickViewFacts(product)}</dl>
-        <div class="quick-view__actions"><a class="button button--forest" href="${escapeHtml(product.etsyUrl)}" target="_blank" rel="noopener">${escapeHtml(product.purchaseLabel || "Purchase on Etsy")} <span aria-hidden="true">↗</span></a><a class="arrow-link" href="${escapeHtml(window.KLWProductUrl(product))}">Full details <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
+        <div class="quick-view__actions"><a class="button button--forest" href="${escapeHtml(window.KLWOrderUrl(product))}">${escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a><a class="arrow-link" href="${escapeHtml(window.KLWProductUrl(product))}">Full details <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
       </div>
     </div>${relatedMarkup(product)}`;
     activateProgressiveImages(quickViewContent);
@@ -383,9 +384,9 @@
     script.textContent = JSON.stringify({
       "@context": "https://schema.org",
       "@type": "ItemList",
-      name: "Kennedy Laser Works active Etsy catalog",
+      name: "Kennedy Laser Works product catalog",
       numberOfItems: products.length,
-      itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.displayTitle, url: product.etsyUrl }))
+      itemListElement: products.map((product, index) => ({ "@type": "ListItem", position: index + 1, name: product.displayTitle, url: new URL(window.KLWProductUrl(product), window.location.origin).href }))
     });
     document.head.append(script);
   };
@@ -472,7 +473,7 @@
     injectItemListSchema();
     render();
   }).catch(() => {
-    grid.innerHTML = '<div class="catalog-load-error"><h2>The catalog could not load</h2><p>Please refresh the page or browse every current piece in the Etsy shop.</p><a class="button button--forest" href="https://kennedylaserworks.etsy.com/" target="_blank" rel="noopener">Browse Etsy <span aria-hidden="true">↗</span></a></div>';
+    grid.innerHTML = '<div class="catalog-load-error"><h2>The catalog could not load</h2><p>Please refresh the page or browse our product directory below.</p><a class="button button--forest" href="#product-directory">Browse products <span aria-hidden="true">→</span></a></div>';
     count.textContent = "Catalog unavailable";
   });
   };

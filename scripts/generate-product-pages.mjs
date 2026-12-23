@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir, readdir, unlink } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { productPath } from "./product-url.mjs";
+import { productPath, orderPath, priceLabel, orderLabel } from "./product-url.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const base = (process.env.SITE_URL || "https://kennedylaserworks.com").replace(/\/$/, "");
@@ -23,7 +23,7 @@ const image = (item, index) => ({
 const picture = (value, decorative = false, loading = "lazy") => `<picture${decorative ? ' aria-hidden="true"' : ""}>${value.webp !== value.fallback ? `<source srcset="${escape(`/${value.webp}`)}" type="image/webp">` : ""}<img class="progressive-image" src="${escape(`/${value.fallback}`)}" alt="${decorative ? "" : escape(value.alt)}" loading="${loading}" decoding="async" width="${value.width}" height="${value.height}"${decorative ? ' aria-hidden="true"' : ""}></picture>`;
 const factRows = (item) => [
   item.bestFor && ["Best for", item.bestFor],
-  item.personalizationGuidance ? ["Personalization", item.personalizationGuidance] : item.personalized === true && ["Personalization", "Available; see Etsy for current choices."],
+  item.personalizationGuidance ? ["Personalization", item.personalizationGuidance] : item.personalized === true && ["Personalization", "Available; ask us about current choices."],
   item.variantOverview && ["Options", item.variantOverview],
   item.dimensions && ["Dimensions", Array.isArray(item.dimensions) ? item.dimensions.join(", ") : item.dimensions],
   item.materials && ["Materials", Array.isArray(item.materials) ? item.materials.join(", ") : item.materials],
@@ -102,7 +102,7 @@ const relatedMarkup = (item) => {
 };
 const body = (item) => {
   const gallery = item.images.map((_, index) => image(item, index));
-  return `<div class="container product-detail__layout"><section class="product-detail__gallery" aria-label="${escape(item.displayTitle)} image gallery" data-product-gallery><div class="product-detail__main"><button class="product-detail__zoom" type="button" data-open-lightbox="0" aria-label="${gallery.length > 1 ? "View all photos for" : "View photo of"} ${escape(item.displayTitle)}">${picture(gallery[0], false, "eager")}<span>${gallery.length > 1 ? "View All Photos" : "View Photo"}</span></button>${gallery.length > 1 ? `<button class="gallery-arrow gallery-arrow--previous" type="button" data-gallery-prev aria-label="Previous product image">←</button><button class="gallery-arrow gallery-arrow--next" type="button" data-gallery-next aria-label="Next product image">→</button><span class="gallery-position" data-gallery-position aria-live="polite">1 of ${gallery.length}</span>` : ""}</div>${gallery.length > 1 ? `<div class="product-detail__thumbnails" aria-label="Choose a product image">${gallery.map((value, index) => `<button type="button" data-gallery-index="${index}" class="${index === 0 ? "is-current" : ""}" aria-label="Show image ${index + 1} of ${gallery.length}" aria-pressed="${index === 0}">${picture(value, true)}</button>`).join("")}</div>` : ""}</section><article class="product-detail__copy"><p class="section-kicker">${escape(labels.get(item.categories[0]) || item.categories[0])}</p><h1>${escape(item.displayTitle)}</h1><p class="product-detail__description">${escape(summary(item))}</p>${item.longDescription && item.longDescription !== summary(item) ? `<p>${escape(item.longDescription)}</p>` : ""}<p class="product-detail__price">${escape(item.priceSummary || "See Etsy for current pricing, options, and availability.")}</p><dl class="quick-view__facts">${factRows(item)}</dl><div class="product-detail__actions"><a class="button button--forest" href="${escape(item.etsyUrl)}" target="_blank" rel="noopener">${escape(item.purchaseLabel || "Purchase on Etsy")} <span aria-hidden="true">↗</span></a>${item.customAvailable === true ? '<a class="arrow-link" href="/custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="/contact.html">Ask a question <span aria-hidden="true">→</span></a></div></article></div>${relatedMarkup(item)}`;
+  return `<div class="container product-detail__layout"><section class="product-detail__gallery" aria-label="${escape(item.displayTitle)} image gallery" data-product-gallery><div class="product-detail__main"><button class="product-detail__zoom" type="button" data-open-lightbox="0" aria-label="${gallery.length > 1 ? "View all photos for" : "View photo of"} ${escape(item.displayTitle)}">${picture(gallery[0], false, "eager")}<span>${gallery.length > 1 ? "View All Photos" : "View Photo"}</span></button>${gallery.length > 1 ? `<button class="gallery-arrow gallery-arrow--previous" type="button" data-gallery-prev aria-label="Previous product image">←</button><button class="gallery-arrow gallery-arrow--next" type="button" data-gallery-next aria-label="Next product image">→</button><span class="gallery-position" data-gallery-position aria-live="polite">1 of ${gallery.length}</span>` : ""}</div>${gallery.length > 1 ? `<div class="product-detail__thumbnails" aria-label="Choose a product image">${gallery.map((value, index) => `<button type="button" data-gallery-index="${index}" class="${index === 0 ? "is-current" : ""}" aria-label="Show image ${index + 1} of ${gallery.length}" aria-pressed="${index === 0}">${picture(value, true)}</button>`).join("")}</div>` : ""}</section><article class="product-detail__copy"><p class="section-kicker">${escape(labels.get(item.categories[0]) || item.categories[0])}</p><h1>${escape(item.displayTitle)}</h1><p class="product-detail__description">${escape(summary(item))}</p>${item.longDescription && item.longDescription !== summary(item) ? `<p>${escape(item.longDescription)}</p>` : ""}<p class="product-detail__price">${escape(priceLabel(item))}</p><dl class="quick-view__facts">${factRows(item)}</dl><div class="product-detail__actions"><a class="button button--forest" href="${escape(orderPath(item))}">${escape(orderLabel(item))} <span aria-hidden="true">→</span></a>${item.customAvailable === true ? '<a class="arrow-link" href="/custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="/contact.html">Ask a question <span aria-hidden="true">→</span></a></div></article></div>${relatedMarkup(item)}`;
 };
 
 const breadcrumbSchema = (item, canonical) => ({
@@ -131,7 +131,7 @@ const pageSchema = (item, canonical) => {
       material: Array.isArray(item.materials) ? item.materials.join(", ") : item.materials,
       offers: {
         "@type": "Offer",
-        url: item.etsyUrl,
+        url: canonical,
         priceCurrency: item.structuredOffer.priceCurrency,
         price: item.structuredOffer.price,
         availability: item.structuredOffer.availability

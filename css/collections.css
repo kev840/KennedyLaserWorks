@@ -454,3 +454,5 @@
 @media (max-width: 40rem) {
   .catalog-directory ul { grid-template-columns: 1fr; }
 }
+
+.catalog-card__price { color: var(--color-forest); font-weight: 700; }

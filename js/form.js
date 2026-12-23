@@ -80,7 +80,7 @@
       awaitingBasinResult = true;
       submitButton.disabled = true;
       submitButton.textContent = "SENDING...";
-      status.textContent = "Sending your project request...";
+      status.textContent = form.hasAttribute("data-order-form") ? "Sending your order request..." : "Sending your project request...";
     });
     document.addEventListener("basinjsFormSuccess", (event) => {
       if (!forThisForm(event)) return;
@@ -96,7 +96,7 @@
       success.hidden = false;
       if (trackSuccessfulSubmission && typeof window.gtag === "function") {
         window.gtag("event", "lead_form_submit", {
-          form_name: form.dataset.basinSuccessId === "contact-form-success"
+          form_name: form.hasAttribute("data-order-form") ? "order_request_form" : form.dataset.basinSuccessId === "contact-form-success"
             ? "contact_form"
             : "custom_project_form"
         });

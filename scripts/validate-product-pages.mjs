@@ -2,7 +2,7 @@ import { readFile, readdir } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { runInNewContext } from "node:vm";
-import { productPath } from "./product-url.mjs";
+import { productPath, orderPath, priceLabel, orderLabel } from "./product-url.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const catalog = JSON.parse(await readFile(path.join(root, "data/products.json"), "utf8"));
@@ -48,10 +48,15 @@ for (const item of active) {
   assert(html.includes(`<meta property="og:url" content="${canonical}">`), `${urlPath}: wrong Open Graph URL`);
   assert(html.includes('<meta name="robots" content="index,follow">'), `${urlPath}: not indexable`);
   if (!item.structuredOffer) assert(!html.includes("InStock"), `${urlPath}: unsupported availability claim`);
-  assert(html.includes(`href="${item.etsyUrl}"`), `${urlPath}: Etsy destination mismatch`);
+  assert(html.includes(`href="${orderPath(item)}"`), `${urlPath}: order destination mismatch`);
+  assert(!html.includes(`href="${item.etsyUrl}"`), `${urlPath}: Etsy purchase link remains`);
+  assert(browser.window.KLWOrderUrl(item) === orderPath(item), `${urlPath}: browser order URL mismatch`);
+  assert(browser.window.KLWPriceLabel(item) === priceLabel(item), `${urlPath}: browser price mismatch`);
+  assert(html.includes(`<p class="product-detail__price">${escape(priceLabel(item))}</p>`), `${urlPath}: direct pricing display mismatch`);
+  assert(html.includes(`>${orderLabel(item)} <span`), `${urlPath}: order CTA missing`);
   if (item.suppressWebsitePricing) {
     assert(!/\$\d/.test(html), `${urlPath}: hardcoded price remains on pricing-suppressed page`);
-    assert(html.includes("View Current Pricing &amp; Purchase on Etsy"), `${urlPath}: current-pricing Etsy CTA missing`);
+    assert(item.directPricing.mode === "quote", `${urlPath}: quote required`);
   }
   assert(html.includes(`<h1>${escape(item.displayTitle)}</h1>`), `${urlPath}: product heading missing`);
   assert(item.longDescription?.trim().split(/\s+/).length >= 20, `${urlPath}: distinctive body copy missing`);
@@ -62,7 +67,7 @@ for (const item of active) {
   descriptions.add(item.seoDescription);
   assert(html.includes(`<meta name="description" content="${escape(item.seoDescription)}">`), `${urlPath}: SEO description not rendered`);
   assert(item.imageMetadata?.every((image) => image.alt?.trim().length > 24 && !/\bview\s+\d+\b/i.test(image.alt)), `${urlPath}: generic image alt text remains`);
-  assert(!/\$\d/.test(html.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/g, "")), `${urlPath}: visible product price remains`);
+
   assert(sitemap.includes(`<loc>${canonical}</loc>`), `${urlPath}: sitemap entry missing`);
   assert(collections.includes(`href="${urlPath}"`), `${urlPath}: static collections-directory link missing`);
   for (const relatedPath of internalHrefs.filter((href) => href.startsWith("/products/"))) {
@@ -80,7 +85,7 @@ for (const item of active) {
       assert(primary?.["@type"] === "Product", `${urlPath}: purchasable page must use Product JSON-LD`);
       assert(primary?.offers?.["@type"] === "Offer", `${urlPath}: offer missing`);
       assert(primary?.offers?.price === item.structuredOffer.price && primary?.offers?.priceCurrency === item.structuredOffer.priceCurrency, `${urlPath}: offer price does not match catalog data`);
-      assert(primary?.offers?.url === item.etsyUrl, `${urlPath}: offer URL does not match Etsy listing`);
+      assert(primary?.offers?.url === canonical, `${urlPath}: offer URL does not match canonical product`);
     } else {
       assert(primary?.["@type"] === "WebPage", `${urlPath}: showcase page must use WebPage JSON-LD`);
       assert(!graph.some((entry) => entry["@type"] === "Product"), `${urlPath}: unsupported Product JSON-LD remains`);
@@ -95,4 +100,4 @@ assert(new Set(featuredPaths).size === 6, "Homepage must expose six distinct fea
 assert((collections.match(/href="\/products\/[^"#?]+\.html"/g) || []).length >= active.length, "Collections directory links missing");
 assert(!/<loc>[^<]*product\.html\?/.test(sitemap), "Dynamic product URL in sitemap");
 if (errors.length) { console.error(errors.join("\n")); process.exitCode = 1; }
-else console.log(`Validated ${active.length} generated product pages, root-relative links, browser URL parity, unique content and metadata, image descriptions, price-free page display, at least two product-page incoming links each, structured data, Etsy URLs, and sitemap entries.`);
+else console.log(`Validated ${active.length} generated product pages, root-relative links, browser URL parity, unique content and metadata, image descriptions, whole-dollar direct pricing, at least two product-page incoming links each, structured data, direct order URLs, and sitemap entries.`);

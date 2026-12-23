@@ -38,7 +38,7 @@ Use `npm run catalog:import -- --dry-run` to retrieve and optimize into memory w
 
 ## Pricing policy
 
-Website prices are a dated static snapshot, never a promise. Etsy is the final authority for current price, variations, availability, shipping, and checkout.
+Etsy prices are retained as a dated source snapshot. Website prices use independent `directPricing` fields; imports must not overwrite them. Confirm options, final price, availability, shipping and payment directly with the customer.
 
 ## Categories with no current match
 

@@ -24,7 +24,7 @@
   const factsMarkup = (item) => {
     const facts = [
       ...(item.bestFor ? [{ label: "Best for", value: item.bestFor }] : []),
-      ...(item.personalizationGuidance ? [{ label: "Personalization", value: item.personalizationGuidance }] : item.personalized === true ? [{ label: "Personalization", value: "Available; see Etsy for current choices." }] : []),
+      ...(item.personalizationGuidance ? [{ label: "Personalization", value: item.personalizationGuidance }] : item.personalized === true ? [{ label: "Personalization", value: "Available; ask us about current choices." }] : []),
       ...(item.variantOverview ? [{ label: "Options", value: item.variantOverview }] : []),
       ...(item.dimensions ? [{ label: "Dimensions", value: Array.isArray(item.dimensions) ? item.dimensions.join(", ") : item.dimensions }] : []),
       ...(item.materials ? [{ label: "Materials", value: Array.isArray(item.materials) ? item.materials.join(", ") : item.materials }] : []),
@@ -157,9 +157,9 @@
         <h1>${tools.escapeHtml(product.displayTitle)}</h1>
         <p class="product-detail__description">${tools.escapeHtml(productSummary(product))}</p>
         ${product.longDescription && product.longDescription !== productSummary(product) ? `<p>${tools.escapeHtml(product.longDescription)}</p>` : ""}
-        <p class="product-detail__price">${tools.escapeHtml(product.priceSummary || "See Etsy for current pricing, options, and availability.")}</p>
+        <p class="product-detail__price">${tools.escapeHtml(window.KLWPriceLabel(product))}</p>
         <dl class="quick-view__facts">${factsMarkup(product)}</dl>
-        <div class="product-detail__actions"><a class="button button--forest" href="${tools.escapeHtml(product.etsyUrl)}" target="_blank" rel="noopener">${tools.escapeHtml(product.purchaseLabel || "Purchase on Etsy")} <span aria-hidden="true">↗</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
+        <div class="product-detail__actions"><a class="button button--forest" href="${tools.escapeHtml(window.KLWOrderUrl(product))}">${tools.escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
       </article>
     </div>${relatedMarkup(products, labels)}`;
     window.KLW?.enhanceImages(root);

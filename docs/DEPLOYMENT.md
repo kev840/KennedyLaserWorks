@@ -25,4 +25,6 @@ GoDaddy Website Builder is not an ideal deployment target for this custom multi-
 
 ## Forms
 
-The custom-work and contact inquiry forms both POST multipart data to the public Basin endpoint `https://usebasin.com/f/bdd87e7659a2` through BasinJS. They render success and error states on the site. The production Cloudflare Turnstile public site key is set as `data-basin-turnstile-sitekey` on both forms. Before launch, verify the Basin dashboard secret and domain configuration, then test a real submission from the production domain. Never put the Turnstile secret or Basin account API key in website source.
+The order, custom-work and contact inquiry forms POST multipart data to the public Basin endpoint `https://usebasin.com/f/bdd87e7659a2` through BasinJS. They render success and error states on the site. The production Cloudflare Turnstile public site key is set as `data-basin-turnstile-sitekey` on both forms. Before launch, verify the Basin dashboard secret and domain configuration, then test a real submission from the production domain. Never put the Turnstile secret or Basin account API key in website source.
+
+Before merging the direct-order branch, approve all 66 pricing modes and amounts. After deployment, submit a marked test order from the production domain and confirm Basin delivery, attachments, spam protection, and GA4 lead tracking. No payment is collected by the site.

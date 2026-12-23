@@ -5,3 +5,11 @@ export const productSlug = (product) => {
 };
 
 export const productPath = (product) => `/products/${productSlug(product)}.html`;
+
+export const orderPath = (product) => `/order.html?product=${encodeURIComponent(product.id)}`;
+export const priceLabel = (product) => {
+  const { mode, amount } = product.directPricing || {};
+  if (!["fixed", "starting"].includes(mode) || !Number.isInteger(amount) || amount <= 0) return "Request a Quote";
+  return `${mode === "starting" ? "Starting at " : ""}$${amount.toFixed(2)}`;
+};
+export const orderLabel = (product) => priceLabel(product) === "Request a Quote" ? "Request a Quote" : "Request an Order";

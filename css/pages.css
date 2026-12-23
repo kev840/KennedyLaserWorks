@@ -620,3 +620,5 @@
 @media (max-width: 40rem) {
   .page-hero h1 { font-size: clamp(2.75rem, 12vw, 4rem); }
 }
+
+[data-order-form][hidden] { display: none; }
