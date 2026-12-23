@@ -912,9 +912,11 @@
       "seoDescription": "Pair of green shamrock door corner decorations for St. Patrick’s Day.",
       "directPricing": {
         "mode": "fixed",
-        "amount": 30,
+        "amount": 25,
         "verifiedEtsyPrice": 30.0,
-        "verifiedOn": "2026-12-23"
+        "verifiedOn": "2026-12-23",
+        "sizeLabel": "pair",
+        "note": "Includes both shamrock door corners."
       }
     },
     {
