@@ -6815,9 +6815,13 @@
       "longDescription": "Make Christmas a little more magical with a personalized wooden reindeer! This cheerful, hand-painted decoration features the name of your choice, making it a special addition to your holiday decor. Perfect for displaying on a mantel, shelf, or tabletop, it also makes a thoughtful Christmas gift for children, grandchildren, or anyone who loves the holiday season.",
       "seoDescription": "Personalized reindeer ornament with red nose, antlers, name lettering, and stand.",
       "directPricing": {
-        "mode": "fixed",
-        "amount": 12
-      }
+        "mode": "starting",
+        "amount": 12,
+        "note": "Small (6¼ inches): $12.00. Large (8½ inches): $15.00. Standard name personalization included.",
+        "verifiedEtsyPrice": 11.99,
+        "verifiedOn": "2026-12-23"
+      },
+      "dimensions": "Small: 6¼ inches; large: 8½ inches"
     },
     {
       "id": "etsy-4358215881",
