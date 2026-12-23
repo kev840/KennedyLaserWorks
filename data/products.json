@@ -356,7 +356,6 @@
         }
       ],
       "categories": [
-        "religious-inspirational",
         "st-patricks-day",
         "home-decor",
         "holidays"
@@ -374,7 +373,6 @@
         "shamrock",
         "wall",
         "hanging",
-        "religious-inspirational",
         "st-patricks-day",
         "home-decor"
       ],
@@ -2079,10 +2077,12 @@
         "custom-projects",
         "valentines-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "mothers-day"
       ],
       "occasions": [
-        "valentines-day"
+        "valentines-day",
+        "mothers-day"
       ],
       "recipients": [],
       "seasons": [
@@ -2095,7 +2095,8 @@
         "personalized-gifts",
         "custom-projects",
         "valentines-day",
-        "home-decor"
+        "home-decor",
+        "mothers-day"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -2296,10 +2297,12 @@
         "personalized-gifts",
         "custom-projects",
         "valentines-day",
-        "holidays"
+        "holidays",
+        "mothers-day"
       ],
       "occasions": [
-        "valentines-day"
+        "valentines-day",
+        "mothers-day"
       ],
       "recipients": [],
       "seasons": [
@@ -2312,7 +2315,8 @@
         "stand",
         "personalized-gifts",
         "custom-projects",
-        "valentines-day"
+        "valentines-day",
+        "mothers-day"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -2464,10 +2468,12 @@
         "custom-projects",
         "valentines-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "mothers-day"
       ],
       "occasions": [
-        "valentines-day"
+        "valentines-day",
+        "mothers-day"
       ],
       "recipients": [],
       "seasons": [
@@ -2481,7 +2487,8 @@
         "personalized-gifts",
         "custom-projects",
         "valentines-day",
-        "home-decor"
+        "home-decor",
+        "mothers-day"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -2681,10 +2688,12 @@
       "categories": [
         "personalized-gifts",
         "custom-projects",
-        "home-decor"
+        "home-decor",
+        "mothers-day"
       ],
       "occasions": [
-        "housewarming"
+        "housewarming",
+        "mothers-day"
       ],
       "recipients": [],
       "seasons": [
@@ -2697,7 +2706,8 @@
         "bouquet",
         "personalized-gifts",
         "custom-projects",
-        "home-decor"
+        "home-decor",
+        "mothers-day"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -3274,10 +3284,12 @@
         "custom-projects",
         "valentines-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "mothers-day"
       ],
       "occasions": [
-        "valentines-day"
+        "valentines-day",
+        "mothers-day"
       ],
       "recipients": [],
       "seasons": [
@@ -3290,7 +3302,8 @@
         "personalized-gifts",
         "custom-projects",
         "valentines-day",
-        "home-decor"
+        "home-decor",
+        "mothers-day"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -3494,100 +3507,6 @@
       }
     },
     {
-      "id": "etsy-1532033461",
-      "etsyListingId": "1532033461",
-      "etsyTitle": "Custom Engraved Cedar Anniversary Plaque - Milestone Keepsake",
-      "displayTitle": "Cedar Anniversary Plaque",
-      "shortDescription": "Some milestones deserve more than a card. Celebrate years together with an engraved cedar anniversary plaque made to honor your shared story.",
-      "priceDisplay": "$10.00",
-      "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1532033461/custom-engraved-cedar-anniversary-plaque",
-      "primaryImage": "assets/images/products/1532033461-cedar-anniversary-plaque.webp",
-      "imageFallback": "assets/images/products/1532033461-cedar-anniversary-plaque.jpg",
-      "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/8f842c/7218555557/il_fullxfull.7218555557_fgif.jpg",
-      "alternateImages": [
-        {
-          "src": "assets/images/products/1532033461-cedar-anniversary-plaque-02.webp",
-          "fallback": "assets/images/products/1532033461-cedar-anniversary-plaque-02.jpg",
-          "width": 1200,
-          "height": 773,
-          "alt": "Cedar Anniversary Plaque — view 2",
-          "rank": 2,
-          "etsyImageId": "5177452085",
-          "remoteSource": "https://i.etsystatic.com/45577697/r/il/2a0acf/5177452085/il_fullxfull.5177452085_mhsh.jpg"
-        }
-      ],
-      "categories": [
-        "weddings-anniversaries",
-        "personalized-gifts",
-        "custom-projects",
-        "home-decor"
-      ],
-      "occasions": [
-        "anniversary"
-      ],
-      "recipients": [
-        "couple",
-        "family"
-      ],
-      "seasons": [
-        "year-round"
-      ],
-      "tags": [
-        "cedar",
-        "anniversary",
-        "plaque",
-        "weddings-anniversaries",
-        "personalized-gifts",
-        "custom-projects",
-        "home-decor"
-      ],
-      "personalized": true,
-      "customAvailable": true,
-      "featured": false,
-      "customerFavorite": null,
-      "listingStatus": "active",
-      "active": true,
-      "imageWidth": 1024,
-      "imageHeight": 1024,
-      "images": [
-        "assets/images/products/1532033461-cedar-anniversary-plaque.webp",
-        "assets/images/products/1532033461-cedar-anniversary-plaque-02.webp"
-      ],
-      "imageFallbacks": [
-        "assets/images/products/1532033461-cedar-anniversary-plaque.jpg",
-        "assets/images/products/1532033461-cedar-anniversary-plaque-02.jpg"
-      ],
-      "imageMetadata": [
-        {
-          "width": 1024,
-          "height": 1024,
-          "alt": "engraved cedar anniversary milestone plaque, front view showing the full design",
-          "rank": 1,
-          "etsyImageId": "7218555557",
-          "remoteSource": "https://i.etsystatic.com/45577697/r/il/8f842c/7218555557/il_fullxfull.7218555557_fgif.jpg"
-        },
-        {
-          "width": 1200,
-          "height": 773,
-          "alt": "engraved cedar anniversary milestone plaque, close-up of the surface and lettering",
-          "rank": 2,
-          "etsyImageId": "5177452085",
-          "remoteSource": "https://i.etsystatic.com/45577697/r/il/2a0acf/5177452085/il_fullxfull.5177452085_mhsh.jpg"
-        }
-      ],
-      "materials": [
-        "Cedar wood"
-      ],
-      "bestFor": "Anniversary milestones",
-      "longDescription": "An anniversary is more than a number. This engraved cedar plaque gives a shared milestone a place in the home and makes a personal gift for the person who has lived every day of it with you.",
-      "seoDescription": "Custom engraved cedar anniversary plaque with elapsed-time milestone layout.",
-      "directPricing": {
-        "mode": "fixed",
-        "amount": 10
-      }
-    },
-    {
       "id": "etsy-1788982364",
       "etsyListingId": "1788982364",
       "etsyTitle": "Personalized Acacia Cutting Board, Custom Engraved Family Name Gift",
@@ -3626,10 +3545,13 @@
         "home-decor",
         "family-gifts",
         "personalized-gifts",
-        "custom-projects"
+        "custom-projects",
+        "weddings-anniversaries"
       ],
       "occasions": [
-        "housewarming"
+        "housewarming",
+        "wedding",
+        "anniversary"
       ],
       "recipients": [
         "couple",
@@ -3647,7 +3569,8 @@
         "home-decor",
         "family-gifts",
         "personalized-gifts",
-        "custom-projects"
+        "custom-projects",
+        "weddings-anniversaries"
       ],
       "personalized": true,
       "customAvailable": true,
@@ -5881,7 +5804,8 @@
         "ornaments",
         "patriotic-americana",
         "custom-projects",
-        "fathers-day"
+        "christmas-winter",
+        "holidays"
       ],
       "occasions": [
         "christmas",
@@ -5889,7 +5813,7 @@
       ],
       "recipients": [],
       "seasons": [
-        "year-round"
+        "winter"
       ],
       "tags": [
         "trump",
@@ -5899,7 +5823,8 @@
         "ornaments",
         "patriotic-americana",
         "custom-projects",
-        "fathers-day"
+        "christmas-winter",
+        "holidays"
       ],
       "personalized": null,
       "customAvailable": null,
@@ -8294,17 +8219,13 @@
       ],
       "categories": [
         "halloween-fall",
-        "personalized-gifts",
-        "family-gifts",
         "home-decor",
         "holidays"
       ],
       "occasions": [
         "halloween"
       ],
-      "recipients": [
-        "aunt"
-      ],
+      "recipients": [],
       "seasons": [
         "fall"
       ],
@@ -8314,8 +8235,6 @@
         "haunted",
         "sign",
         "halloween-fall",
-        "personalized-gifts",
-        "family-gifts",
         "home-decor"
       ],
       "personalized": null,
@@ -8691,7 +8610,8 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "catalogHoverImage": false
     },
     {
       "id": "etsy-4365030081",
@@ -8749,8 +8669,6 @@
       ],
       "categories": [
         "halloween-fall",
-        "personalized-gifts",
-        "family-gifts",
         "home-decor",
         "holidays"
       ],
@@ -8758,9 +8676,7 @@
         "halloween",
         "housewarming"
       ],
-      "recipients": [
-        "aunt"
-      ],
+      "recipients": [],
       "seasons": [
         "fall"
       ],
@@ -8770,8 +8686,6 @@
         "welcome",
         "sign",
         "halloween-fall",
-        "personalized-gifts",
-        "family-gifts",
         "home-decor"
       ],
       "personalized": null,
@@ -9377,7 +9291,6 @@
         }
       ],
       "categories": [
-        "profession-gifts",
         "business-office",
         "home-decor"
       ],
@@ -9396,7 +9309,6 @@
         "office",
         "welcome",
         "sign",
-        "profession-gifts",
         "business-office",
         "home-decor"
       ],
@@ -9757,7 +9669,6 @@
         }
       ],
       "categories": [
-        "profession-gifts",
         "business-office",
         "home-decor"
       ],
@@ -9773,7 +9684,6 @@
         "king",
         "business",
         "sign",
-        "profession-gifts",
         "business-office",
         "home-decor"
       ],
@@ -9856,15 +9766,12 @@
         }
       ],
       "categories": [
-        "patriotic-americana",
         "personalized-gifts",
         "profession-gifts",
         "custom-projects",
         "home-decor"
       ],
-      "occasions": [
-        "patriotic-holidays"
-      ],
+      "occasions": [],
       "recipients": [
         "police-officer"
       ],
@@ -9877,7 +9784,6 @@
         "blue",
         "line",
         "plaque",
-        "patriotic-americana",
         "personalized-gifts",
         "profession-gifts",
         "custom-projects",
@@ -10256,7 +10162,6 @@
       ],
       "categories": [
         "personalized-gifts",
-        "profession-gifts",
         "business-office",
         "custom-projects"
       ],
@@ -10273,7 +10178,6 @@
         "engraved",
         "pencils",
         "personalized-gifts",
-        "profession-gifts",
         "business-office",
         "custom-projects"
       ],
@@ -10394,5 +10298,8 @@
     "format": "Ordered local WebP and JPEG galleries, maximum 1200px edge",
     "source": "All listing photographs returned by Etsy Open API v3 in Etsy rank order"
   },
-  "directPriceNotice": "Displayed prices are in US dollars before applicable tax and shipping. Starting prices may vary with options. All orders require confirmation."
+  "directPriceNotice": "Displayed prices are in US dollars before applicable tax and shipping. Starting prices may vary with options. All orders require confirmation.",
+  "excludedEtsyListingIds": [
+    "1532033461"
+  ]
 }

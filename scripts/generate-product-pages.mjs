@@ -191,11 +191,11 @@ const replaceBlock = (html, start, end, markup) => {
   if (!html.includes(start) || !html.includes(end)) throw new Error(`Missing static product link markers: ${start}`);
   return html.replace(new RegExp(`${start}[\\s\\S]*?${end}`), `${start}\n          ${markup}\n          ${end}`);
 };
-const collections = await readFile(collectionsPath, "utf8");
+const collections = (await readFile(collectionsPath, "utf8")).replace(/Browse \d+ Kennedy Laser Works product pages/, `Browse ${products.length} Kennedy Laser Works product pages`);
 const updatedCollections = replaceBlock(collections, directoryStart, directoryEnd, directoryLinks);
 await writeFile(collectionsPath, updatedCollections, "utf8");
 const homePath = path.join(root, "index.html");
-const home = await readFile(homePath, "utf8");
+const home = (await readFile(homePath, "utf8")).replace(/View all \d+ pieces/, `View all ${products.length} pieces`);
 await writeFile(homePath, replaceBlock(home, "<!-- HOME_PRODUCT_LINKS_START -->", "<!-- HOME_PRODUCT_LINKS_END -->",
-  spotlightCards(["Personalized Heritage Family Name Plaque", "Baby Birth Stats Christmas Plaque", "Personalized Mom Sunflower Sign", "Astromech Droid Wall Art", "Cedar Anniversary Plaque", "Laser-Cut Wooden Decorative Box"])), "utf8");
+  spotlightCards(["Personalized Heritage Family Name Plaque", "Baby Birth Stats Christmas Plaque", "Personalized Mom Sunflower Sign", "Astromech Droid Wall Art", "Personalized Acacia Cutting Board", "Laser-Cut Wooden Decorative Box"])), "utf8");
 console.log(`Generated ${products.length} static product pages.`);

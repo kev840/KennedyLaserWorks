@@ -229,7 +229,8 @@ try {
   const listings = await activeListings(shopId);
   const listingMap = new Map(listings.map((listing) => [String(listing.listing_id), listing]));
   const catalogIds = new Set(catalog.products.filter((product) => product.active).map((product) => String(product.etsyListingId)));
-  const missingFromCatalog = listings.filter((listing) => !catalogIds.has(String(listing.listing_id)));
+  const excluded = new Set(catalog.excludedEtsyListingIds || []);
+  const missingFromCatalog = listings.filter((listing) => !catalogIds.has(String(listing.listing_id)) && !excluded.has(String(listing.listing_id)));
   const inactiveInCatalog = catalog.products.filter((product) => product.active && !listingMap.has(String(product.etsyListingId)));
   if (missingFromCatalog.length || inactiveInCatalog.length) {
     const details = [

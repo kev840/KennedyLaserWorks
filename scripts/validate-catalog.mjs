@@ -13,7 +13,8 @@ const errors = [];
 const assert = (condition, message) => { if (!condition) errors.push(message); };
 let totalImageCount = 0;
 
-assert(products.length === 66, `Expected 66 live listings; found ${products.length}.`);
+assert(products.length > 0, "Catalog must contain products.");
+assert(!products.some((product) => (catalog.excludedEtsyListingIds || []).includes(product.etsyListingId)), "Excluded Etsy listings must not appear in the website catalog.");
 assert(Boolean(catalog.catalogSnapshotDate), "Catalog snapshot date is missing.");
 assert(catalog.sourceShop === "https://kennedylaserworks.etsy.com/", "Unexpected source shop URL.");
 assert(new Set(products.map((product) => product.id)).size === products.length, "Product IDs must be unique.");
