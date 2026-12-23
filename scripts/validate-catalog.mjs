@@ -13,7 +13,8 @@ const errors = [];
 const assert = (condition, message) => { if (!condition) errors.push(message); };
 let totalImageCount = 0;
 
-assert(products.length === 66, `Expected 66 live listings; found ${products.length}.`);
+assert(products.length > 0, "Catalog must contain products.");
+assert(!products.some((product) => (catalog.excludedEtsyListingIds || []).includes(product.etsyListingId)), "Excluded Etsy listings must not appear in the website catalog.");
 assert(Boolean(catalog.catalogSnapshotDate), "Catalog snapshot date is missing.");
 assert(catalog.sourceShop === "https://kennedylaserworks.etsy.com/", "Unexpected source shop URL.");
 assert(new Set(products.map((product) => product.id)).size === products.length, "Product IDs must be unique.");
@@ -31,12 +32,17 @@ for (const product of products) {
     const valid = typeof value === "string" ? value.trim().length > 0 : ["materials", "dimensions"].includes(field) && Array.isArray(value) && value.length > 0 && value.every((item) => typeof item === "string" && item.trim().length > 0);
     assert(valid, `${label}: optional ${field} must be nonempty text${["materials", "dimensions"].includes(field) ? " or a nonempty text array" : ""}.`);
   }
+  const direct = product.directPricing;
+  assert(["fixed", "starting", "quote"].includes(direct?.mode), `${label}: direct pricing mode missing or invalid.`);
+  assert(direct?.mode === "quote" ? direct.amount === undefined : Number.isInteger(direct?.amount) && direct.amount > 0, `${label}: direct pricing must be a whole-dollar amount or quote-only.`);
+  assert(!product.suppressWebsitePricing || direct?.mode === "quote", `${label}: pricing-suppressed products must remain quote-only.`);
+  assert(direct?.mode !== "starting" || Boolean(direct.note?.trim()), `${label}: starting pricing requires an explanation of what affects the price.`);
   assert(product.etsyUrl.includes(`/listing/${product.etsyListingId}/`), `${label}: listing URL does not match its ID.`);
   if (product.suppressWebsitePricing) {
     assert(product.priceDisplay === undefined && product.priceSnapshotDate === undefined, `${label}: website pricing must remain omitted.`);
     assert(product.structuredOffer === undefined, `${label}: pricing-suppressed product cannot publish Offer structured data.`);
     assert(!/\$\d/.test(product.priceSummary || ""), `${label}: website price summary must not contain a hardcoded price.`);
-    assert(product.purchaseLabel === "View Current Pricing & Purchase on Etsy", `${label}: Etsy pricing CTA is missing.`);
+    assert(product.purchaseLabel === "Request a Quote", `${label}: Quote CTA is missing.`);
   } else {
     assert(/^\$\d/.test(product.priceDisplay), `${label}: displayed price is malformed.`);
     assert(/^\d{4}-\d{2}-\d{2}$/.test(product.priceSnapshotDate), `${label}: price snapshot date is missing or malformed.`);

@@ -1,7 +1,7 @@
 import { readFile, writeFile, mkdir, readdir, unlink } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { productPath } from "./product-url.mjs";
+import { productPath, orderPath, priceLabel, orderLabel } from "./product-url.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const base = (process.env.SITE_URL || "https://kennedylaserworks.com").replace(/\/$/, "");
@@ -23,7 +23,7 @@ const image = (item, index) => ({
 const picture = (value, decorative = false, loading = "lazy") => `<picture${decorative ? ' aria-hidden="true"' : ""}>${value.webp !== value.fallback ? `<source srcset="${escape(`/${value.webp}`)}" type="image/webp">` : ""}<img class="progressive-image" src="${escape(`/${value.fallback}`)}" alt="${decorative ? "" : escape(value.alt)}" loading="${loading}" decoding="async" width="${value.width}" height="${value.height}"${decorative ? ' aria-hidden="true"' : ""}></picture>`;
 const factRows = (item) => [
   item.bestFor && ["Best for", item.bestFor],
-  item.personalizationGuidance ? ["Personalization", item.personalizationGuidance] : item.personalized === true && ["Personalization", "Available; see Etsy for current choices."],
+  item.personalizationGuidance ? ["Personalization", item.personalizationGuidance] : item.personalized === true && ["Personalization", "Available; ask us about current choices."],
   item.variantOverview && ["Options", item.variantOverview],
   item.dimensions && ["Dimensions", Array.isArray(item.dimensions) ? item.dimensions.join(", ") : item.dimensions],
   item.materials && ["Materials", Array.isArray(item.materials) ? item.materials.join(", ") : item.materials],
@@ -102,7 +102,7 @@ const relatedMarkup = (item) => {
 };
 const body = (item) => {
   const gallery = item.images.map((_, index) => image(item, index));
-  return `<div class="container product-detail__layout"><section class="product-detail__gallery" aria-label="${escape(item.displayTitle)} image gallery" data-product-gallery><div class="product-detail__main"><button class="product-detail__zoom" type="button" data-open-lightbox="0" aria-label="${gallery.length > 1 ? "View all photos for" : "View photo of"} ${escape(item.displayTitle)}">${picture(gallery[0], false, "eager")}<span>${gallery.length > 1 ? "View All Photos" : "View Photo"}</span></button>${gallery.length > 1 ? `<button class="gallery-arrow gallery-arrow--previous" type="button" data-gallery-prev aria-label="Previous product image">←</button><button class="gallery-arrow gallery-arrow--next" type="button" data-gallery-next aria-label="Next product image">→</button><span class="gallery-position" data-gallery-position aria-live="polite">1 of ${gallery.length}</span>` : ""}</div>${gallery.length > 1 ? `<div class="product-detail__thumbnails" aria-label="Choose a product image">${gallery.map((value, index) => `<button type="button" data-gallery-index="${index}" class="${index === 0 ? "is-current" : ""}" aria-label="Show image ${index + 1} of ${gallery.length}" aria-pressed="${index === 0}">${picture(value, true)}</button>`).join("")}</div>` : ""}</section><article class="product-detail__copy"><p class="section-kicker">${escape(labels.get(item.categories[0]) || item.categories[0])}</p><h1>${escape(item.displayTitle)}</h1><p class="product-detail__description">${escape(summary(item))}</p>${item.longDescription && item.longDescription !== summary(item) ? `<p>${escape(item.longDescription)}</p>` : ""}<p class="product-detail__price">${escape(item.priceSummary || "See Etsy for current pricing, options, and availability.")}</p><dl class="quick-view__facts">${factRows(item)}</dl><div class="product-detail__actions"><a class="button button--forest" href="${escape(item.etsyUrl)}" target="_blank" rel="noopener">${escape(item.purchaseLabel || "Purchase on Etsy")} <span aria-hidden="true">↗</span></a>${item.customAvailable === true ? '<a class="arrow-link" href="/custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="/contact.html">Ask a question <span aria-hidden="true">→</span></a></div></article></div>${relatedMarkup(item)}`;
+  return `<div class="container product-detail__layout"><section class="product-detail__gallery" aria-label="${escape(item.displayTitle)} image gallery" data-product-gallery><div class="product-detail__main"><button class="product-detail__zoom" type="button" data-open-lightbox="0" aria-label="${gallery.length > 1 ? "View all photos for" : "View photo of"} ${escape(item.displayTitle)}">${picture(gallery[0], false, "eager")}<span>${gallery.length > 1 ? "View All Photos" : "View Photo"}</span></button>${gallery.length > 1 ? `<button class="gallery-arrow gallery-arrow--previous" type="button" data-gallery-prev aria-label="Previous product image">←</button><button class="gallery-arrow gallery-arrow--next" type="button" data-gallery-next aria-label="Next product image">→</button><span class="gallery-position" data-gallery-position aria-live="polite">1 of ${gallery.length}</span>` : ""}</div>${gallery.length > 1 ? `<div class="product-detail__thumbnails" aria-label="Choose a product image">${gallery.map((value, index) => `<button type="button" data-gallery-index="${index}" class="${index === 0 ? "is-current" : ""}" aria-label="Show image ${index + 1} of ${gallery.length}" aria-pressed="${index === 0}">${picture(value, true)}</button>`).join("")}</div>` : ""}</section><article class="product-detail__copy"><p class="section-kicker">${escape(labels.get(item.categories[0]) || item.categories[0])}</p><h1>${escape(item.displayTitle)}</h1><p class="product-detail__description">${escape(summary(item))}</p>${item.longDescription && item.longDescription !== summary(item) ? `<p>${escape(item.longDescription)}</p>` : ""}<p class="product-detail__price">${escape(priceLabel(item))}</p>${item.directPricing?.note ? `<p class="product-price-note">${escape(item.directPricing.note)}</p>` : ""}<dl class="quick-view__facts">${factRows(item)}</dl><div class="product-detail__actions"><a class="button button--forest" href="${escape(orderPath(item))}">${escape(orderLabel(item))} <span aria-hidden="true">→</span></a>${item.customAvailable === true ? '<a class="arrow-link" href="/custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="/contact.html">Ask a question <span aria-hidden="true">→</span></a></div></article></div>${relatedMarkup(item)}`;
 };
 
 const breadcrumbSchema = (item, canonical) => ({
@@ -131,7 +131,7 @@ const pageSchema = (item, canonical) => {
       material: Array.isArray(item.materials) ? item.materials.join(", ") : item.materials,
       offers: {
         "@type": "Offer",
-        url: item.etsyUrl,
+        url: canonical,
         priceCurrency: item.structuredOffer.priceCurrency,
         price: item.structuredOffer.price,
         availability: item.structuredOffer.availability
@@ -191,11 +191,11 @@ const replaceBlock = (html, start, end, markup) => {
   if (!html.includes(start) || !html.includes(end)) throw new Error(`Missing static product link markers: ${start}`);
   return html.replace(new RegExp(`${start}[\\s\\S]*?${end}`), `${start}\n          ${markup}\n          ${end}`);
 };
-const collections = await readFile(collectionsPath, "utf8");
+const collections = (await readFile(collectionsPath, "utf8")).replace(/Browse \d+ Kennedy Laser Works product pages/, `Browse ${products.length} Kennedy Laser Works product pages`);
 const updatedCollections = replaceBlock(collections, directoryStart, directoryEnd, directoryLinks);
 await writeFile(collectionsPath, updatedCollections, "utf8");
 const homePath = path.join(root, "index.html");
-const home = await readFile(homePath, "utf8");
+const home = (await readFile(homePath, "utf8")).replace(/View all \d+ pieces/, `View all ${products.length} pieces`);
 await writeFile(homePath, replaceBlock(home, "<!-- HOME_PRODUCT_LINKS_START -->", "<!-- HOME_PRODUCT_LINKS_END -->",
-  spotlightCards(["Personalized Heritage Family Name Plaque", "Baby Birth Stats Christmas Plaque", "Personalized Mom Sunflower Sign", "Astromech Droid Wall Art", "Cedar Anniversary Plaque", "Laser-Cut Wooden Decorative Box"])), "utf8");
+  spotlightCards(["Personalized Heritage Family Name Plaque", "Baby Birth Stats Christmas Plaque", "Personalized Mom Sunflower Sign", "Astromech Droid Wall Art", "Personalized Acacia Cutting Board", "Laser-Cut Wooden Decorative Box"])), "utf8");
 console.log(`Generated ${products.length} static product pages.`);

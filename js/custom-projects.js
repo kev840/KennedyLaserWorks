@@ -70,7 +70,6 @@
         ${project.disclosure ? `<p class="custom-project-disclosure">${tools.escapeHtml(project.disclosure)}</p>` : ""}
         <div class="custom-project-viewer__actions">
           ${project.productUrl ? `<a class="button button--forest" href="${tools.escapeHtml(project.productUrl)}">View Product Details <span aria-hidden="true">→</span></a>` : ""}
-          ${project.etsyUrl ? `<a class="button button--bronze" href="${tools.escapeHtml(project.etsyUrl)}" target="_blank" rel="noopener">Buy on Etsy <span aria-hidden="true">↗</span></a>` : ""}
           <a class="arrow-link" href="custom-work.html#inquiry">Start a Custom Project <span aria-hidden="true">→</span></a>
         </div>
       </article>
