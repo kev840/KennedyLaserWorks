@@ -12,14 +12,13 @@ const allowedCategories = new Set(categoryData.categories.map((category) => cate
 const errors = [];
 const assert = (condition, message) => { if (!condition) errors.push(message); };
 let totalImageCount = 0;
+assert(!/https?:\/\/[^"\s]*etsy\.com/i.test(JSON.stringify(catalog)), "Public catalog must not contain Etsy links.");
 
 assert(products.length > 0, "Catalog must contain products.");
 assert(!products.some((product) => (catalog.excludedEtsyListingIds || []).includes(product.etsyListingId)), "Excluded Etsy listings must not appear in the website catalog.");
 assert(Boolean(catalog.catalogSnapshotDate), "Catalog snapshot date is missing.");
-assert(catalog.sourceShop === "https://kennedylaserworks.etsy.com/", "Unexpected source shop URL.");
 assert(new Set(products.map((product) => product.id)).size === products.length, "Product IDs must be unique.");
 assert(new Set(products.map((product) => product.etsyListingId)).size === products.length, "Etsy listing IDs must be unique.");
-assert(new Set(products.map((product) => product.etsyUrl)).size === products.length, "Etsy listing URLs must be unique.");
 
 for (const product of products) {
   const label = product.displayTitle || product.id;
@@ -37,7 +36,6 @@ for (const product of products) {
   assert(direct?.mode === "quote" ? direct.amount === undefined : Number.isInteger(direct?.amount) && direct.amount > 0, `${label}: direct pricing must be a whole-dollar amount or quote-only.`);
   assert(!product.suppressWebsitePricing || direct?.mode === "quote", `${label}: pricing-suppressed products must remain quote-only.`);
   assert(direct?.mode !== "starting" || Boolean(direct.note?.trim()), `${label}: starting pricing requires an explanation of what affects the price.`);
-  assert(product.etsyUrl.includes(`/listing/${product.etsyListingId}/`), `${label}: listing URL does not match its ID.`);
   if (product.suppressWebsitePricing) {
     assert(product.priceDisplay === undefined && product.priceSnapshotDate === undefined, `${label}: website pricing must remain omitted.`);
     assert(product.structuredOffer === undefined, `${label}: pricing-suppressed product cannot publish Offer structured data.`);

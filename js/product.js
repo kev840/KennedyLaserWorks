@@ -24,13 +24,13 @@
   const factsMarkup = (item) => {
     const facts = [
       ...(item.bestFor ? [{ label: "Best for", value: item.bestFor }] : []),
-      ...(item.personalizationGuidance ? [{ label: "Personalization", value: item.personalizationGuidance }] : item.personalized === true ? [{ label: "Personalization", value: "Available; ask us about current choices." }] : []),
+      ...(item.personalizationGuidance ? [{ label: "Personalization", value: item.personalizationGuidance }] : item.personalized === true ? [{ label: "Personalization", value: "Enter your personalization when requesting an order." }] : []),
       ...(item.variantOverview ? [{ label: "Options", value: item.variantOverview }] : []),
       ...(item.dimensions ? [{ label: "Dimensions", value: Array.isArray(item.dimensions) ? item.dimensions.join(", ") : item.dimensions }] : []),
       ...(item.materials ? [{ label: "Materials", value: Array.isArray(item.materials) ? item.materials.join(", ") : item.materials }] : []),
       ...(item.displayUse ? [{ label: "Display", value: item.displayUse }] : []),
       ...(item.productionInformation ? [{ label: "Production", value: item.productionInformation }] : []),
-      { label: "Local pickup", value: "Available by advance arrangement in Budd Lake, New Jersey. Contact us before ordering." }
+      { label: "Local pickup", value: "Available by arrangement in Budd Lake, New Jersey. Select local pickup on your order request." }
     ];
     return facts.map((fact) => `<div><dt>${tools.escapeHtml(fact.label)}</dt><dd>${tools.escapeHtml(fact.value)}</dd></div>`).join("");
   };
@@ -160,7 +160,7 @@
         <p class="product-detail__price">${tools.escapeHtml(window.KLWPriceLabel(product))}</p>
         ${product.directPricing?.note ? `<p class="product-price-note">${tools.escapeHtml(product.directPricing.note)}</p>` : ""}
         <dl class="quick-view__facts">${factsMarkup(product)}</dl>
-        <div class="product-detail__actions"><a class="button button--forest" href="${tools.escapeHtml(window.KLWOrderUrl(product))}">${tools.escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
+        <div class="product-detail__actions"><a class="button button--forest" href="${tools.escapeHtml(window.KLWOrderUrl(product))}">${tools.escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a>${product.customAvailable === true ? `<a class="arrow-link" href="/custom-work.html?product=${encodeURIComponent(product.displayTitle)}#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>` : ""}<a class="arrow-link" href="/contact.html?product=${encodeURIComponent(product.displayTitle)}#inquiry">Ask a question <span aria-hidden="true">→</span></a></div>
       </article>
     </div>${relatedMarkup(products, labels)}`;
     window.KLW?.enhanceImages(root);

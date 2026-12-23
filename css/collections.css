@@ -456,3 +456,9 @@
 }
 
 .catalog-card__price { color: var(--color-forest); font-weight: 700; }
+
+/* Catalog sorting and occasion shortcuts */
+.catalog-toolbar { flex-wrap: wrap; gap: 1rem; align-items: end; }
+.catalog-sort { min-width: 12rem; margin-left: auto; }
+.catalog-sort select { width: 100%; }
+@media (max-width: 40rem) { .catalog-sort { margin-left: 0; min-width: 100%; } }

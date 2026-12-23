@@ -62,7 +62,7 @@
     },
     {
       "slug": "custom-projects",
-      "label": "Custom Projects"
+      "label": "Customizable Products"
     },
     {
       "slug": "spring-easter",
@@ -95,6 +95,18 @@
     {
       "slug": "novelty-gifts",
       "label": "Novelty Gifts"
+    },
+    {
+      "slug": "engraved-gifts",
+      "label": "Engraved Gifts"
+    },
+    {
+      "slug": "wall-art",
+      "label": "Wall Art"
+    },
+    {
+      "slug": "political-memorabilia",
+      "label": "Political Memorabilia"
     }
   ]
 }

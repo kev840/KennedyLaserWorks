@@ -71,3 +71,6 @@
   .showroom-categories strong { font-size: 1.13rem; }
   .showroom-categories small { font-size: .66rem; }
 }
+
+.spotlight-price { display:block; font-weight: 600; font-size: .85rem; margin-top: .25rem; color: var(--forest, #173a2b); }
+.showroom-category-nav .container { flex-wrap: wrap; overflow-x: visible; }

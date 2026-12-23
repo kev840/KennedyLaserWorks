@@ -9,6 +9,7 @@
   const empty = catalog.querySelector("[data-empty-state]");
   const form = catalog.querySelector("[data-filter-form]");
   const search = catalog.querySelector("[data-product-search]");
+  const sort = catalog.querySelector("[data-sort]");
   const selects = [...catalog.querySelectorAll("select[data-filter]")];
   const toggles = [...catalog.querySelectorAll("input[data-toggle-filter]")];
   const clearButton = catalog.querySelector("[data-clear-filters]");
@@ -34,7 +35,7 @@
   const escapeRegex = (value = "") => String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   const normalize = (value = "") => String(value).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
   const words = (value = "") => normalize(value).split(/\s+/).filter(Boolean);
-  const titleCase = (value) => value.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
+  const titleCase = (value) => ({"mothers-day":"Mother’s Day","fathers-day":"Father’s Day","st-patricks-day":"St. Patrick’s Day","valentines-day":"Valentine’s Day"})[value] || value.split("-").map((word) => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
 
   const editDistance = (left, right) => {
     const previous = Array.from({ length: right.length + 1 }, (_, index) => index);
@@ -64,7 +65,6 @@
     const customText = product.customAvailable === true ? ["custom", "custom work", "made to order"] : [];
     return [
       product.displayTitle,
-      product.etsyTitle,
       product.shortDescription,
       ...(product.keywords || []),
       ...(product.tags || []),
@@ -79,6 +79,9 @@
   const searchMatches = (product, term) => {
     const queryWords = words(term);
     if (!queryWords.length) return true;
+    const exactOccasions = {"christmas":"christmas","easter":"easter","halloween":"halloween","mothers day":"mothers-day","mother s day":"mothers-day","fathers day":"fathers-day","father s day":"fathers-day","valentines day":"valentines-day","valentine s day":"valentines-day","birthday":"birthday","graduation":"graduation","retirement":"retirement","wedding":"wedding"};
+    const occasion = exactOccasions[normalize(term)];
+    if (occasion && products.some((item) => item.occasions.includes(occasion))) return product.occasions.includes(occasion);
     const candidateWords = words(productSearchText(product));
     const normalizedText = candidateWords.join(" ");
     if (normalizedText.includes(normalize(term))) return true;
@@ -108,6 +111,7 @@
     { category: "weddings-anniversaries", label: "Wedding", className: "wedding" },
     { category: "memorial-keepsakes", label: "Memorial", className: "memorial" },
     { category: "patriotic-americana", label: "Patriotic", className: "patriotic" },
+    { category: "political-memorabilia", label: "Political", className: "patriotic" },
     { category: "custom-projects", label: "Custom", className: "custom" },
     { category: "home-decor", label: "Home Decor", className: "home" }
   ];
@@ -117,7 +121,7 @@
     if (product.bestSeller === true) badges.push({ label: "Best Seller", className: "best-seller" });
     if (product.isNew === true) badges.push({ label: "New", className: "new" });
     badgeDefinitions.forEach((definition) => {
-      if (product.categories.includes(definition.category)) badges.push(definition);
+      if (definition.category === "custom-projects" ? product.customAvailable === true : product.categories.includes(definition.category)) badges.push(definition);
     });
     return badges.slice(0, 2).map((badge) => `<span class="collection-badge collection-badge--${badge.className}">${badge.label}</span>`).join("");
   };
@@ -165,6 +169,7 @@
   const applyQueryState = () => {
     const params = new URLSearchParams(window.location.search);
     search.value = params.get("search") || "";
+    if (sort && [...sort.options].some((option) => option.value === params.get("sort"))) sort.value = params.get("sort");
     selects.forEach((select) => {
       const value = params.get(select.dataset.param || select.dataset.filter) || "";
       if ([...select.options].some((option) => option.value === value)) select.value = value;
@@ -174,6 +179,7 @@
 
   const currentState = () => ({
     search: search.value.trim(),
+    sort: sort?.value || "",
     ...Object.fromEntries(selects.map((select) => [select.dataset.filter, select.value])),
     ...Object.fromEntries(toggles.map((toggle) => [toggle.dataset.toggleFilter, toggle.checked]))
   });
@@ -181,6 +187,7 @@
   const syncUrl = (state) => {
     const params = new URLSearchParams();
     if (state.search) params.set("search", state.search);
+    if (state.sort) params.set("sort", state.sort);
     selects.forEach((select) => { if (select.value) params.set(select.dataset.param || select.dataset.filter, select.value); });
     toggles.forEach((toggle) => { if (toggle.checked) params.set(toggle.dataset.param, "1"); });
     const next = `${window.location.pathname}${params.size ? `?${params}` : ""}${window.location.hash}`;
@@ -219,6 +226,13 @@
       && (!state.personalized || product.personalized === true)
       && (!state.customAvailable || product.customAvailable === true));
 
+    if (state.sort === "name") filtered.sort((a,b) => a.displayTitle.localeCompare(b.displayTitle));
+    if (["price-asc","price-desc"].includes(state.sort)) filtered.sort((a,b) => {
+      const left = a.directPricing?.amount, right = b.directPricing?.amount;
+      if (left == null) return right == null ? 0 : 1;
+      if (right == null) return -1;
+      return (state.sort === "price-asc" ? left-right : right-left);
+    });
     const commitRender = () => {
       grid.innerHTML = filtered.map((product) => productCard(product, state.search)).join("");
       count.textContent = `${filtered.length} ${filtered.length === 1 ? "piece" : "pieces"}`;
@@ -262,13 +276,13 @@
   const quickViewFacts = (product) => {
     const facts = [
       ...(product.bestFor ? [{ label: "Best for", value: product.bestFor }] : []),
-      ...(product.personalizationGuidance ? [{ label: "Personalization", value: product.personalizationGuidance }] : product.personalized === true ? [{ label: "Personalization", value: "Available; ask us about current choices." }] : []),
+      ...(product.personalizationGuidance ? [{ label: "Personalization", value: product.personalizationGuidance }] : product.personalized === true ? [{ label: "Personalization", value: "Enter your personalization when requesting an order." }] : []),
       ...(product.variantOverview ? [{ label: "Options", value: product.variantOverview }] : []),
       ...(product.dimensions ? [{ label: "Dimensions", value: Array.isArray(product.dimensions) ? product.dimensions.join(", ") : product.dimensions }] : []),
       ...(product.materials ? [{ label: "Materials", value: Array.isArray(product.materials) ? product.materials.join(", ") : product.materials }] : []),
       ...(product.displayUse ? [{ label: "Display", value: product.displayUse }] : []),
       ...(product.productionInformation ? [{ label: "Production", value: product.productionInformation }] : []),
-      { label: "Local pickup", value: "Available by advance arrangement in Budd Lake, New Jersey. Contact us before ordering." }
+      { label: "Local pickup", value: "Available by arrangement in Budd Lake, New Jersey. Select local pickup on your order request." }
     ];
     return facts.map((fact) => `<div><dt>${escapeHtml(fact.label)}</dt><dd>${escapeHtml(fact.value)}</dd></div>`).join("");
   };
@@ -312,7 +326,7 @@
         <p class="quick-view__price">${escapeHtml(window.KLWPriceLabel(product))}</p>
         ${product.directPricing?.note ? `<p class="product-price-note">${escapeHtml(product.directPricing.note)}</p>` : ""}
         <dl class="quick-view__facts">${quickViewFacts(product)}</dl>
-        <div class="quick-view__actions"><a class="button button--forest" href="${escapeHtml(window.KLWOrderUrl(product))}">${escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a><a class="arrow-link" href="${escapeHtml(window.KLWProductUrl(product))}">Full details <span aria-hidden="true">→</span></a>${product.customAvailable === true ? '<a class="arrow-link" href="custom-work.html#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>' : ""}<a class="arrow-link" href="contact.html">Ask a question <span aria-hidden="true">→</span></a></div>
+        <div class="quick-view__actions"><a class="button button--forest" href="${escapeHtml(window.KLWOrderUrl(product))}">${escapeHtml(window.KLWOrderLabel(product))} <span aria-hidden="true">→</span></a><a class="arrow-link" href="${escapeHtml(window.KLWProductUrl(product))}">Full details <span aria-hidden="true">→</span></a>${product.customAvailable === true ? `<a class="arrow-link" href="/custom-work.html?product=${encodeURIComponent(product.displayTitle)}#inquiry">Request a custom quote <span aria-hidden="true">→</span></a>` : ""}<a class="arrow-link" href="/contact.html?product=${encodeURIComponent(product.displayTitle)}#inquiry">Ask a question <span aria-hidden="true">→</span></a></div>
       </div>
     </div>${relatedMarkup(product)}`;
     activateProgressiveImages(quickViewContent);
@@ -394,7 +408,8 @@
 
   form.addEventListener("input", render);
   form.addEventListener("submit", (event) => event.preventDefault());
-  const clearAll = () => { form.reset(); render(); search.focus(); };
+  sort?.addEventListener("change", render);
+  const clearAll = () => { form.reset(); if (sort) sort.value = ""; render(); search.focus(); };
   clearButton.addEventListener("click", clearAll);
   chips.addEventListener("click", (event) => {
     const button = event.target.closest("[data-remove-filter]");

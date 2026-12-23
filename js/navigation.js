@@ -49,7 +49,7 @@
   updateHeader();
   window.addEventListener("scroll", queueHeaderUpdate, { passive: true });
 
-  const mediaQuery = window.matchMedia("(min-width: 56.01rem)");
+  const mediaQuery = window.matchMedia("(min-width: 70.01rem)");
   const handleViewportChange = ({ matches }) => {
     if (matches) setMenuState(false);
   };

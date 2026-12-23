@@ -49,7 +49,7 @@ for (const item of active) {
   assert(html.includes('<meta name="robots" content="index,follow">'), `${urlPath}: not indexable`);
   if (!item.structuredOffer) assert(!html.includes("InStock"), `${urlPath}: unsupported availability claim`);
   assert(html.includes(`href="${orderPath(item)}"`), `${urlPath}: order destination mismatch`);
-  assert(!html.includes(`href="${item.etsyUrl}"`), `${urlPath}: Etsy purchase link remains`);
+  assert(!/https?:\/\/[^"\s]*etsy\.com/i.test(html), `${urlPath}: Etsy purchase link remains`);
   assert(browser.window.KLWOrderUrl(item) === orderPath(item), `${urlPath}: browser order URL mismatch`);
   assert(browser.window.KLWPriceLabel(item) === priceLabel(item), `${urlPath}: browser price mismatch`);
   assert(html.includes(`<p class="product-detail__price">${escape(priceLabel(item))}</p>`), `${urlPath}: direct pricing display mismatch`);
@@ -59,9 +59,9 @@ for (const item of active) {
     assert(item.directPricing.mode === "quote", `${urlPath}: quote required`);
   }
   assert(html.includes(`<h1>${escape(item.displayTitle)}</h1>`), `${urlPath}: product heading missing`);
-  assert(item.longDescription?.trim().split(/\s+/).length >= 20, `${urlPath}: distinctive body copy missing`);
-  assert(!bodyDescriptions.has(item.longDescription), `${urlPath}: duplicate body copy`);
-  bodyDescriptions.add(item.longDescription);
+  assert(item.shortDescription?.trim().split(/\s+/).length >= 6, `${urlPath}: distinctive body copy missing`);
+  assert(!bodyDescriptions.has(item.shortDescription), `${urlPath}: duplicate body copy`);
+  bodyDescriptions.add(item.shortDescription);
   assert(item.seoDescription?.trim().length >= 65 && item.seoDescription.length <= 180, `${urlPath}: SEO description missing or too long`);
   assert(!descriptions.has(item.seoDescription), `${urlPath}: duplicate SEO description`);
   descriptions.add(item.seoDescription);

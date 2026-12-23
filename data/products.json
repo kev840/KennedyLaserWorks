@@ -1,7 +1,6 @@
 {
-  "catalogSnapshotDate": "2026-07-22",
-  "sourceShop": "https://kennedylaserworks.etsy.com/",
-  "priceNotice": "Prices are a static snapshot. Options and prices may vary; Etsy is the final authority.",
+  "catalogSnapshotDate": "2026-12-23",
+  "priceNotice": "Prices are in US dollars before applicable tax and shipping; final pricing is confirmed directly by Kennedy Laser Works.",
   "products": [
     {
       "id": "etsy-4592833137",
@@ -9,13 +8,11 @@
       "pageSlug": "personalized-heritage-family-name-plaque",
       "etsyTitle": "Personalized Heritage Family Name Plaque, Cherry Wood Sign with Country Flags, Custom Anniversary Gift",
       "displayTitle": "Personalized Heritage Family Name Plaque",
-      "shortDescription": "Celebrate your family's roots with a solid cherry plaque featuring your name and hand-painted country flags. A meaningful gift for weddings, anniversaries, and new homes.",
-      "longDescription": "Celebrate the places that helped make your family yours. This cherry wood plaque brings a family name together with two to four hand-painted country flags and an optional established year, making it a meaningful wedding, anniversary, or housewarming gift.",
+      "shortDescription": "Solid cherry family plaque with your family name, optional established year, and two to four hand-painted country flags.",
       "seoDescription": "Personalized family name plaque crafted from solid cherry wood with 2–4 hand-painted country flags, an optional year, and laser-engraved details.",
       "suppressWebsitePricing": true,
       "priceSummary": "Request a quote for your chosen design and options.",
       "purchaseLabel": "Request a Quote",
-      "etsyUrl": "https://www.etsy.com/listing/4592833137/personalized-heritage-family-name-plaque",
       "primaryImage": "assets/images/products/4592833137-personalized-heritage-family-name-plaque.webp",
       "imageFallback": "assets/images/products/4592833137-personalized-heritage-family-name-plaque.jpg",
       "alternateImages": [
@@ -72,7 +69,9 @@
         "personalized-gifts",
         "weddings-anniversaries",
         "custom-projects",
-        "home-decor"
+        "home-decor",
+        "family-gifts",
+        "engraved-gifts"
       ],
       "occasions": [
         "wedding",
@@ -179,17 +178,36 @@
       ],
       "directPricing": {
         "mode": "quote"
-      }
+      },
+      "orderFields": [
+        {
+          "name": "family_name",
+          "label": "Family name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "year",
+          "label": "Established year (optional)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "countries",
+          "label": "Countries and flag arrangement",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1862372498",
       "etsyListingId": "1862372498",
       "etsyTitle": "Shamrock Wooden Door Hanger: St. Patrick&#39;s Day Irish Decor",
       "displayTitle": "Shamrock Door Hanger",
-      "shortDescription": "Welcome a little Irish cheer to your door! This handcrafted shamrock sign brings a festive greeting to your St. Patrick's Day decorations.",
+      "shortDescription": "Round wooden door hanger with a Happy St. Paddy’s Day greeting and shamrock accents.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1862372498/shamrock-wooden-door-hanger-st-patricks",
       "primaryImage": "assets/images/products/1862372498-shamrock-door-hanger.webp",
       "imageFallback": "assets/images/products/1862372498-shamrock-door-hanger.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/409e01/7218519151/il_fullxfull.7218519151_9nbe.jpg",
@@ -228,7 +246,8 @@
       "categories": [
         "st-patricks-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "st-patricks-day"
@@ -300,7 +319,6 @@
       ],
       "seoDescription": "Round Happy St. Paddy’s Day wooden sign with raised lettering and shamrocks for seasonal door or wall decor.",
       "bestFor": "St. Patrick's Day decorating",
-      "longDescription": "Add a little Irish charm to your home this St. Patrick’s Day! This handcrafted shamrock door hanger features a cheerful “Happy St. Paddy’s Day” greeting and makes a festive addition to your front door, entryway, or seasonal decorations.",
       "seoTitle": "Happy St. Paddy’s Day Shamrock Door Hanger",
       "directPricing": {
         "mode": "fixed",
@@ -309,17 +327,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1862376778",
       "etsyListingId": "1862376778",
       "etsyTitle": "St. Patrick’s Day Shamrock Home Decor Sláinte Shamrock Wall Hanging - Irish Blessing Sign",
       "displayTitle": "Sláinte Shamrock Wall Hanging",
-      "shortDescription": "Raise a toast to Irish heritage! This Sláinte shamrock adds a warm wish for health and happiness to your St. Patrick's Day decor.",
+      "shortDescription": "Green layered shamrock with the traditional Irish toast Sláinte.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1862376778/st-patricks-day-shamrock-home-decor",
       "primaryImage": "assets/images/products/1862376778-sla-inte-shamrock-wall-hanging.webp",
       "imageFallback": "assets/images/products/1862376778-sla-inte-shamrock-wall-hanging.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/dad3e7/7218487843/il_fullxfull.7218487843_8w61.jpg",
@@ -358,11 +378,11 @@
       "categories": [
         "st-patricks-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "st-patricks-day",
-        "housewarming"
+        "st-patricks-day"
       ],
       "recipients": [],
       "seasons": [
@@ -430,7 +450,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/90a9fc/6704316011/il_fullxfull.6704316011_hu5b.jpg"
         }
       ],
-      "longDescription": "Bring a little Irish cheer into your home with this handcrafted Sláinte shamrock wall hanging! “Sláinte” is a traditional Irish toast meaning “health,” making this a festive decoration for St. Patrick’s Day or a fun gift for anyone proud of their Irish heritage.",
       "seoDescription": "Green Sláinte shamrock wall hanging with layered lettering for St. Patrick’s Day decorating.",
       "directPricing": {
         "mode": "fixed",
@@ -439,17 +458,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1877180521",
       "etsyListingId": "1877180521",
       "etsyTitle": "Kiss Me I&#39;m Irish Sign: Funny Leprechaun St. Patrick&#39;s Day Decor",
       "displayTitle": "Kiss Me I'm Irish Sign",
-      "shortDescription": "A little Irish mischief goes a long way! Give guests a laugh with this playful leprechaun sign at your St. Patrick's Day gathering.",
+      "shortDescription": "Playful leprechaun sign with a green hat and Kiss Me I’m Irish lettering.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1877180521/kiss-me-im-irish-sign-funny-leprechaun",
       "primaryImage": "assets/images/products/1877180521-kiss-me-im-irish-sign.webp",
       "imageFallback": "assets/images/products/1877180521-kiss-me-im-irish-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/c47a67/7218427677/il_fullxfull.7218427677_51tt.jpg",
@@ -488,7 +508,8 @@
       "categories": [
         "st-patricks-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "st-patricks-day"
@@ -558,7 +579,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/7ccf74/6692858054/il_fullxfull.6692858054_8kw1.jpg"
         }
       ],
-      "longDescription": "Let your St. Patrick’s Day decorations show their sense of humor. The “Kiss Me I’m Irish” sign is a playful way to celebrate the holiday and share a laugh with guests.",
       "seoDescription": "Kiss Me I’m Irish wooden leprechaun sign with green hat and shamrock details.",
       "directPricing": {
         "mode": "fixed",
@@ -567,17 +587,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1866684180",
       "etsyListingId": "1866684180",
       "etsyTitle": "St. Patrick&#39;s Day Wooden Door Hanger: Lucky Clover Shamrock Decor",
       "displayTitle": "Lucky Clover Door Hanger",
-      "shortDescription": "Give guests an extra-lucky welcome this St. Patrick's Day. This cheerful clover hanger adds a festive touch to your seasonal decorating.",
+      "shortDescription": "Round Happy St. Patrick’s Day sign with a clover design.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1866684180/st-patricks-day-wooden-door-hanger-lucky",
       "primaryImage": "assets/images/products/1866684180-lucky-clover-door-hanger.webp",
       "imageFallback": "assets/images/products/1866684180-lucky-clover-door-hanger.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/a4b8fe/7218404199/il_fullxfull.7218404199_4f0g.jpg",
@@ -606,7 +627,8 @@
       "categories": [
         "st-patricks-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "st-patricks-day"
@@ -667,7 +689,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/8b700c/6678199744/il_fullxfull.6678199744_dvnz.jpg"
         }
       ],
-      "longDescription": "Set the mood for St. Patrick’s Day before guests even step inside. This clover-themed hanger adds a festive greeting to an entryway or holiday display.",
       "seoDescription": "Round Happy St. Patrick’s Day clover door hanger with green shamrock accents.",
       "seoTitle": "Happy St. Patrick’s Day Clover Door Hanger",
       "directPricing": {
@@ -677,17 +698,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1866686448",
       "etsyListingId": "1866686448",
       "etsyTitle": "St. Patrick’s Day Sign - Let the Shenanigans Begin - Irish Party Decor - Lucky Shamrock Door Hanger",
       "displayTitle": "Shenanigans Shamrock Sign",
-      "shortDescription": "Let the shenanigans begin! This playful shamrock sign sets the mood for a St. Patrick's Day party or a little Irish fun at home.",
+      "shortDescription": "Green shamrock sign that reads Let the Shenanigans Begin.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1866686448/st-patricks-day-sign-let-the-shenanigans",
       "primaryImage": "assets/images/products/1866686448-shenanigans-shamrock-sign.webp",
       "imageFallback": "assets/images/products/1866686448-shenanigans-shamrock-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/13b427/7218383643/il_fullxfull.7218383643_jb3z.jpg",
@@ -716,7 +738,8 @@
       "categories": [
         "st-patricks-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "st-patricks-day"
@@ -776,7 +799,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/ab0736/6678211326/il_fullxfull.6678211326_qwbv.jpg"
         }
       ],
-      "longDescription": "Start the St. Patrick’s Day shenanigans before the party does. This playful shamrock sign feels right at home in a festive gathering or beside the rest of your Irish holiday decorations.",
       "seoDescription": "Let the Shenanigans Begin shamrock sign for playful St. Patrick’s Day decorating.",
       "seoTitle": "Let the Shenanigans Begin Shamrock Sign",
       "directPricing": {
@@ -786,17 +808,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1876924045",
       "etsyListingId": "1876924045",
       "etsyTitle": "St. Patrick&#39;s Day Door Corner Decor: Green Shamrock Pair",
       "displayTitle": "Shamrock Door Corner Pair",
-      "shortDescription": "Irish luck belongs in unexpected places! Frame an indoor doorway with this pair of shamrock accents for a fresh take on St. Patrick's Day decorating.",
+      "shortDescription": "A pair of layered green shamrock accents for the corners of an indoor doorway.",
       "priceDisplay": "$30.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1876924045/st-patricks-day-door-corner-decor-green",
       "primaryImage": "assets/images/products/1876924045-shamrock-door-corner-pair.webp",
       "imageFallback": "assets/images/products/1876924045-shamrock-door-corner-pair.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/53bdaa/7218464023/il_fullxfull.7218464023_7m0d.jpg",
@@ -906,7 +929,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/199e9f/6706109623/il_fullxfull.6706109623_8wek.jpg"
         }
       ],
-      "longDescription": "Frame an indoor doorway with a little Irish luck. These two shamrock corner accents give St. Patrick’s Day decorating a fresh spot beyond the usual wall sign.",
       "seoDescription": "Pair of green shamrock door corner decorations for St. Patrick’s Day.",
       "directPricing": {
         "mode": "fixed",
@@ -915,17 +937,17 @@
         "verifiedOn": "2026-12-23",
         "sizeLabel": "pair",
         "note": "Includes both shamrock door corners."
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order."
     },
     {
       "id": "etsy-1882522569",
       "etsyListingId": "1882522569",
       "etsyTitle": "Easter Bunny Welcome Sign: Handcrafted Wooden Door Decor, Spring Farmhouse Accent",
       "displayTitle": "Easter Bunny Welcome Sign",
-      "shortDescription": "Welcome spring with a smile! This flower-accented Easter bunny sign brings a cheerful greeting to your entryway or seasonal display.",
+      "shortDescription": "Flower-accented Easter bunny holding a Welcome sign.",
       "priceDisplay": "$24.75",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1882522569/handmade-easter-bunny-welcome-sign",
       "primaryImage": "assets/images/products/1882522569-easter-bunny-welcome-sign.webp",
       "imageFallback": "assets/images/products/1882522569-easter-bunny-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3060e2/7217760145/il_fullxfull.7217760145_daka.jpg",
@@ -974,11 +996,11 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "easter",
-        "housewarming"
+        "easter"
       ],
       "recipients": [],
       "seasons": [
@@ -1056,7 +1078,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/9f32d8/6686646406/il_fullxfull.6686646406_9zsj.jpg"
         }
       ],
-      "longDescription": "Give family and friends a sweet spring welcome. This Easter bunny sign adds a friendly greeting to an entryway or seasonal display without needing a special occasion beyond the holiday itself.",
       "seoDescription": "Wooden Easter bunny welcome sign with layered ears and floral accents.",
       "directPricing": {
         "mode": "fixed",
@@ -1067,17 +1088,17 @@
         "verifiedOn": "2026-12-23",
         "verifiedEtsySize": "13-inch option (approximately 13.5 × 11 inches)"
       },
-      "dimensions": "Approximately 11.5 × 12.6 inches"
+      "dimensions": "Approximately 11.5 × 12.6 inches",
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order."
     },
     {
       "id": "etsy-1883039621",
       "etsyListingId": "1883039621",
       "etsyTitle": "Handmade Easter Bunny Sign: Spring Wooden Door Hanger",
       "displayTitle": "Easter Bunny Door Hanger",
-      "shortDescription": "Hop into the season with a warm Easter welcome. This handcrafted bunny hanger brightens an entryway and makes a sweet springtime gift.",
+      "shortDescription": "Round wooden Easter door hanger featuring a bunny and a pastel greeting.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1883039621/handmade-easter-bunny-sign-spring-wooden",
       "primaryImage": "assets/images/products/1883039621-easter-bunny-door-hanger.webp",
       "imageFallback": "assets/images/products/1883039621-easter-bunny-door-hanger.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/73071a/7168008452/il_fullxfull.7168008452_k917.jpg",
@@ -1116,7 +1137,8 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "easter"
@@ -1187,7 +1209,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/33ddd8/6737293445/il_fullxfull.6737293445_scy0.jpg"
         }
       ],
-      "longDescription": "Hop into spring with a little Easter cheer! Welcome family and friends with this handcrafted Easter Bunny Door Hanger, a festive way to brighten your entryway and celebrate the season. It also makes a sweet Easter gift for someone special.",
       "seoDescription": "Round Easter bunny door hanger with pastel lettering and spring flowers.",
       "directPricing": {
         "mode": "fixed",
@@ -1196,17 +1217,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1870389588",
       "etsyListingId": "1870389588",
       "etsyTitle": "Easter Bunny Welcome Sign: Farmhouse Carrot Door Hanger",
       "displayTitle": "Carrot Bunny Welcome Sign",
-      "shortDescription": "Every bunny is welcome! This playful bunny-and-carrot sign brings a cheerful greeting to your home throughout the Easter season.",
+      "shortDescription": "Every Bunny Welcome sign featuring carrots and bunny ears.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1870389588/easter-bunny-welcome-sign-farmhouse",
       "primaryImage": "assets/images/products/1870389588-carrot-bunny-welcome-sign.webp",
       "imageFallback": "assets/images/products/1870389588-carrot-bunny-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/442d1d/7170364350/il_fullxfull.7170364350_3eq7.jpg",
@@ -1255,11 +1278,11 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "easter",
-        "housewarming"
+        "easter"
       ],
       "recipients": [],
       "seasons": [
@@ -1337,7 +1360,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/1e4717/6697000022/il_fullxfull.6697000022_2qqv.jpg"
         }
       ],
-      "longDescription": "Every bunny is welcome! Bring some Easter cheer to your home with this playful, handcrafted welcome sign. Featuring an adorable bunny-and-carrot theme, it’s a fun way to greet family and friends and brighten up your spring decorations.",
       "seoDescription": "Every Bunny Welcome Easter sign with carrot and bunny-ear details.",
       "directPricing": {
         "mode": "fixed",
@@ -1346,17 +1368,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1868853834",
       "etsyListingId": "1868853834",
       "etsyTitle": "He Is Risen Easter Sign: Laser-Cut Wooden Christian Decor",
       "displayTitle": "He Is Risen Easter Sign",
-      "shortDescription": "Celebrate Easter's message of hope with a handcrafted He Is Risen sign. A meaningful addition to your holiday decor or a thoughtful faith-centered gift.",
+      "shortDescription": "He Is Risen wooden Easter sign with doves and leafy branches.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1868853834/he-is-risen-easter-sign-laser-cut-wooden",
       "primaryImage": "assets/images/products/1868853834-he-is-risen-easter-sign.webp",
       "imageFallback": "assets/images/products/1868853834-he-is-risen-easter-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/51d049/7218368883/il_fullxfull.7218368883_5d92.jpg",
@@ -1396,7 +1419,8 @@
         "religious-inspirational",
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "easter"
@@ -1469,7 +1493,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e40fa7/6689260530/il_fullxfull.6689260530_qvsw.jpg"
         }
       ],
-      "longDescription": "Celebrate the true meaning of Easter with this handcrafted “He Is Risen” sign. It’s a beautiful reminder of the hope and joy of Christ’s resurrection, a meaningful addition to your Easter decorations, or a thoughtful gift for someone who shares your faith.",
       "seoDescription": "He Is Risen wooden Easter sign with white doves and leafy branches.",
       "directPricing": {
         "mode": "fixed",
@@ -1478,17 +1501,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1870390726",
       "etsyListingId": "1870390726",
       "etsyTitle": "Easter Bunny Welcome Sign - Spring Door Hanger - Wooden Farmhouse Decor - Handmade Bunny Wall Art",
       "displayTitle": "Spring Bunny Door Hanger",
-      "shortDescription": "Spring deserves a cheerful welcome! This handcrafted bunny door hanger adds a friendly touch to your entryway long after Easter morning.",
+      "shortDescription": "Spring Welcome sign with bunny ears and paw prints.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1870390726/easter-bunny-welcome-sign-spring-door",
       "primaryImage": "assets/images/products/1870390726-spring-bunny-door-hanger.webp",
       "imageFallback": "assets/images/products/1870390726-spring-bunny-door-hanger.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/f3e760/7170353372/il_fullxfull.7170353372_gg6f.jpg",
@@ -1537,11 +1562,11 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "easter",
-        "housewarming"
+        "easter"
       ],
       "recipients": [],
       "seasons": [
@@ -1619,7 +1644,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/ed2401/6745046097/il_fullxfull.6745046097_gu41.jpg"
         }
       ],
-      "longDescription": "Welcome spring with a little bunny charm! This handcrafted Spring Bunny Door Hanger brings a cheerful touch to your front door or entryway. Perfect for celebrating the arrival of warmer weather, it’s a decoration you can enjoy throughout the spring season, not just Easter.",
       "seoDescription": "Spring bunny welcome door hanger with ears, paw prints, and layered lettering.",
       "seoTitle": "Bunny Ear Spring Welcome Door Hanger",
       "directPricing": {
@@ -1629,17 +1653,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1884571887",
       "etsyListingId": "1884571887",
       "etsyTitle": "Hip Hop Easter Sign: Handmade Bunny Carrot Wooden Door Hanger",
       "displayTitle": "Hip Hop Easter Sign",
-      "shortDescription": "Hop into Easter with a little personality! This cheerful Hip Hop sign brings playful spring spirit to your home or a holiday gift.",
+      "shortDescription": "Colorful Hip Hop Easter sign with a carrot design.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1884571887/hip-hop-easter-sign-handmade-bunny",
       "primaryImage": "assets/images/products/1884571887-hip-hop-easter-sign.webp",
       "imageFallback": "assets/images/products/1884571887-hip-hop-easter-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/1dc559/7218219121/il_fullxfull.7218219121_66g7.jpg",
@@ -1688,7 +1713,8 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "easter"
@@ -1769,7 +1795,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/1250da/6745051877/il_fullxfull.6745051877_fyf5.jpg"
         }
       ],
-      "longDescription": "Hop into Easter with a little fun! This playful “Hip Hop” Easter sign brings a cheerful touch to your spring decorating. It’s perfect for adding some personality to your home or giving as a fun Easter gift to someone who loves the holiday.",
       "seoDescription": "Colorful Hip Hop Easter sign with carrot accents and layered lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -1778,17 +1803,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1870393112",
       "etsyListingId": "1870393112",
       "etsyTitle": "Handmade Easter Chick Sign: Spring Farmhouse Decor",
       "displayTitle": "Easter Chick Sign",
-      "shortDescription": "A little chick with a big hello! Add a sweet, lighthearted welcome to your Easter decorations with this cheerful handcrafted sign.",
+      "shortDescription": "Easter chick with flowers and a cheerful Hi greeting.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1870393112/handmade-easter-chick-sign-spring",
       "primaryImage": "assets/images/products/1870393112-easter-chick-sign.webp",
       "imageFallback": "assets/images/products/1870393112-easter-chick-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/791358/7218136639/il_fullxfull.7218136639_ih6v.jpg",
@@ -1837,7 +1863,8 @@
       "categories": [
         "spring-easter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "easter"
@@ -1917,7 +1944,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/648f69/6745058737/il_fullxfull.6745058737_sr1m.jpg"
         }
       ],
-      "longDescription": "A little chick with a big hello! Welcome spring with this adorable handcrafted Easter Chick Sign. Its cheerful personality makes it a sweet addition to your seasonal decorations and a fun way to brighten your home for Easter and beyond.",
       "seoDescription": "Easter chick sign with flowers and a small hi greeting for spring decor.",
       "directPricing": {
         "mode": "fixed",
@@ -1926,17 +1952,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1861595697",
       "etsyListingId": "1861595697",
       "etsyTitle": "Personalized Wooden Rose Decoration: Laser Cut Name Gift",
       "displayTitle": "Personalized Wooden Rose",
-      "shortDescription": "Flowers fade, but a rose with someone's name on it lasts. This personalized wooden rose makes a sweet gift for birthdays, Valentine's Day, or just because.",
+      "shortDescription": "A wooden rose personalized with a name. A lasting gift for Mother’s Day, birthdays, or Valentine’s Day.",
       "priceDisplay": "$20.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1861595697/personalized-wooden-rose-decoration",
       "primaryImage": "assets/images/products/1861595697-personalized-wooden-rose.webp",
       "imageFallback": "assets/images/products/1861595697-personalized-wooden-rose.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/6c0c0f/7218850585/il_fullxfull.7218850585_9yul.jpg",
@@ -2082,9 +2109,12 @@
       ],
       "occasions": [
         "valentines-day",
-        "mothers-day"
+        "mothers-day",
+        "birthday"
       ],
-      "recipients": [],
+      "recipients": [
+        "mom"
+      ],
       "seasons": [
         "year-round"
       ],
@@ -2252,22 +2282,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/bf71e4/7340794216/il_fullxfull.7340794216_tu5x.jpg"
         }
       ],
-      "longDescription": "Flowers are lovely, but a rose with their name on it feels especially personal. This laser-cut wooden rose makes a sweet gift for Valentine’s Day, a birthday, or just because. Ask us about the name and color choices currently offered.",
       "seoDescription": "Flowers are lovely, but a wooden rose with someone’s name incorporated into the stem makes it truly personal. A handcrafted keepsake that will never wilt.",
       "directPricing": {
         "mode": "fixed",
         "amount": 20
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the name and any wording you would like.",
+      "orderFields": [
+        {
+          "name": "personalized_name",
+          "label": "Name or wording",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1848995784",
       "etsyListingId": "1848995784",
       "etsyTitle": "Customizable Laser-Cut Rose with Heart Stand – Personalized Valentine’s Gift",
       "displayTitle": "Personalized Rose & Heart Stand",
-      "shortDescription": "Put a heartfelt message on display with this personalized rose-and-heart stand. A lasting reminder of love for an anniversary, Valentine's Day, or any special day.",
+      "shortDescription": "Wooden rose on a heart-shaped stand with your personalized message.",
       "priceDisplay": "$15.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1848995784/customizable-laser-cut-rose-with-heart",
       "primaryImage": "assets/images/products/1848995784-personalized-rose-heart-stand.webp",
       "imageFallback": "assets/images/products/1848995784-personalized-rose-heart-stand.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/0608c2/7170845286/il_fullxfull.7170845286_4msa.jpg",
@@ -2298,13 +2337,18 @@
         "custom-projects",
         "valentines-day",
         "holidays",
-        "mothers-day"
+        "mothers-day",
+        "weddings-anniversaries"
       ],
       "occasions": [
         "valentines-day",
-        "mothers-day"
+        "mothers-day",
+        "anniversary",
+        "wedding"
       ],
-      "recipients": [],
+      "recipients": [
+        "mom"
+      ],
       "seasons": [
         "year-round"
       ],
@@ -2362,22 +2406,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/41c4ae/6638007367/il_fullxfull.6638007367_d7z3.jpg"
         }
       ],
-      "longDescription": "Put a heartfelt message where someone can see it every day. This personalized rose-and-heart stand makes a small, meaningful gift for Valentine’s Day, an anniversary, or anyone you want to remind that they are loved.",
       "seoDescription": "Personalized wooden rose and heart stand with layered flower and name lettering.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter your message for the heart stand.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Message for the heart stand",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1850465654",
       "etsyListingId": "1850465654",
       "etsyTitle": "Laser Cut Wooden Rose Bouquet, Valentines Day Vase, Personalized Heart Decor",
       "displayTitle": "Wooden Rose Bouquet & Vase",
-      "shortDescription": "Give roses that won't wilt! This wooden bouquet pairs lasting flowers with message-bearing hearts for a meaningful anniversary or Valentine's Day gift.",
+      "shortDescription": "Wooden bouquet of roses in a vase with heart accents and personalized wording.",
       "priceDisplay": "$15.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1850465654/laser-cut-wooden-rose-bouquet-valentines",
       "primaryImage": "assets/images/products/1850465654-wooden-rose-bouquet-vase.webp",
       "imageFallback": "assets/images/products/1850465654-wooden-rose-bouquet-vase.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/c64907/7170819030/il_fullxfull.7170819030_czky.jpg",
@@ -2469,13 +2522,18 @@
         "valentines-day",
         "home-decor",
         "holidays",
-        "mothers-day"
+        "mothers-day",
+        "weddings-anniversaries"
       ],
       "occasions": [
         "valentines-day",
-        "mothers-day"
+        "mothers-day",
+        "anniversary",
+        "wedding"
       ],
-      "recipients": [],
+      "recipients": [
+        "mom"
+      ],
       "seasons": [
         "year-round"
       ],
@@ -2594,22 +2652,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/101570/6597115616/il_fullxfull.6597115616_25yd.jpg"
         }
       ],
-      "longDescription": "Give roses with a message that can stay on display. This wooden bouquet and vase pairs roses with hearts that can carry personalized wording, making it a thoughtful Valentine’s Day or anniversary gift. Confirm the wording choices currently available.",
       "seoDescription": "Wooden rose bouquet and vase with personalized heart accents, shown from multiple angles.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter your preferred message or name.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Personalized message",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1850475366",
       "etsyListingId": "1850475366",
       "etsyTitle": "Personalized Wooden Flower Bouquet: Laser-Cut Floral Home Decor",
       "displayTitle": "Personalized Wooden Flower Bouquet",
-      "shortDescription": "Brighten someone's day with flowers they can enjoy year-round. This personalized wooden bouquet makes a cheerful gift for Mom, a birthday, or just because.",
+      "shortDescription": "A wooden flower bouquet with a personalized message. A lasting gift for Mother’s Day or a birthday.",
       "priceDisplay": "$20.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1850475366/personalized-wooden-flower-bouquet-laser",
       "primaryImage": "assets/images/products/1850475366-personalized-wooden-flower-bouquet.webp",
       "imageFallback": "assets/images/products/1850475366-personalized-wooden-flower-bouquet.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/92a928/7170807472/il_fullxfull.7170807472_85ah.jpg",
@@ -2689,13 +2756,17 @@
         "personalized-gifts",
         "custom-projects",
         "home-decor",
-        "mothers-day"
+        "mothers-day",
+        "holidays"
       ],
       "occasions": [
         "housewarming",
-        "mothers-day"
+        "mothers-day",
+        "birthday"
       ],
-      "recipients": [],
+      "recipients": [
+        "mom"
+      ],
       "seasons": [
         "year-round"
       ],
@@ -2803,22 +2874,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/706f0e/6597176740/il_fullxfull.6597176740_jeqy.jpg"
         }
       ],
-      "longDescription": "Brighten someone’s day with flowers made to stay on display beyond the occasion. This personalized wooden bouquet is a cheerful birthday, Mother’s Day, or just-because gift. Ask us about the design and personalization choices currently offered.",
       "seoDescription": "Give flowers that can stay on display beyond the occasion. This handcrafted wooden flower bouquet in a decorative vase is a thoughtful, personalized keepsake.",
       "directPricing": {
         "mode": "fixed",
         "amount": 20
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter your wording for the bouquet.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Personalized message",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1885903579",
       "etsyListingId": "1885903579",
       "etsyTitle": "Personalized Mom Sunflower Sign – Handmade Wooden Mother&#39;s Day Gift",
       "displayTitle": "Personalized Mom Sunflower Sign",
-      "shortDescription": "Tell Mom she's your sunshine! This personalized sunflower sign turns a loving message into a keepsake for Mother's Day, birthdays, and everyday smiles.",
+      "shortDescription": "Sunflower sign personalized for Mom, with yellow petals and a custom center.",
       "priceDisplay": "$24.74",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1885903579/personalized-mom-sunflower-sign-handmade",
       "primaryImage": "assets/images/products/1885903579-personalized-mom-sunflower-sign.webp",
       "imageFallback": "assets/images/products/1885903579-personalized-mom-sunflower-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/cac715/7482160550/il_fullxfull.7482160550_p5ab.jpg",
@@ -2910,10 +2990,12 @@
         "custom-projects",
         "mothers-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "mothers-day"
+        "mothers-day",
+        "birthday"
       ],
       "recipients": [
         "mom"
@@ -3036,7 +3118,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/a85cc6/6756782579/il_fullxfull.6756782579_tnlv.jpg"
         }
       ],
-      "longDescription": "Tell Mom she is your sunshine in a way she can put on display. This personalized sunflower sign turns a familiar sentiment into a Mother’s Day keepsake with wording chosen for her.",
       "seoDescription": "Personalized Mom sunflower sign with layered yellow petals and center lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -3045,17 +3126,27 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "personalizationGuidance": "Enter the name or wording for the sunflower center.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Name or wording for center",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1870692117",
       "etsyListingId": "1870692117",
       "etsyTitle": "Personalized Wooden Valentine&#39;s Gift Card Holder: Engraved Keepsake",
       "displayTitle": "Personalized Valentine Gift Card Holder",
-      "shortDescription": "Make a gift card feel like a real keepsake. This personalized wooden holder adds a thoughtful engraved message to your Valentine's Day surprise.",
+      "shortDescription": "Wooden Valentine gift-card holder personalized with an engraved message.",
       "priceDisplay": "$14.95",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1870692117/personalized-wooden-valentines-gift-card",
       "primaryImage": "assets/images/products/1870692117-personalized-valentine-gift-card-holder.webp",
       "imageFallback": "assets/images/products/1870692117-personalized-valentine-gift-card-holder.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/794d49/7170549922/il_fullxfull.7170549922_r54v.jpg",
@@ -3135,7 +3226,8 @@
         "personalized-gifts",
         "custom-projects",
         "valentines-day",
-        "holidays"
+        "holidays",
+        "engraved-gifts"
       ],
       "occasions": [
         "valentines-day"
@@ -3248,22 +3340,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/2cbe72/6626561338/il_fullxfull.6626561338_67g3.jpg"
         }
       ],
-      "longDescription": "Make a gift card feel more personal this Valentine’s Day. This wooden holder gives your card a place beside an engraved message, so the presentation becomes part of the gift. Ask us about current wording choices.",
       "seoDescription": "Personalized wooden Valentine gift card holder with engraved message and card slot.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the message to engrave.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Engraved message",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1849696848",
       "etsyListingId": "1849696848",
       "etsyTitle": "Custom Laser-Cut Wooden Vase with Roses - Love Conquers All or Personalized Text",
       "displayTitle": "Custom Rose Vase",
-      "shortDescription": "Roses that never wilt and words that mean something. This handcrafted wooden vase display makes a personal gift for anniversaries, Valentine's Day, or just because.",
+      "shortDescription": "Wooden rose vase display with red flowers and space for a personal message.",
       "priceDisplay": "$10.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1849696848/custom-laser-cut-wooden-vase-with-roses",
       "primaryImage": "assets/images/products/1849696848-custom-rose-vase.webp",
       "imageFallback": "assets/images/products/1849696848-custom-rose-vase.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/4d93ed/7170832144/il_fullxfull.7170832144_sl78.jpg",
@@ -3285,13 +3386,18 @@
         "valentines-day",
         "home-decor",
         "holidays",
-        "mothers-day"
+        "mothers-day",
+        "weddings-anniversaries"
       ],
       "occasions": [
         "valentines-day",
-        "mothers-day"
+        "mothers-day",
+        "anniversary",
+        "wedding"
       ],
-      "recipients": [],
+      "recipients": [
+        "mom"
+      ],
       "seasons": [
         "year-round"
       ],
@@ -3339,24 +3445,33 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/55b766/6593430810/il_fullxfull.6593430810_gmys.jpg"
         }
       ],
-      "variantOverview": "'Love Conquers All' or personalized text; confirm current choices with us.",
-      "longDescription": "Give someone special roses that will never wilt! This handcrafted wooden rose vase is a beautiful way to celebrate love, whether it’s Valentine’s Day, an anniversary, or simply a reminder of how much someone means to you. Add a personal message to make it a keepsake they’ll treasure for years to come.",
+      "variantOverview": "'Love Conquers All' or personalized text; include your preferred wording with your request.",
       "seoDescription": "Custom wooden rose vase with layered red flowers and message lettering.",
       "seoTitle": "Custom Wooden Rose Vase with Message",
       "directPricing": {
         "mode": "fixed",
         "amount": 10
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Choose the standard wording or enter your own message.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Wording (standard or custom)",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1884780928",
       "etsyListingId": "1884780928",
       "etsyTitle": "Custom Sunshine Wooden Sign: Personalized Grandma, Mom, Aunt Gift",
       "displayTitle": "Personalized Sunshine Sign",
-      "shortDescription": "For the mom, grandma, or aunt who lights up your life. This personalized sunshine sign makes a heartfelt gift she'll love displaying.",
+      "shortDescription": "Smiling sunshine sign personalized for Mom, Grandma, Aunt, or someone special.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1884780928/custom-sunshine-wooden-sign-personalized",
       "primaryImage": "assets/images/products/1884780928-personalized-sunshine-sign.webp",
       "imageFallback": "assets/images/products/1884780928-personalized-sunshine-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/742e5c/7215889305/il_fullxfull.7215889305_2eyy.jpg",
@@ -3408,10 +3523,12 @@
         "custom-projects",
         "mothers-day",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "mothers-day"
+        "mothers-day",
+        "birthday"
       ],
       "recipients": [
         "mom",
@@ -3495,7 +3612,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/f5b5c6/6818803895/il_fullxfull.6818803895_3il7.jpg"
         }
       ],
-      "longDescription": "For the grandma, mom, or aunt who brightens your days, a personalized sunshine sign says it with a smile. Give it for Mother’s Day, a birthday, or simply to remind her how much she means to you.",
       "seoDescription": "Personalized sunshine sign with smiling sun and family message lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -3504,17 +3620,27 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "personalizationGuidance": "Enter the name and wording you would like.",
+      "orderFields": [
+        {
+          "name": "message",
+          "label": "Name and wording",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1788982364",
       "etsyListingId": "1788982364",
       "etsyTitle": "Personalized Acacia Cutting Board, Custom Engraved Family Name Gift",
       "displayTitle": "Personalized Acacia Cutting Board",
-      "shortDescription": "Turn a useful kitchen favorite into a family keepsake. This personalized acacia cutting board makes a thoughtful wedding, anniversary, or housewarming gift.",
+      "shortDescription": "Acacia cutting board engraved with your family name and optional year. A practical wedding, anniversary or housewarming gift.",
       "priceDisplay": "$59.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1788982364/personalized-acacia-cutting-board-custom",
       "primaryImage": "assets/images/products/1788982364-personalized-acacia-cutting-board.webp",
       "imageFallback": "assets/images/products/1788982364-personalized-acacia-cutting-board.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3e8d26/7482114010/il_fullxfull.7482114010_knyo.jpg",
@@ -3546,12 +3672,14 @@
         "family-gifts",
         "personalized-gifts",
         "custom-projects",
-        "weddings-anniversaries"
+        "weddings-anniversaries",
+        "engraved-gifts"
       ],
       "occasions": [
         "housewarming",
         "wedding",
-        "anniversary"
+        "anniversary",
+        "birthday"
       ],
       "recipients": [
         "couple",
@@ -3620,22 +3748,35 @@
       "materials": [
         "Acacia wood"
       ],
-      "personalizationGuidance": "Custom engraved family name; ask us about current choices.",
-      "longDescription": "A family name can turn a useful kitchen piece into a gift with a story. This custom-engraved acacia cutting board is well suited to weddings, housewarmings, and anniversaries. Confirm the name and date choices currently available.",
+      "personalizationGuidance": "Enter the family name and optional year.",
       "directPricing": {
         "mode": "fixed",
         "amount": 60
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "orderFields": [
+        {
+          "name": "family_name",
+          "label": "Family name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "year",
+          "label": "Year (optional)",
+          "type": "text",
+          "required": false
+        }
+      ]
     },
     {
       "id": "etsy-1883936482",
       "etsyListingId": "1883936482",
       "etsyTitle": "Custom Engraved Cherry Wood Scripture Plaque - Religious Gift",
       "displayTitle": "Cherry Wood Scripture Plaque",
-      "shortDescription": "Keep meaningful words close with a custom-engraved cherry wood scripture plaque. A thoughtful gift for someone whose faith is part of their everyday life.",
+      "shortDescription": "Cherry wood plaque engraved with a scripture passage of your choice. Psalm 91 is the example pictured.",
       "priceDisplay": "$74.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1883936482/custom-engraved-cherry-wood-scripture",
       "primaryImage": "assets/images/products/1883936482-cherry-wood-scripture-plaque.webp",
       "imageFallback": "assets/images/products/1883936482-cherry-wood-scripture-plaque.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/f78750/6766570494/il_fullxfull.6766570494_tka2.jpg",
@@ -3695,7 +3836,9 @@
         "personalized-gifts",
         "religious-inspirational",
         "custom-projects",
-        "home-decor"
+        "home-decor",
+        "engraved-gifts",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [
@@ -3791,23 +3934,31 @@
       "materials": [
         "Cherry wood"
       ],
-      "longDescription": "Choose a scripture or Bible passage that speaks to the person receiving this cherry wood plaque. You can supply the passage you would like engraved; Psalm 91 is simply the example shown. Confirm text length and layout details before ordering.",
       "seoDescription": "Cherry wood scripture plaque with engraved Psalm 91 example and decorative border.",
       "directPricing": {
         "mode": "starting",
         "amount": 75,
         "note": "Final pricing is confirmed after reviewing the passage length and layout."
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "personalizationGuidance": "Enter the scripture passage or reference.",
+      "orderFields": [
+        {
+          "name": "scripture",
+          "label": "Scripture passage / reference",
+          "type": "textarea",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-4419416776",
       "etsyListingId": "4419416776",
       "etsyTitle": "Personalized Baby&#39;s First Christmas Ornament, Baby Feet Keepsake",
       "displayTitle": "Baby's First Christmas Ornament",
-      "shortDescription": "A tiny keepsake for a very big first Christmas! Personalize this baby-footprint ornament with a name and year to remember the season.",
+      "shortDescription": "Wooden baby-footprint ornament personalized with a name and year for Baby’s First Christmas.",
       "priceDisplay": "$17.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4419416776/personalized-babys-first-christmas",
       "primaryImage": "assets/images/products/4419416776-babys-first-christmas-ornament.webp",
       "imageFallback": "assets/images/products/4419416776-babys-first-christmas-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/d3c7aa/7530230161/il_fullxfull.7530230161_mn8p.jpg",
@@ -3967,22 +4118,37 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/4a110d/7530210129/il_fullxfull.7530210129_g5xu.jpg"
         }
       ],
-      "longDescription": "Mark a baby’s first Christmas with a keepsake for the family tree. This ornament can carry a name and year, giving parents or grandparents a small reminder of a very big holiday.",
       "seoDescription": "Personalized Baby’s First Christmas ornament with baby feet, name, and year.",
       "directPricing": {
         "mode": "fixed",
         "amount": 18
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the baby’s name and year.",
+      "orderFields": [
+        {
+          "name": "baby_name",
+          "label": "Baby’s name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "year",
+          "label": "Year",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-4419409067",
       "etsyListingId": "4419409067",
       "etsyTitle": "Personalized Baby&#39;s First Christmas Plaque - Birth Stats Ornament with Stand",
       "displayTitle": "Baby Birth Stats Christmas Plaque",
-      "shortDescription": "Remember all the little details of baby's first Christmas. This personalized birth-stats plaque stands proudly among the family's holiday keepsakes.",
+      "shortDescription": "Standing Christmas keepsake plaque personalized with your baby’s name and birth details.",
       "priceDisplay": "$24.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4419409067/personalized-babys-first-christmas",
       "primaryImage": "assets/images/products/4419409067-baby-birth-stats-christmas-plaque.webp",
       "imageFallback": "assets/images/products/4419409067-baby-birth-stats-christmas-plaque.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/56d775/7482262240/il_fullxfull.7482262240_fipw.jpg",
@@ -4060,7 +4226,6 @@
       ],
       "categories": [
         "christmas-winter",
-        "ornaments",
         "personalized-gifts",
         "family-gifts",
         "custom-projects",
@@ -4185,22 +4350,36 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/6cbbb2/7530153567/il_fullxfull.7530153567_gthm.jpg"
         }
       ],
-      "longDescription": "A first Christmas deserves its own place among the family keepsakes. This standing plaque brings a baby’s name and birth details together in a display that can come out again each holiday season. Confirm which details can be personalized before ordering.",
       "seoDescription": "Baby birth stats Christmas plaque with name and birth details, displayed on a stand.",
       "directPricing": {
         "mode": "fixed",
         "amount": 25
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "personalizationGuidance": "Enter the baby’s name and birth details.",
+      "orderFields": [
+        {
+          "name": "baby_name",
+          "label": "Baby’s name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "birth_details",
+          "label": "Birth date, time, weight and length",
+          "type": "textarea",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-4416978452",
       "etsyListingId": "4416978452",
       "etsyTitle": "Merry Christmas Red Truck • Layered Wood Holiday Wall Decor • Rustic Round Sign",
       "displayTitle": "Christmas Red Truck Sign",
-      "shortDescription": "Bring old-fashioned Christmas charm home with a red pickup hauling the tree. This handcrafted sign adds a nostalgic touch to holiday decorating.",
+      "shortDescription": "Merry Christmas sign featuring a red pickup truck carrying Christmas trees.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4416978452/merry-christmas-red-truck-layered-wood",
       "primaryImage": "assets/images/products/4416978452-christmas-red-truck-sign.webp",
       "imageFallback": "assets/images/products/4416978452-christmas-red-truck-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/a795d6/7468537976/il_fullxfull.7468537976_p19n.jpg",
@@ -4239,11 +4418,11 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "christmas",
-        "housewarming"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
@@ -4311,7 +4490,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e03e0d/7289905740/il_fullxfull.7289905740_hg7i.jpg"
         }
       ],
-      "longDescription": "Bring a little old-fashioned Christmas charm into your home! Featuring a classic red pickup truck hauling home the Christmas tree, this handcrafted wooden sign captures the warmth and nostalgia of the holiday season. It’s a festive addition to your Christmas decorations and a wonderful way to welcome the most wonderful time of the year.",
       "seoDescription": "Round Merry Christmas sign with a red tree truck, snowflakes, and layered lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -4320,17 +4498,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4416978641",
       "etsyListingId": "4416978641",
       "etsyTitle": "Merry Christmas Sign • Layered Wood Santa, Tree, and Snowflakes",
       "displayTitle": "Santa & Tree Christmas Sign",
-      "shortDescription": "Bring a little Christmas magic into your home! Santa and his decorated tree make this handcrafted sign a cheerful addition to the holiday season.",
+      "shortDescription": "Round wooden Christmas sign with Santa, a decorated tree and snowflakes.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4416978641/merry-christmas-sign-layered-wood-santa",
       "primaryImage": "assets/images/products/4416978641-santa-tree-christmas-sign.webp",
       "imageFallback": "assets/images/products/4416978641-santa-tree-christmas-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/611347/7518726429/il_fullxfull.7518726429_oplg.jpg",
@@ -4389,7 +4568,8 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "christmas"
@@ -4480,7 +4660,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e03e0d/7289905740/il_fullxfull.7289905740_hg7i.jpg"
         }
       ],
-      "longDescription": "Bring the magic of Christmas into your home! This handcrafted Santa & Tree Christmas Sign captures the joy and excitement of the holiday season. It’s perfect for adding a festive touch to your Christmas decorations, welcoming family and friends, or giving as a thoughtful gift to someone who loves Christmas.",
       "seoDescription": "Round Santa and Christmas tree sign with snowflakes and Merry Christmas lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -4489,17 +4668,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-4416967967",
       "etsyListingId": "4416967967",
       "etsyTitle": "Santa Stop Here Sign, Layered Wooden Christmas Door Hanger",
       "displayTitle": "Santa Stop Here Sign",
-      "shortDescription": "Santa, don't miss this house! This playful Christmas sign adds extra excitement for little ones counting down to the big night.",
+      "shortDescription": "Red Santa Stop Here sign with Santa’s belt design.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4416967967/santa-stop-here-sign-layered-wooden",
       "primaryImage": "assets/images/products/4416967967-santa-stop-here-sign.webp",
       "imageFallback": "assets/images/products/4416967967-santa-stop-here-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3cee70/7516326663/il_fullxfull.7516326663_maxe.jpg",
@@ -4538,7 +4719,8 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "christmas"
@@ -4609,7 +4791,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/6c9b69/7468397866/il_fullxfull.7468397866_g7df.jpg"
         }
       ],
-      "longDescription": "Make Santa feel expected. The “Santa Stop Here” sign is a playful addition to Christmas decorating, especially for a home with little ones watching for his arrival.",
       "seoDescription": "Santa Stop Here Christmas sign with Santa-suit belt and red layered design.",
       "directPricing": {
         "mode": "fixed",
@@ -4618,17 +4799,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4416948895",
       "etsyListingId": "4416948895",
       "etsyTitle": "Layered Wood Christmas Sign • Winter Cabin, Santa Sleigh Wall Decor",
       "displayTitle": "Winter Cabin Christmas Sign",
-      "shortDescription": "Dreaming of a cozy Christmas getaway? This winter cabin sign brings peaceful snowy charm to your holiday decorating.",
+      "shortDescription": "Wooden Christmas sign showing a winter cabin, trees and sleigh.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4416948895/layered-wood-christmas-sign-winter-cabin",
       "primaryImage": "assets/images/products/4416948895-winter-cabin-christmas-sign.webp",
       "imageFallback": "assets/images/products/4416948895-winter-cabin-christmas-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/4db9da/7516274205/il_fullxfull.7516274205_jpsr.jpg",
@@ -4667,11 +4849,11 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "christmas",
-        "housewarming"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
@@ -4739,7 +4921,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e03e0d/7289905740/il_fullxfull.7289905740_hg7i.jpg"
         }
       ],
-      "longDescription": "For anyone who loves a quiet winter scene, this cabin sign brings that feeling into Christmas decorating. It makes a welcoming addition to a cozy room or a gift for someone who looks forward to the season all year.",
       "seoDescription": "Winter cabin Christmas sign with sleigh silhouette, evergreens, and layered lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -4748,17 +4929,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-4416934607",
       "etsyListingId": "4416934607",
       "etsyTitle": "JOY Christmas Wreath Sign - Layered Wooden Holiday Wall Decor",
       "displayTitle": "JOY Christmas Wreath Sign",
-      "shortDescription": "Spread a little Christmas joy! With festive greenery and a bright red bow, this handcrafted wreath sign welcomes the season in style.",
+      "shortDescription": "Wooden JOY wreath sign with greenery and a red bow.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4416934607/joy-christmas-wreath-sign-layered-wooden",
       "primaryImage": "assets/images/products/4416934607-joy-christmas-wreath-sign.webp",
       "imageFallback": "assets/images/products/4416934607-joy-christmas-wreath-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/08457b/7516201069/il_fullxfull.7516201069_7p65.jpg",
@@ -4807,11 +4990,11 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "christmas",
-        "housewarming"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
@@ -4889,7 +5072,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e03e0d/7289905740/il_fullxfull.7289905740_hg7i.jpg"
         }
       ],
-      "longDescription": "Spread a little Christmas joy! This handcrafted wooden wreath sign brings together classic holiday greenery, a festive red bow, and a cheerful message that captures the spirit of the season. It’s a beautiful way to welcome family and friends, brighten your Christmas decorations, or give someone a little extra joy this holiday season.",
       "seoDescription": "Round JOY Christmas wreath sign with green leaves, berries, and red bow.",
       "directPricing": {
         "mode": "fixed",
@@ -4898,17 +5080,19 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood"
     },
     {
       "id": "etsy-4387533985",
       "etsyListingId": "4387533985",
       "etsyTitle": "Christmas Gingerbread House Welcome Sign – Layered Wooden Holiday Wall Décor",
       "displayTitle": "Gingerbread House Welcome Sign",
-      "shortDescription": "All the charm of a gingerbread house, none of the baking! This playful welcome sign makes holiday guests feel right at home.",
+      "shortDescription": "Gingerbread house welcome sign with candy cane details.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4387533985/christmas-gingerbread-house-welcome-sign",
       "primaryImage": "assets/images/products/4387533985-gingerbread-house-welcome-sign.webp",
       "imageFallback": "assets/images/products/4387533985-gingerbread-house-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/8f63c6/7289985556/il_fullxfull.7289985556_2rnu.jpg",
@@ -4957,11 +5141,11 @@
       "categories": [
         "christmas-winter",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "christmas",
-        "housewarming"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
@@ -5039,7 +5223,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/e03e0d/7289905740/il_fullxfull.7289905740_hg7i.jpg"
         }
       ],
-      "longDescription": "Welcome guests with all the charm of a gingerbread house, minus the baking. This Christmas sign brings a playful holiday greeting to a family room or entryway.",
       "seoDescription": "Gingerbread house welcome sign with candy canes and layered holiday lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -5048,17 +5231,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4388098488",
       "etsyListingId": "4388098488",
       "etsyTitle": "Gingerbread Mug “Merry Christmas” Ornament - Handcrafted 3D Wooden Holiday Décor",
       "displayTitle": "Gingerbread Mug Ornament",
-      "shortDescription": "A little gingerbread cheer for the Christmas tree! This handcrafted mug ornament makes a sweet stocking stuffer or addition to a holiday collection.",
+      "shortDescription": "Wooden Merry Christmas mug ornament featuring a gingerbread figure.",
       "priceDisplay": "$14.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4388098488/gingerbread-mug-merry-christmas-ornament",
       "primaryImage": "assets/images/products/4388098488-gingerbread-mug-ornament.webp",
       "imageFallback": "assets/images/products/4388098488-gingerbread-mug-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/0069e6/7341297739/il_fullxfull.7341297739_5cru.jpg",
@@ -5207,22 +5391,22 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/5c31d7/7293350694/il_fullxfull.7293350694_c508.jpg"
         }
       ],
-      "longDescription": "Give the tree a little gingerbread cheer. This wooden mug ornament makes a sweet addition to a family’s Christmas collection or a small gift for someone who loves holiday treats.",
       "seoDescription": "Gingerbread mug Christmas ornament with red cup, festive lettering, and hanging ribbon.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-4411996661",
       "etsyListingId": "4411996661",
       "etsyTitle": "Wood Cross Ornament with Scripture | Christian Christmas Ornament | Religious Faith Decor",
       "displayTitle": "Scripture Cross Ornament",
-      "shortDescription": "Keep faith at the heart of Christmas with a handcrafted wooden cross ornament. A meaningful gift or a special addition to your family tree.",
+      "shortDescription": "Handcrafted wooden scripture ornament featuring a cross design. Available individually or in discounted bundles.",
       "priceDisplay": "$14.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4411996661/wood-cross-ornament-with-scripture",
       "primaryImage": "assets/images/products/4411996661-scripture-cross-ornament.webp",
       "imageFallback": "assets/images/products/4411996661-scripture-cross-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/801ed4/7439782670/il_fullxfull.7439782670_qi5m.jpg",
@@ -5437,7 +5621,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/73dba4/7487703673/il_fullxfull.7487703673_fw9q.jpg"
         }
       ],
-      "longDescription": "Celebrate the true meaning of Christmas with these handcrafted wooden cross ornaments. Featuring scripture and faith-inspired messages, they bring a meaningful reminder of the season to your Christmas tree. They make a thoughtful gift for family, friends, or anyone who wants to keep faith at the heart of their holiday celebrations.",
       "seoDescription": "Celebrate the true meaning of Christmas with handcrafted wooden cross ornaments featuring scripture and faith-inspired messages. Meaningful holiday gifts and keepsakes.",
       "directPricing": {
         "mode": "fixed",
@@ -5453,17 +5636,18 @@
             "amount": 69
           }
         ]
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1803229743",
       "etsyListingId": "1803229743",
       "etsyTitle": "Personalized Wooden Christmas Ornament: Laser Cut Snowflake Gift",
       "displayTitle": "Personalized Snowflake Ornament",
-      "shortDescription": "Make the tree a little more personal! This wooden snowflake features a name of your choice for a keepsake to enjoy every Christmas.",
+      "shortDescription": "Wooden snowflake ornament personalized with a name of your choice.",
       "priceDisplay": "$15.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1803229743/personalized-wooden-christmas-ornament",
       "primaryImage": "assets/images/products/1803229743-personalized-snowflake-ornament.webp",
       "imageFallback": "assets/images/products/1803229743-personalized-snowflake-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/31a5fd/7215904243/il_fullxfull.7215904243_a9dv.jpg",
@@ -5556,22 +5740,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/3f4778/6315694104/il_fullxfull.6315694104_705c.jpg"
         }
       ],
-      "longDescription": "Make their Christmas tree a little more special with a personalized wooden snowflake ornament! Featuring the name of someone you love, this handcrafted keepsake adds a personal touch to your holiday decorations. It’s perfect for children, grandchildren, family members, or friends—a thoughtful gift they’ll look forward to hanging on the tree year after year.",
       "seoDescription": "Personalized wooden snowflake Christmas ornament with name and hanging ribbon.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the name to cut into the snowflake.",
+      "orderFields": [
+        {
+          "name": "personalized_name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1812525171",
       "etsyListingId": "1812525171",
       "etsyTitle": "Hand-Painted Wooden Santa Ornament - customizable",
       "displayTitle": "Hand-Painted Santa Ornament",
-      "shortDescription": "Make Santa part of your family's Christmas traditions! Add a name and year to this hand-painted wooden ornament for a keepsake worth bringing out annually.",
+      "shortDescription": "Hand-painted wooden Santa ornament personalized with a name and year.",
       "priceDisplay": "$18.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1812525171/hand-painted-wooden-santa-ornament",
       "primaryImage": "assets/images/products/1812525171-hand-painted-santa-ornament.webp",
       "imageFallback": "assets/images/products/1812525171-hand-painted-santa-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/61bd11/7170428212/il_fullxfull.7170428212_l8ch.jpg",
@@ -5665,22 +5858,37 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/09b36a/6419056349/il_fullxfull.6419056349_tvam.jpg"
         }
       ],
-      "longDescription": "Make Santa part of your family’s Christmas traditions! This hand-painted wooden Santa ornament adds a personal touch to your holiday tree with a name and year to remember. Whether you’re celebrating a child’s first Christmas, adding to your family’s ornament collection, or giving someone a special holiday gift, it’s a keepsake you’ll enjoy bringing out year after year.",
       "seoDescription": "Personalized hand-painted wooden Santa ornament featuring a name and year of your choice. A festive Christmas tree keepsake and thoughtful holiday gift for family and friends.",
       "directPricing": {
         "mode": "fixed",
         "amount": 18
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the name and year.",
+      "orderFields": [
+        {
+          "name": "personalized_name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "year",
+          "label": "Year",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1789669600",
       "etsyListingId": "1789669600",
       "etsyTitle": "Year ornament, multi-layered wood and painted.",
       "displayTitle": "Multi-Layer Year Ornament",
-      "shortDescription": "Some years deserve their own ornament. Remember a special milestone with this handcrafted winter-cabin keepsake featuring the year that matters to you.",
+      "shortDescription": "Multi-layer wooden ornament featuring a winter cabin, evergreens and a commemorative year.",
       "priceDisplay": "$15.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1789669600/year-ornament-multi-layered-wood-and",
       "primaryImage": "assets/images/products/1789669600-multi-layer-year-ornament.webp",
       "imageFallback": "assets/images/products/1789669600-multi-layer-year-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/62455f/7218677245/il_fullxfull.7218677245_3mb5.jpg",
@@ -5698,14 +5906,16 @@
       ],
       "categories": [
         "ornaments",
-        "holidays"
+        "holidays",
+        "christmas-winter"
       ],
       "occasions": [
         "christmas"
       ],
       "recipients": [],
       "seasons": [
-        "year-round"
+        "year-round",
+        "winter"
       ],
       "tags": [
         "multi",
@@ -5748,23 +5958,23 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/fb4ab1/6366959205/il_fullxfull.6366959205_i0kd.jpg"
         }
       ],
-      "longDescription": "Some years deserve to be remembered! Celebrate a special year with this handcrafted wooden Christmas ornament featuring a charming winter cabin scene. Whether it marks a memorable Christmas, a family milestone, or another special occasion, it’s a keepsake that brings back treasured memories each time you decorate the tree.",
       "seoDescription": "Multi-layer wooden year ornament with winter cabin, trees, and raised year lettering.",
       "seoTitle": "Layered Wooden Year Ornament with Winter Cabin",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1822156267",
       "etsyListingId": "1822156267",
       "etsyTitle": "Trump - Daddy’s Home 2024 Engraved Wooden Ornament",
       "displayTitle": "Trump “Daddy's Home” Ornament",
-      "shortDescription": "A cheeky keepsake for someone who enjoys political memorabilia. This engraved Daddy's Home ornament brings a conversation starter to the Christmas tree.",
+      "shortDescription": "Engraved Daddy’s Home political Christmas ornament.",
       "priceDisplay": "$20.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1822156267/trump-daddys-home-2024-engraved-wooden",
       "primaryImage": "assets/images/products/1822156267-trump-daddys-home-ornament.webp",
       "imageFallback": "assets/images/products/1822156267-trump-daddys-home-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/f8ee66/7173686054/il_fullxfull.7173686054_gwye.jpg",
@@ -5802,14 +6012,13 @@
       ],
       "categories": [
         "ornaments",
-        "patriotic-americana",
-        "custom-projects",
         "christmas-winter",
-        "holidays"
+        "holidays",
+        "political-memorabilia",
+        "engraved-gifts"
       ],
       "occasions": [
-        "christmas",
-        "patriotic-holidays"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
@@ -5824,7 +6033,8 @@
         "patriotic-americana",
         "custom-projects",
         "christmas-winter",
-        "holidays"
+        "holidays",
+        "political-memorabilia"
       ],
       "personalized": null,
       "customAvailable": null,
@@ -5880,22 +6090,21 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0240de/6459266687/il_fullxfull.6459266687_6x0p.jpg"
         }
       ],
-      "longDescription": "For someone who enjoys political keepsakes with a sense of humor, this “Daddy’s Home” ornament makes a conversation piece on the tree. Ask us about the exact year and design currently offered.",
       "seoDescription": "Engraved Daddy’s Home ornament with house illustration and year detail.",
       "directPricing": {
         "mode": "fixed",
         "amount": 20
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order."
     },
     {
       "id": "etsy-1822162411",
       "etsyListingId": "1822162411",
       "etsyTitle": "Trump 2024 Engraved Wooden Ornament",
       "displayTitle": "Trump 2024 Ornament",
-      "shortDescription": "Mark the 2024 election season with an engraved wooden ornament. A collectible Christmas keepsake for someone who follows political history.",
+      "shortDescription": "Engraved wooden ornament commemorating the 2024 Trump campaign.",
       "priceDisplay": "$20.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1822162411/trump-2024-engraved-wooden-ornament",
       "primaryImage": "assets/images/products/1822162411-trump-2024-ornament.webp",
       "imageFallback": "assets/images/products/1822162411-trump-2024-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/e36d57/7221676841/il_fullxfull.7221676841_8aa2.jpg",
@@ -5933,16 +6142,18 @@
       ],
       "categories": [
         "ornaments",
-        "patriotic-americana",
-        "custom-projects"
+        "christmas-winter",
+        "holidays",
+        "political-memorabilia",
+        "engraved-gifts"
       ],
       "occasions": [
-        "christmas",
-        "patriotic-holidays"
+        "christmas"
       ],
       "recipients": [],
       "seasons": [
-        "year-round"
+        "year-round",
+        "winter"
       ],
       "tags": [
         "trump",
@@ -5950,7 +6161,8 @@
         "ornament",
         "ornaments",
         "patriotic-americana",
-        "custom-projects"
+        "custom-projects",
+        "political-memorabilia"
       ],
       "personalized": null,
       "customAvailable": null,
@@ -6006,22 +6218,22 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/8a2a38/6459298803/il_fullxfull.6459298803_o4iv.jpg"
         }
       ],
-      "longDescription": "For a Trump supporter who collects election memorabilia, this engraved wooden ornament offers a way to mark the 2024 campaign at Christmas. It makes a distinctive gift for someone whose holiday collection reflects that moment.",
       "seoDescription": "Trump 2024 wooden ornament with raised lettering, stars, and red stripes.",
       "directPricing": {
         "mode": "fixed",
         "amount": 20
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1807980228",
       "etsyListingId": "1807980228",
       "etsyTitle": "Handcrafted Laser-Cut Wooden Decorative Box",
       "displayTitle": "Laser-Cut Wooden Decorative Box",
-      "shortDescription": "Rustic charm meets practical storage! This handcrafted, laser-cut wooden box features decorative candles, a deer, and snowflake details. Perfect for keeping pens, pencils, small accessories, or keepsakes organized while adding a touch of handmade character to your desk.",
+      "shortDescription": "Laser-cut wooden pen holder with candle, deer and snowflake cutouts; useful for pens, pencils and small items.",
       "priceDisplay": "$20.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1807980228/handcrafted-laser-cut-wooden-decorative",
       "primaryImage": "assets/images/products/1807980228-laser-cut-wooden-decorative-box.png",
       "imageFallback": "assets/images/products/1807980228-laser-cut-wooden-decorative-box.png",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/342c66/7218120209/il_fullxfull.7218120209_e9zk.jpg",
@@ -6078,7 +6290,8 @@
         }
       ],
       "categories": [
-        "home-decor"
+        "home-decor",
+        "business-office"
       ],
       "occasions": [],
       "recipients": [],
@@ -6168,21 +6381,21 @@
         }
       ],
       "seoDescription": "Laser-cut wooden decorative box with candle, deer, and snowflake cutouts. An open-top organizer for pens, pencils, and small accessories.",
-      "longDescription": "Rustic charm meets practical storage! This handcrafted, laser-cut wooden box features decorative candles, a deer, and snowflake details. Perfect for keeping pens, pencils, small accessories, or keepsakes organized while adding a touch of handmade character to your desk.",
       "directPricing": {
         "mode": "fixed",
         "amount": 20
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1788571932",
       "etsyListingId": "1788571932",
       "etsyTitle": "Personalized Memorial Angel Wings Ornament • In Loving Memory Christmas Ornament • Engraved Remembrance Keepsake Gift",
       "displayTitle": "Personalized Memorial Angel Wings Ornament",
-      "shortDescription": "Keep a loved one's memory close at Christmas. Personalize this angel-wings ornament with their name and dates for a meaningful family keepsake.",
+      "shortDescription": "Angel-wings memorial ornament personalized with a loved one’s name and dates.",
       "priceDisplay": "$25.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1788571932/personalized-memorial-angel-wings",
       "primaryImage": "assets/images/products/1788571932-personalized-memorial-angel-wings-ornament.webp",
       "imageFallback": "assets/images/products/1788571932-personalized-memorial-angel-wings-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/a899e5/7482062146/il_fullxfull.7482062146_7wmu.jpg",
@@ -6344,7 +6557,8 @@
         "personalized-gifts",
         "memorial-keepsakes",
         "custom-projects",
-        "holidays"
+        "holidays",
+        "engraved-gifts"
       ],
       "occasions": [
         "christmas",
@@ -6540,22 +6754,36 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/b84426/6313279962/il_fullxfull.6313279962_op1d.jpg"
         }
       ],
-      "longDescription": "Some people may no longer be with us, but they’ll always have a special place in our hearts. This handcrafted angel wings memorial ornament is a beautiful way to honor someone you love during the holiday season. Personalized with their name and birth and passing dates, it creates a lasting tribute you can hang on your Christmas tree year after year, keeping their memory close during a time when they’re especially missed.",
       "seoDescription": "Personalized heart and angel-wings memorial ornament with In Loving Memory wording.",
       "directPricing": {
         "mode": "fixed",
         "amount": 25
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "personalizationGuidance": "Enter your loved one’s name and dates.",
+      "orderFields": [
+        {
+          "name": "memorial_name",
+          "label": "Loved one’s name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "dates",
+          "label": "Birth and passing dates",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1802696847",
       "etsyListingId": "1802696847",
       "etsyTitle": "Personalized Wooden Reindeer Ornament – Hand-Painted Christmas Gift",
-      "displayTitle": "Personalized Reindeer Ornament",
-      "shortDescription": "Give Christmas a personal touch with a hand-painted reindeer featuring the name of your choice. A cheerful decoration for a mantel, shelf, or tabletop.",
+      "displayTitle": "Personalized Standing Reindeer",
+      "shortDescription": "Hand-painted freestanding wooden reindeer personalized with a name, for a mantel, shelf or tabletop.",
       "priceDisplay": "$11.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1802696847/personalized-wooden-reindeer-ornament",
       "primaryImage": "assets/images/products/1802696847-personalized-reindeer-ornament.webp",
       "imageFallback": "assets/images/products/1802696847-personalized-reindeer-ornament.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/e186ee/7530137363/il_fullxfull.7530137363_cvem.jpg",
@@ -6633,10 +6861,10 @@
       ],
       "categories": [
         "christmas-winter",
-        "ornaments",
         "personalized-gifts",
         "custom-projects",
-        "holidays"
+        "holidays",
+        "home-decor"
       ],
       "occasions": [
         "christmas"
@@ -6748,7 +6976,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0180e1/7400847450/il_fullxfull.7400847450_7gue.jpg"
         }
       ],
-      "longDescription": "Make Christmas a little more magical with a personalized wooden reindeer! This cheerful, hand-painted decoration features the name of your choice, making it a special addition to your holiday decor. Perfect for displaying on a mantel, shelf, or tabletop, it also makes a thoughtful Christmas gift for children, grandchildren, or anyone who loves the holiday season.",
       "seoDescription": "Personalized reindeer ornament with red nose, antlers, name lettering, and stand.",
       "directPricing": {
         "mode": "starting",
@@ -6757,17 +6984,38 @@
         "verifiedEtsyPrice": 11.99,
         "verifiedOn": "2026-12-23"
       },
-      "dimensions": "Small: 6¼ inches; large: 8½ inches"
+      "dimensions": "Small: 6¼ inches; large: 8½ inches",
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "pageSlug": "personalized-reindeer-ornament-1802696847",
+      "materials": "Wood",
+      "personalizationGuidance": "Choose a size and enter the name.",
+      "orderFields": [
+        {
+          "name": "personalized_name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "orderVariants": [
+        {
+          "label": "Small (6¼ inches)",
+          "amount": 12
+        },
+        {
+          "label": "Large (8½ inches)",
+          "amount": 15
+        }
+      ]
     },
     {
       "id": "etsy-4358215881",
       "etsyListingId": "4358215881",
       "etsyTitle": "Star Inspired Wood Sign: Layered Sci-Fi Wall Art",
       "displayTitle": "Star-Inspired Sci-Fi Sign",
-      "shortDescription": "Bring a little space-adventure spirit to your walls. This layered sci-fi sign adds a bold touch to a fan's room or collection.",
+      "shortDescription": "Layered black-and-yellow sci-fi wordmark sign for a fan’s room or display.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358215881/star-inspired-wood-sign-layered-sci-fi",
       "primaryImage": "assets/images/products/4358215881-star-inspired-sci-fi-sign.webp",
       "imageFallback": "assets/images/products/4358215881-star-inspired-sci-fi-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/ed66b8/7167585762/il_fullxfull.7167585762_2of4.jpg",
@@ -6845,7 +7093,8 @@
       ],
       "categories": [
         "geek-fandom",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -6954,7 +7203,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/2b6f94/7189073169/il_fullxfull.7189073169_lp99.jpg"
         }
       ],
-      "longDescription": "Turn a fan room into a little tribute to a favorite space saga. This layered wood sign adds a bold focal point for someone who likes their sci-fi collectibles out where they can be enjoyed.",
       "seoDescription": "Layered black and yellow star-inspired sci-fi wordmark sign for wall decor.",
       "directPricing": {
         "mode": "fixed",
@@ -6963,17 +7211,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4358161160",
       "etsyListingId": "4358161160",
       "etsyTitle": "Dark Galactic Helmet Wood Art: Laser Cut Sci-Fi Decor",
       "displayTitle": "Dark Galactic Helmet Art",
-      "shortDescription": "A striking piece for fans of the darker side of space adventures. This layered helmet art makes a bold statement in a game room or media space.",
+      "shortDescription": "Layered dark galactic helmet wall art with contrasting facial details.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358161160/dark-galactic-helmet-wood-art-laser-cut",
       "primaryImage": "assets/images/products/4358161160-dark-galactic-helmet-art.webp",
       "imageFallback": "assets/images/products/4358161160-dark-galactic-helmet-art.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/861569/7173631516/il_fullxfull.7173631516_t51i.jpg",
@@ -7021,7 +7270,8 @@
       ],
       "categories": [
         "geek-fandom",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -7100,7 +7350,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/3f8032/7140852620/il_fullxfull.7140852620_bua2.jpg"
         }
       ],
-      "longDescription": "For the fan who keeps one foot on the dark side, this helmet wall art brings a familiar sci-fi mood to a media room or game space. It gives a favorite villain a place beyond the screen.",
       "seoDescription": "Dark galactic helmet wall art with layered black and light facial details.",
       "directPricing": {
         "mode": "fixed",
@@ -7109,17 +7358,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4358199201",
       "etsyListingId": "4358199201",
       "etsyTitle": "Astromech Droid Wood Wall Art: Laser Cut Sci-Fi Decor",
       "displayTitle": "Astromech Droid Wall Art",
-      "shortDescription": "Give your favorite little droid a place of honor! This layered astromech wall art brings sci-fi character to a bedroom, game room, or collection.",
+      "shortDescription": "Layered blue-and-white astromech droid wall art.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358199201/astromech-droid-wood-wall-art-laser-cut",
       "primaryImage": "assets/images/products/4358199201-astromech-droid-wall-art.webp",
       "imageFallback": "assets/images/products/4358199201-astromech-droid-wall-art.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/072a6a/7173633062/il_fullxfull.7173633062_kgt2.jpg",
@@ -7177,7 +7427,8 @@
       ],
       "categories": [
         "geek-fandom",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -7266,7 +7517,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/eef248/7188975909/il_fullxfull.7188975909_oqsi.jpg"
         }
       ],
-      "longDescription": "Give your favorite little droid a place in the room. This layered astromech wall art adds character to a game space, themed bedroom, or display of sci-fi favorites.",
       "seoDescription": "Blue and white astromech droid wall art with layered panels and domed head.",
       "directPricing": {
         "mode": "fixed",
@@ -7275,17 +7525,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4358191831",
       "etsyListingId": "4358191831",
       "etsyTitle": "Laser Cut Galactic Soldier Helmet Wood Sign - Sci-Fi Wall Art",
       "displayTitle": "Galactic Soldier Helmet Sign",
-      "shortDescription": "Make room for a classic galactic helmet! This layered wooden sign gives a sci-fi fan's room a bold focal point.",
+      "shortDescription": "Layered black-and-white galactic soldier helmet sign.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358191831/laser-cut-galactic-soldier-helmet-wood",
       "primaryImage": "assets/images/products/4358191831-galactic-soldier-helmet-sign.webp",
       "imageFallback": "assets/images/products/4358191831-galactic-soldier-helmet-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/a88ff6/7215695975/il_fullxfull.7215695975_beor.jpg",
@@ -7333,7 +7584,8 @@
       ],
       "categories": [
         "geek-fandom",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -7412,7 +7664,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/c7218d/7140947542/il_fullxfull.7140947542_l23f.jpg"
         }
       ],
-      "longDescription": "A sci-fi collection could use an unmistakable helmet at its center. This layered galactic soldier sign brings a bold fan favorite to a wall without needing a whole galaxy of space.",
       "seoDescription": "Black and white galactic soldier helmet sign with graphic visor details.",
       "directPricing": {
         "mode": "fixed",
@@ -7421,17 +7672,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4358139752",
       "etsyListingId": "4358139752",
       "etsyTitle": "Laser Cut Wood Bounty Hunter Helmet Wall Art: Sci-Fi Decor",
       "displayTitle": "Bounty Hunter Helmet Wall Art",
-      "shortDescription": "A bold tribute to a galaxy's most determined bounty hunters. This layered helmet wall art belongs in a fan's room or collection.",
+      "shortDescription": "Layered bounty hunter helmet art with a red visor.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358139752/laser-cut-wood-bounty-hunter-helmet-wall",
       "primaryImage": "assets/images/products/4358139752-bounty-hunter-helmet-wall-art.webp",
       "imageFallback": "assets/images/products/4358139752-bounty-hunter-helmet-wall-art.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/9ed77f/7221611195/il_fullxfull.7221611195_sa3l.jpg",
@@ -7479,7 +7731,8 @@
       ],
       "categories": [
         "geek-fandom",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -7559,7 +7812,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/14288f/7140686262/il_fullxfull.7140686262_jgao.jpg"
         }
       ],
-      "longDescription": "A playful nod to the galaxy’s most determined bounty hunters, this helmet wall art makes a striking piece for a fan’s room or collection. Pair it with other sci-fi favorites or let it have the wall to itself.",
       "seoDescription": "Blue bounty hunter helmet wall art with red visor and yellow accents.",
       "directPricing": {
         "mode": "fixed",
@@ -7568,17 +7820,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4369100262",
       "etsyListingId": "4369100262",
       "etsyTitle": "Hello Fall Wooden Sign Pumpkin Coffee Cup Autumn Wall Décor",
       "displayTitle": "Hello Fall Coffee Sign",
-      "shortDescription": "Coffee, crisp air, and pumpkin season! This Hello Fall sign brings cozy autumn charm to a kitchen, coffee corner, or seasonal display.",
+      "shortDescription": "Layered Hello Fall sign featuring coffee, autumn leaves and a pumpkin.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4369100262/hello-fall-wooden-sign-pumpkin-coffee",
       "primaryImage": "assets/images/products/4369100262-hello-fall-coffee-sign.webp",
       "imageFallback": "assets/images/products/4369100262-hello-fall-coffee-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/20fa8a/7196619660/il_fullxfull.7196619660_kad0.jpg",
@@ -7626,7 +7879,9 @@
       ],
       "categories": [
         "halloween-fall",
-        "home-decor"
+        "home-decor",
+        "wall-art",
+        "holidays"
       ],
       "occasions": [
         "fall-season"
@@ -7707,7 +7962,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/eda603/7244601225/il_fullxfull.7244601225_zrw4.jpg"
         }
       ],
-      "longDescription": "If fall mornings mean hot coffee and crisp air to you, this “Hello Fall” sign fits right in. Bring it into a kitchen or seasonal display to welcome the coziest part of the year.",
       "seoDescription": "Round Hello Fall coffee sign with pumpkin, autumn leaves, and steaming mug.",
       "directPricing": {
         "mode": "fixed",
@@ -7716,17 +7970,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4369106717",
       "etsyListingId": "4369106717",
       "etsyTitle": "Hello Fall Pumpkin Wooden Sign Layered Autumn Wall Décor with Colorful Leaves",
       "displayTitle": "Hello Fall Pumpkin Sign",
-      "shortDescription": "Welcome pumpkin season with cheerful fall color! This layered Hello Fall sign makes an inviting addition to your autumn decorations.",
+      "shortDescription": "Hello Fall sign with an orange pumpkin and colorful autumn leaves.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4369106717/hello-fall-pumpkin-wooden-sign-layered",
       "primaryImage": "assets/images/products/4369106717-hello-fall-pumpkin-sign.webp",
       "imageFallback": "assets/images/products/4369106717-hello-fall-pumpkin-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/a218b3/7244588639/il_fullxfull.7244588639_pl5w.jpg",
@@ -7774,7 +8029,9 @@
       ],
       "categories": [
         "halloween-fall",
-        "home-decor"
+        "home-decor",
+        "wall-art",
+        "holidays"
       ],
       "occasions": [
         "fall-season"
@@ -7855,7 +8112,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0af2a0/7244589371/il_fullxfull.7244589371_eikd.jpg"
         }
       ],
-      "longDescription": "Welcome pumpkin season with a sign that feels cheerful rather than spooky. This “Hello Fall” piece makes an easy starting point for decorating an entryway or family room for autumn.",
       "seoDescription": "Round Hello Fall pumpkin sign with layered orange pumpkin and fall leaves.",
       "directPricing": {
         "mode": "fixed",
@@ -7864,17 +8120,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4367356545",
       "etsyListingId": "4367356545",
       "etsyTitle": "Buffalo Plaid Pumpkin Fall Sign Rustic Round Wooden Autumn Wall Décor",
       "displayTitle": "Buffalo Plaid Pumpkin Sign",
-      "shortDescription": "For anyone who counts down to cider and sweater weather! This buffalo-plaid pumpkin sign brings cozy farmhouse charm to fall decorating.",
+      "shortDescription": "Round fall sign featuring a buffalo-plaid pumpkin.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4367356545/buffalo-plaid-pumpkin-fall-sign-rustic",
       "primaryImage": "assets/images/products/4367356545-buffalo-plaid-pumpkin-sign.webp",
       "imageFallback": "assets/images/products/4367356545-buffalo-plaid-pumpkin-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3011ff/7188409932/il_fullxfull.7188409932_9kz7.jpg",
@@ -7922,7 +8179,9 @@
       ],
       "categories": [
         "halloween-fall",
-        "home-decor"
+        "home-decor",
+        "wall-art",
+        "holidays"
       ],
       "occasions": [
         "fall-season"
@@ -8003,7 +8262,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/36b7d3/7236390483/il_fullxfull.7236390483_k5i4.jpg"
         }
       ],
-      "longDescription": "For the person who waits all year for cider, sweaters, and falling leaves, this plaid pumpkin sign says fall has arrived. Give it a place with your autumn decor or gift it to a fellow fall enthusiast.",
       "seoDescription": "Round buffalo plaid pumpkin fall sign with seasonal words around the border.",
       "directPricing": {
         "mode": "fixed",
@@ -8012,17 +8270,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4358228565",
       "etsyListingId": "4358228565",
       "etsyTitle": "Welcome Fall Truck Sign: Layered Wood Farmhouse Autumn Decor",
       "displayTitle": "Welcome Fall Truck Sign",
-      "shortDescription": "Bring the pumpkin-patch feeling home! This Welcome Fall truck sign adds a warm farmhouse greeting to your autumn display.",
+      "shortDescription": "Welcome Fall sign with a pumpkin-filled truck.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4358228565/welcome-fall-truck-sign-layered-wood",
       "primaryImage": "assets/images/products/4358228565-welcome-fall-truck-sign.webp",
       "imageFallback": "assets/images/products/4358228565-welcome-fall-truck-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/f7f2d7/7215494593/il_fullxfull.7215494593_91az.jpg",
@@ -8070,11 +8329,12 @@
       ],
       "categories": [
         "halloween-fall",
-        "home-decor"
+        "home-decor",
+        "wall-art",
+        "holidays"
       ],
       "occasions": [
-        "fall-season",
-        "housewarming"
+        "fall-season"
       ],
       "recipients": [],
       "seasons": [
@@ -8152,7 +8412,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/bf7bcf/7189119573/il_fullxfull.7189119573_o47g.jpg"
         }
       ],
-      "longDescription": "Make autumn decorating feel like a trip to the pumpkin patch. The “Welcome Fall” truck sign brings a warm seasonal greeting to a room or entryway.",
       "seoDescription": "Welcome Fall truck sign with pumpkin-filled truck and layered autumn lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -8161,17 +8420,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4365036709",
       "etsyListingId": "4365036709",
       "etsyTitle": "Home Sweet Haunted Home Sign - Halloween Wall Hanging - Spooky Wooden Door Decor",
       "displayTitle": "Home Sweet Haunted Home Sign",
-      "shortDescription": "Home sweet haunted home! This playful Halloween sign brings just the right amount of spooky humor to your seasonal decorations.",
+      "shortDescription": "Home Sweet Haunted Home sign featuring a haunted house and bats.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4365036709/home-sweet-haunted-home-sign-halloween",
       "primaryImage": "assets/images/products/4365036709-home-sweet-haunted-home-sign.webp",
       "imageFallback": "assets/images/products/4365036709-home-sweet-haunted-home-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/8342af/7176860246/il_fullxfull.7176860246_700y.jpg",
@@ -8220,7 +8480,8 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "halloween"
@@ -8301,7 +8562,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/8bb02c/7176859558/il_fullxfull.7176859558_9zr5.jpg"
         }
       ],
-      "longDescription": "Your Halloween decorating can have a little haunted-house humor without losing its homey feel. This “Home Sweet Haunted Home” sign is ready to join a playful spooky-season display.",
       "seoDescription": "Home Sweet Haunted Home Halloween sign with white house, bats, and moon.",
       "directPricing": {
         "mode": "fixed",
@@ -8310,17 +8570,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4365034883",
       "etsyListingId": "4365034883",
       "etsyTitle": "Halloween Trick or Treat Sign - Ghost & Bat Wall Hanging - Spooky Wooden Door Decor",
       "displayTitle": "Trick or Treat Ghost Sign",
-      "shortDescription": "Get ready for little ghosts and goblins! This Trick or Treat sign brings playful Halloween spirit to your seasonal decorating.",
+      "shortDescription": "Trick or Treat sign with a white ghost and bats.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4365034883/halloween-trick-or-treat-sign-ghost-bat",
       "primaryImage": "assets/images/products/4365034883-trick-or-treat-ghost-sign.webp",
       "imageFallback": "assets/images/products/4365034883-trick-or-treat-ghost-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/1daf3f/7224838159/il_fullxfull.7224838159_hn2u.jpg",
@@ -8369,7 +8630,8 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "halloween"
@@ -8450,7 +8712,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/d34465/7224838323/il_fullxfull.7224838323_dik3.jpg"
         }
       ],
-      "longDescription": "Set a playful mood for Halloween before the trick-or-treaters arrive. This ghost sign brings a familiar holiday greeting to an indoor entryway or party display.",
       "seoDescription": "Trick or Treat ghost sign with white ghost, bats, and layered lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -8459,17 +8720,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4365032439",
       "etsyListingId": "4365032439",
       "etsyTitle": "Halloween Welcome Sign: Spider & Bat Birch Wood Wall Hanging",
       "displayTitle": "Halloween Spider & Bat Welcome Sign",
-      "shortDescription": "Enter if you dare! This spider-and-bat welcome sign sets a spooky scene for Halloween guests and trick-or-treaters.",
+      "shortDescription": "Welcome — Enter If You Dare sign decorated with spiders and bats.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4365032439/halloween-welcome-sign-spider-bat-birch",
       "primaryImage": "assets/images/products/4365032439-halloween-spider-bat-welcome-sign.webp",
       "imageFallback": "assets/images/products/4365032439-halloween-spider-bat-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3291f2/7224826917/il_fullxfull.7224826917_47bl.jpg",
@@ -8518,11 +8780,11 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "halloween",
-        "housewarming"
+        "halloween"
       ],
       "recipients": [],
       "seasons": [
@@ -8601,7 +8863,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/69b12c/7176840244/il_fullxfull.7176840244_lqq7.jpg"
         }
       ],
-      "longDescription": "Give the entryway a theatrical Halloween warning. “Enter If You Dare” makes this spider-and-bat sign a fun choice for a spooky party or seasonal display.",
       "seoDescription": "Halloween welcome sign with spider web, bats, and Enter If You Dare wording.",
       "directPricing": {
         "mode": "fixed",
@@ -8611,17 +8872,18 @@
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
       },
-      "catalogHoverImage": false
+      "catalogHoverImage": false,
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4365030081",
       "etsyListingId": "4365030081",
       "etsyTitle": "Haunted House Halloween Welcome Sign: Spooky Door Decor",
       "displayTitle": "Haunted House Welcome Sign",
-      "shortDescription": "Guests have been warned! This haunted-house welcome sign adds a mischievous touch to Halloween decorating with its playful warning.",
+      "shortDescription": "Haunted House Welcome sign with an Enter at Your Own Risk message.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4365030081/haunted-house-halloween-welcome-sign",
       "primaryImage": "assets/images/products/4365030081-haunted-house-welcome-sign.webp",
       "imageFallback": "assets/images/products/4365030081-haunted-house-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/6b888a/7224811745/il_fullxfull.7224811745_blwf.jpg",
@@ -8670,11 +8932,11 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "halloween",
-        "housewarming"
+        "halloween"
       ],
       "recipients": [],
       "seasons": [
@@ -8752,7 +9014,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/786423/7176826018/il_fullxfull.7176826018_h1z0.jpg"
         }
       ],
-      "longDescription": "Guests have been warned—and welcomed. This haunted-house sign adds a mischievous “Enter at Your Own Risk” message to Halloween decorating.",
       "seoDescription": "Haunted house welcome sign with bats and Enter at Your Own Risk message.",
       "directPricing": {
         "mode": "fixed",
@@ -8761,17 +9022,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4363030172",
       "etsyListingId": "4363030172",
       "etsyTitle": "Salem Broom Co. Halloween Sign: Layered Witch Broom Shop Decor",
       "displayTitle": "Salem Broom Co. Sign",
-      "shortDescription": "Every witch needs a reliable broom supplier! This Salem Broom Co. sign brings a little spooky shopkeeper humor to Halloween decor.",
+      "shortDescription": "Oval Salem Broom Co. witch-shop sign.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4363030172/salem-broom-co-halloween-sign-layered",
       "primaryImage": "assets/images/products/4363030172-salem-broom-co-sign.webp",
       "imageFallback": "assets/images/products/4363030172-salem-broom-co-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/b8dd06/7166943614/il_fullxfull.7166943614_9ycv.jpg",
@@ -8820,7 +9082,8 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
         "halloween"
@@ -8900,7 +9163,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/740874/7214959681/il_fullxfull.7214959681_s9w5.jpg"
         }
       ],
-      "longDescription": "Imagine a little broom shop in Salem that only opens in October. This “Salem Broom Co.” sign brings that playful witchy story to a Halloween display or a gift for someone who loves the season.",
       "seoDescription": "Salem Broom Co. Halloween sign with broom, witch hat, and shop-style lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -8909,17 +9171,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4363024932",
       "etsyListingId": "4363024932",
       "etsyTitle": "Spider Web Welcome Sign: Layered Wood Gothic Halloween Decor",
       "displayTitle": "Gothic Spider Web Welcome Sign",
-      "shortDescription": "Prefer your Halloween decor on the spooky side? This gothic spider-web welcome sign makes a dramatic greeting for the season.",
+      "shortDescription": "Gothic Welcome sign with a spider-web design.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4363024932/spider-web-welcome-sign-layered-wood",
       "primaryImage": "assets/images/products/4363024932-gothic-spider-web-welcome-sign.webp",
       "imageFallback": "assets/images/products/4363024932-gothic-spider-web-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/3fa36b/7166906036/il_fullxfull.7166906036_q6z2.jpg",
@@ -8968,11 +9231,11 @@
       "categories": [
         "halloween-fall",
         "home-decor",
-        "holidays"
+        "holidays",
+        "wall-art"
       ],
       "occasions": [
-        "halloween",
-        "housewarming"
+        "halloween"
       ],
       "recipients": [],
       "seasons": [
@@ -9051,7 +9314,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/c2a79a/7214894319/il_fullxfull.7214894319_mot1.jpg"
         }
       ],
-      "longDescription": "For Halloween decorating that leans spooky rather than silly, this spider-web welcome sign sets the tone. It makes a dramatic greeting for an indoor entryway or themed gathering.",
       "seoDescription": "Gothic spider web welcome sign with pale web lines and large lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -9060,17 +9322,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-4363044963",
       "etsyListingId": "4363044963",
       "etsyTitle": "Layered Wood Relax Sign: Coastal Adirondack Chair Decor",
       "displayTitle": "Coastal Adirondack Relax Sign",
-      "shortDescription": "Take a little vacation without leaving home. This Adirondack chair Relax sign brings easygoing coastal charm to your favorite space.",
+      "shortDescription": "Relax, Sit and Unwind sign featuring Adirondack chairs in coastal colors.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/4363044963/layered-wood-relax-sign-coastal",
       "primaryImage": "assets/images/products/4363044963-coastal-adirondack-relax-sign.webp",
       "imageFallback": "assets/images/products/4363044963-coastal-adirondack-relax-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/93037f/7214964429/il_fullxfull.7214964429_ep0k.jpg",
@@ -9117,9 +9380,12 @@
         }
       ],
       "categories": [
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
-      "occasions": [],
+      "occasions": [
+        "housewarming"
+      ],
       "recipients": [],
       "seasons": [
         "summer"
@@ -9129,7 +9395,8 @@
         "adirondack",
         "relax",
         "sign",
-        "home-decor"
+        "home-decor",
+        "housewarming"
       ],
       "personalized": null,
       "customAvailable": null,
@@ -9195,7 +9462,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/814e76/7214963649/il_fullxfull.7214963649_3f1z.jpg"
         }
       ],
-      "longDescription": "Bring that “sit and unwind” feeling into a room you use every day. This Adirondack chair sign suits a coastal-inspired space or a gift for someone who is happiest near the water.",
       "seoDescription": "Coastal Relax sign with four colorful Adirondack chairs and Sit & Unwind lettering.",
       "directPricing": {
         "mode": "fixed",
@@ -9204,17 +9470,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1894832635",
       "etsyListingId": "1894832635",
       "etsyTitle": "Dental Office Welcome Sign | Smiling Tooth Wall or Desk Decor | Pediatric Dentist Office Decor",
       "displayTitle": "Dental Office Welcome Sign",
-      "shortDescription": "Give patients something to smile about! Personalize this cheerful tooth sign with your dental practice's name for a welcoming office touch.",
+      "shortDescription": "Wooden smiling-tooth welcome sign for a dental office. Add your practice’s name for an additional charge.",
       "priceDisplay": "$44.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1894832635/dental-office-welcome-sign-smiling-tooth",
       "primaryImage": "assets/images/products/1894832635-dental-office-welcome-sign.webp",
       "imageFallback": "assets/images/products/1894832635-dental-office-welcome-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/18aa8c/6750086870/il_fullxfull.6750086870_2zd9.jpg",
@@ -9292,11 +9559,11 @@
       ],
       "categories": [
         "business-office",
-        "home-decor"
+        "personalized-gifts",
+        "custom-projects",
+        "wall-art"
       ],
-      "occasions": [
-        "housewarming"
-      ],
+      "occasions": [],
       "recipients": [
         "dentist",
         "dental-office"
@@ -9312,8 +9579,8 @@
         "business-office",
         "home-decor"
       ],
-      "personalized": null,
-      "customAvailable": null,
+      "personalized": true,
+      "customAvailable": true,
       "featured": false,
       "customerFavorite": null,
       "listingStatus": "active",
@@ -9406,7 +9673,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/7d5605/6750086894/il_fullxfull.6750086894_how3.jpg"
         }
       ],
-      "longDescription": "Give your patients something to smile about before they even sit in the dental chair! This cheerful, handcrafted wooden sign features a friendly smiling tooth that adds a welcoming touch to any dental office. Customize it with your practice’s name for a personal touch that makes your reception area feel warm and inviting. It’s perfect for pediatric and family dental practices and also makes a thoughtful gift for your favorite dentist!",
       "seoDescription": "Dental office welcome sign with smiling tooth, toothbrushes, and blue banner.",
       "directPricing": {
         "mode": "starting",
@@ -9415,17 +9681,39 @@
         "note": "12-inch standard sign: $45.00. Optional custom text: +$25.00 ($70.00 total).",
         "verifiedEtsyPrice": 44.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)",
+      "materials": "Wood",
+      "personalizationGuidance": "Choose standard or custom text. Optional custom wording is $25 extra.",
+      "orderFields": [
+        {
+          "name": "practice_name",
+          "label": "Practice name / custom text",
+          "type": "text",
+          "required": true,
+          "onlyVariant": "Custom text / practice name"
+        }
+      ],
+      "orderVariants": [
+        {
+          "label": "Standard sign",
+          "amount": 45
+        },
+        {
+          "label": "Custom text / practice name",
+          "amount": 70
+        }
+      ]
     },
     {
       "id": "etsy-1879838368",
       "etsyListingId": "1879838368",
       "etsyTitle": "Lavender Om Lotus Wood Wall Art: Yoga Meditation Decor",
       "displayTitle": "Lavender Om Lotus Wall Art",
-      "shortDescription": "Create a peaceful focal point for yoga or meditation. This lavender Om lotus wall art adds a gentle reminder to slow down and unwind.",
+      "shortDescription": "Lavender lotus wall art with the Om symbol for a meditation or yoga space.",
       "priceDisplay": "$10.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1879838368/lavender-om-lotus-wood-wall-art-yoga",
       "primaryImage": "assets/images/products/1879838368-lavender-om-lotus-wall-art.webp",
       "imageFallback": "assets/images/products/1879838368-lavender-om-lotus-wall-art.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/e7ede9/7217769785/il_fullxfull.7217769785_ewg8.jpg",
@@ -9473,7 +9761,8 @@
       ],
       "categories": [
         "religious-inspirational",
-        "home-decor"
+        "home-decor",
+        "wall-art"
       ],
       "occasions": [],
       "recipients": [],
@@ -9552,7 +9841,6 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/74a44e/6745934622/il_fullxfull.6745934622_ojh6.jpg"
         }
       ],
-      "longDescription": "Create a quiet focal point in a yoga or meditation space. This lavender Om lotus wall art offers a gentle visual reminder to pause and make room for calm.",
       "seoDescription": "Lavender lotus wall art with raised Om symbol and layered petals.",
       "directPricing": {
         "mode": "fixed",
@@ -9561,17 +9849,18 @@
         "note": "Price is for the standard 12-inch version. Ask about other available sizes.",
         "verifiedEtsyPrice": 43.99,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "dimensions": "12 inches (standard size)"
     },
     {
       "id": "etsy-1877081874",
       "etsyListingId": "1877081874",
       "etsyTitle": "F-Bomb Desk Accessory: Funny Laser Cut Wood Novelty Gift",
       "displayTitle": "F-Bomb Desk Accessory",
-      "shortDescription": "For the coworker whose patience has officially run out! This wooden F-Bomb brings a mischievous laugh to a desk or office gift exchange.",
+      "shortDescription": "Wooden F-Bomb desk accessory — a funny gift for someone with a sense of humor.",
       "priceDisplay": "$6.99",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1877081874/f-bomb-desk-accessory-funny-laser-cut",
       "primaryImage": "assets/images/products/1877081874-f-bomb-desk-accessory.webp",
       "imageFallback": "assets/images/products/1877081874-f-bomb-desk-accessory.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/9ac231/7217910181/il_fullxfull.7217910181_eqpp.jpg",
@@ -9588,8 +9877,8 @@
         }
       ],
       "categories": [
-        "business-office",
-        "novelty-gifts"
+        "novelty-gifts",
+        "business-office"
       ],
       "occasions": [],
       "recipients": [],
@@ -9637,22 +9926,22 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/9b13f9/6731605188/il_fullxfull.6731605188_lc2j.jpg"
         }
       ],
-      "longDescription": "For the coworker who has said everything except the word, this wooden F-Bomb is a cheeky desk gift. It brings a bit of humor to a work space without needing an instruction manual.",
       "seoDescription": "F-Bomb novelty desk accessory with a cutout letter F design, shown on a tabletop and in close view.",
       "directPricing": {
         "mode": "fixed",
         "amount": 7
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood"
     },
     {
       "id": "etsy-1876931456",
       "etsyListingId": "1876931456",
       "etsyTitle": "Cash is King Sign: Wooden Business Wall Decor (8.5&quot; x 11.75&quot;)",
       "displayTitle": "Cash Is King Business Sign",
-      "shortDescription": "Prefer cash at checkout? This Cash Is King sign shares your message with customers in a straightforward, eye-catching way.",
+      "shortDescription": "Cash Is King business sign for a register or checkout counter.",
       "priceDisplay": "$30.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1876931456/cash-is-king-sign-wooden-business-wall",
       "primaryImage": "assets/images/products/1876931456-cash-is-king-business-sign.webp",
       "imageFallback": "assets/images/products/1876931456-cash-is-king-business-sign.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/fcb3ea/7218060609/il_fullxfull.7218060609_6f8x.jpg",
@@ -9670,11 +9959,9 @@
       ],
       "categories": [
         "business-office",
-        "home-decor"
+        "wall-art"
       ],
-      "occasions": [
-        "housewarming"
-      ],
+      "occasions": [],
       "recipients": [],
       "seasons": [
         "year-round"
@@ -9722,24 +10009,23 @@
         }
       ],
       "dimensions": "8.5 × 11.75 inches",
-      "longDescription": "If your business prefers cash payments, this sign gives customers a clear explanation at checkout. Its message is direct and easy to spot beside a register or payment terminal.",
       "seoDescription": "Cash Is King business sign with Shoppers Notice message and payment wording.",
       "directPricing": {
         "mode": "fixed",
         "amount": 30,
         "verifiedEtsyPrice": 30.0,
         "verifiedOn": "2026-12-23"
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order."
     },
     {
       "id": "etsy-1788479534",
       "etsyListingId": "1788479534",
       "etsyTitle": "Thin Blue Line Flag Plaque - Personalized Police Officer Tribute",
       "displayTitle": "Personalized Thin Blue Line Plaque",
-      "shortDescription": "Honor an officer's service with a personalized Thin Blue Line plaque. A meaningful keepsake for retirement, recognition, or a special thank-you.",
+      "shortDescription": "Wooden Thin Blue Line flag plaque personalized with an officer’s name. Suitable for recognition or retirement.",
       "priceDisplay": "$75.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1788479534/thin-blue-line-flag-plaque-personalized",
       "primaryImage": "assets/images/products/1788479534-personalized-thin-blue-line-plaque.webp",
       "imageFallback": "assets/images/products/1788479534-personalized-thin-blue-line-plaque.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/c9e48f/7218755619/il_fullxfull.7218755619_ec5t.jpg",
@@ -9769,9 +10055,14 @@
         "personalized-gifts",
         "profession-gifts",
         "custom-projects",
-        "home-decor"
+        "home-decor",
+        "graduation-retirement",
+        "engraved-gifts",
+        "wall-art"
       ],
-      "occasions": [],
+      "occasions": [
+        "retirement"
+      ],
       "recipients": [
         "police-officer"
       ],
@@ -9833,22 +10124,31 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/6a7c6f/6312963646/il_fullxfull.6312963646_grg5.jpg"
         }
       ],
-      "longDescription": "Honor an officer’s service with a plaque made personal by their name. This Thin Blue Line design makes a meaningful gift for a retirement, milestone, or thank-you.",
       "seoDescription": "Personalized Thin Blue Line flag plaque with stars, blue stripe, and engraved name.",
       "directPricing": {
         "mode": "fixed",
         "amount": 75
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the officer’s name and any special instructions.",
+      "orderFields": [
+        {
+          "name": "officer_name",
+          "label": "Officer’s name",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1800371919",
       "etsyListingId": "1800371919",
       "etsyTitle": "Personalized Wooden Sports Phone Holder: Engraved Gift for Athletes",
       "displayTitle": "Personalized Sports Phone Holder",
-      "shortDescription": "Give an athlete or sports fan a phone holder that's all theirs. This personalized wooden stand adds a sporty touch to a desk or nightstand.",
+      "shortDescription": "Wooden phone stand featuring a sports silhouette and your chosen name.",
       "priceDisplay": "$15.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1800371919/personalized-wooden-sports-phone-holder",
       "primaryImage": "assets/images/products/1800371919-personalized-sports-phone-holder.webp",
       "imageFallback": "assets/images/products/1800371919-personalized-sports-phone-holder.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/8eef45/7218782699/il_fullxfull.7218782699_i4ur.jpg",
@@ -9936,10 +10236,13 @@
       ],
       "categories": [
         "personalized-gifts",
-        "business-office",
-        "custom-projects"
+        "custom-projects",
+        "graduation-retirement"
       ],
-      "occasions": [],
+      "occasions": [
+        "birthday",
+        "graduation"
+      ],
       "recipients": [
         "athlete"
       ],
@@ -10059,22 +10362,37 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/32d20c/6301213544/il_fullxfull.6301213544_dl5u.jpg"
         }
       ],
-      "longDescription": "Give a sports fan or athlete a place for their phone that is unmistakably theirs. This wooden holder pairs a sport silhouette with an engraved name, making a practical gift for a birthday, team milestone, or graduation. Ask us about current sport choices.",
       "seoDescription": "Personalized wooden sports phone holder with athlete silhouette and engraved name.",
       "directPricing": {
         "mode": "fixed",
         "amount": 15
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "materials": "Wood",
+      "personalizationGuidance": "Enter the name and desired sport.",
+      "orderFields": [
+        {
+          "name": "personalized_name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "sport",
+          "label": "Sport",
+          "type": "text",
+          "required": true
+        }
+      ]
     },
     {
       "id": "etsy-1535491922",
       "etsyListingId": "1535491922",
       "etsyTitle": "Custom Engraved Pencils",
       "displayTitle": "Custom Engraved Pencils",
-      "shortDescription": "Make an everyday pencil feel personal! Custom engraving turns these useful little essentials into thoughtful gifts, classroom favors, or business giveaways.",
+      "shortDescription": "Custom-engraved pencils with a name or short message. Pencil and case options affect final pricing.",
       "priceDisplay": "$2.00",
       "priceSnapshotDate": "2026-07-22",
-      "etsyUrl": "https://www.etsy.com/listing/1535491922/custom-engraved-pencils",
       "primaryImage": "assets/images/products/1535491922-custom-engraved-pencils.webp",
       "imageFallback": "assets/images/products/1535491922-custom-engraved-pencils.jpg",
       "remoteImageSource": "https://i.etsystatic.com/45577697/r/il/729ce6/7167487410/il_fullxfull.7167487410_6clb.jpg",
@@ -10163,9 +10481,14 @@
       "categories": [
         "personalized-gifts",
         "business-office",
-        "custom-projects"
+        "custom-projects",
+        "graduation-retirement",
+        "engraved-gifts"
       ],
-      "occasions": [],
+      "occasions": [
+        "birthday",
+        "graduation"
+      ],
       "recipients": [
         "teacher",
         "student"
@@ -10285,13 +10608,28 @@
           "remoteSource": "https://i.etsystatic.com/45577697/r/il/0b201b/6690625313/il_fullxfull.6690625313_392c.jpg"
         }
       ],
-      "longDescription": "A name or short message can make an everyday pencil feel surprisingly personal. These custom engraved pencils suit teacher gifts, team events, or a desk shared by many people. Ask us about current pencil and case choices.",
       "seoDescription": "Custom engraved pencils with name or message lettering. Ask us about current pencil and case options.",
       "directPricing": {
         "mode": "starting",
         "amount": 2,
         "note": "Final pricing is confirmed based on the pencil and case options selected."
-      }
+      },
+      "productionInformation": "Made to order. I’ll confirm the completion date before you place your order.",
+      "personalizationGuidance": "Enter the text to engrave; tell me which pencil and case options you prefer.",
+      "orderFields": [
+        {
+          "name": "engraved_text",
+          "label": "Text to engrave",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "pencil_case",
+          "label": "Pencil / case preference (optional)",
+          "type": "text",
+          "required": false
+        }
+      ]
     }
   ],
   "imagePolicy": {

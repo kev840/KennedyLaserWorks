@@ -622,3 +622,6 @@
 }
 
 [data-order-form][hidden] { display: none; }
+
+[data-order-personalization] { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,15rem),1fr)); gap: 1rem; }
+[data-order-form] [hidden] { display:none !important; }
