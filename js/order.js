@@ -7,6 +7,8 @@
   const name = form.querySelector("[data-order-name]");
   const price = form.querySelector("[data-order-price]");
   const priceDisplay = form.querySelector("[data-order-price-display]");
+  const quantity = form.querySelector("#order-quantity");
+  const bundleNote = form.querySelector("[data-order-bundle-note]");
   const details = form.querySelector("[data-order-details]");
   const submit = form.querySelector("[data-submit-button]");
   const requested = new URLSearchParams(window.location.search).get("product");
@@ -15,6 +17,21 @@
     const product = products.find((item) => item.id === select.value);
     name.value = product?.displayTitle || "";
     price.value = product ? window.KLWPriceLabel(product) : "";
+    const bundles = product?.directPricing?.quantityBundles;
+    const count = quantity.valueAsNumber;
+    bundleNote.hidden = !bundles?.length;
+    bundleNote.textContent = bundles?.length ? product.directPricing.note : "";
+    if (bundles?.length && Number.isInteger(count) && count >= 1 && count <= 9999) {
+      let remaining = count;
+      let total = 0;
+      for (const bundle of [...bundles].sort((a, b) => b.quantity - a.quantity)) {
+        const groups = Math.floor(remaining / bundle.quantity);
+        total += groups * bundle.amount;
+        remaining -= groups * bundle.quantity;
+      }
+      total += remaining * product.directPricing.amount;
+      price.value = `$${total.toFixed(2)} for ${count} ornament${count === 1 ? "" : "s"}`;
+    }
     priceDisplay.textContent = price.value;
     details.href = product ? window.KLWProductUrl(product) : "/collections.html";
     details.textContent = product ? "View product details" : "Browse products";
@@ -23,6 +40,7 @@
     return product;
   };
   select.addEventListener("change", update);
+  quantity.addEventListener("input", update);
   form.addEventListener("submit", (event) => {
     if (!update()) {
       event.preventDefault();

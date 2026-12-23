@@ -5518,7 +5518,18 @@
       "seoDescription": "Celebrate the true meaning of Christmas with handcrafted wooden cross ornaments featuring scripture and faith-inspired messages. Meaningful holiday gifts and keepsakes.",
       "directPricing": {
         "mode": "fixed",
-        "amount": 15
+        "amount": 15,
+        "note": "Bundle pricing: 3 for $38.00 or 6 for $69.00. Bundle savings apply automatically to larger quantities.",
+        "quantityBundles": [
+          {
+            "quantity": 3,
+            "amount": 38
+          },
+          {
+            "quantity": 6,
+            "amount": 69
+          }
+        ]
       }
     },
     {
